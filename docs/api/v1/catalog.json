@@ -1,10 +1,10 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-11-30T17:58:11.679783+00:00",
+  "updated_at": "2026-12-01T08:20:32.343929+00:00",
   "site_base_url": "https://Thorlan04.github.io/auto-outdoor-parts-agent",
   "partner_tag": "autoconsom-21",
   "total_models": 23,
-  "total_parts": 77,
+  "total_parts": 76,
   "supported_languages": [
     "fr",
     "en",
@@ -39,234 +39,238 @@
       "model_name": "Dolphin E20 / E10 / S200",
       "years_range": "2020-2026",
       "title": "Dolphin E20 & S200 : Correspondances Filtres, Chenilles & Brosses",
-      "summary": "Optimisez la longévité de votre robot Dolphin E20/E10/S200 grâce à notre guide expert de maintenance préventive et de remplacement des consommables essentiels, garantissant une piscine impeccable.",
-      "meta_description": "Guide complet pour l'entretien et le remplacement des pièces d'usure (filtres, chenilles, brosses) de votre robot nettoyeur Dolphin E20, E10, S200. Prolongez sa durée de vie.",
+      "summary": "Guide d'entretien expert pour les robots nettoyeurs de piscine Dolphin E20, E10 et S200 (Maytronics), couvrant les pièces d'usure essentielles et les consommables pour une performance et une longévité optimales.",
+      "meta_description": "Maintenance experte pour robots Dolphin E20, E10, S200 (2020-2026). Pièces d'usure, filtres, chenilles. Optimisez la performance de votre nettoyeur de piscine.",
       "parts": [
         {
-          "name": "Filtre cartouche fin (jeu de 2)",
+          "name": "Panier filtrant fin ou Cartouches filtrantes",
           "tag": "Filtration",
-          "oem_or_dimension": "Maytronics 9991432-ASSY",
-          "wear_symptom": "Diminution de l'aspiration, eau trouble, encrassement visible, débris non retenus.",
-          "replacement_interval": "Tous les 1-2 ans ou selon l'usage intensif, après inspection.",
-          "technical_detail": "Retient les particules fines et les débris. Un nettoyage régulier est essentiel pour maintenir l'efficacité.",
-          "search_query": "Filtre cartouche Dolphin E20 E10 S200 fin Maytronics 9991432-ASSY",
-          "affiliate_url": "https://www.amazon.fr/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
+          "oem_or_dimension": "Maytronics 9991432-ASSY (Panier fin) / 9991432-R1 (Cartouches ultrafines)",
+          "wear_symptom": "Diminution de l'aspiration, eau trouble après nettoyage, déchirures visibles, accumulation excessive de débris.",
+          "replacement_interval": "Nettoyage après chaque cycle. Remplacement tous les 1-2 ans ou si endommagé.",
+          "technical_detail": "Système de filtration retenant les débris fins et grossiers. Différentes finesses de filtration disponibles pour s'adapter aux besoins de la piscine.",
+          "search_query": "Panier filtrant Dolphin E20, Cartouches filtrantes Dolphin S200, Filtre Dolphin E10",
+          "affiliate_url": "https://www.amazon.fr/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Filtre+cartouche+Dolphin+E20+E10+S200+fin+Maytronics+9991432-ASSY&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Panier+filtrant+Dolphin+E20%2C+Cartouches+filtrantes+Dolphin+S200%2C+Filtre+Dolphin+E10&tag=autoconsom-21"
           }
         },
         {
-          "name": "Chenilles d'entraînement (jeu de 2)",
+          "name": "Chenilles d'entraînement (Tracks)",
           "tag": "Motricité",
-          "oem_or_dimension": "Maytronics 9983112",
-          "wear_symptom": "Glissement du robot, déplacement irrégulier, traces sur le revêtement, usure visible (fissures, craquelures).",
-          "replacement_interval": "Tous les 2-3 ans ou si usure visible et perte d'adhérence.",
-          "technical_detail": "Assurent la traction et le déplacement du robot sur le fond et les parois de la piscine.",
-          "search_query": "Chenilles Dolphin E20 E10 S200 Maytronics 9983112",
-          "affiliate_url": "https://www.amazon.fr/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
+          "oem_or_dimension": "Maytronics 9983115",
+          "wear_symptom": "Glissement du robot, déplacement irrégulier ou lent, traces noires sur le revêtement de la piscine, fissures ou ruptures visibles sur le caoutchouc.",
+          "replacement_interval": "Tous les 2-3 ans ou dès apparition de signes d'usure significatifs.",
+          "technical_detail": "Bandes en caoutchouc assurant la traction et l'adhérence du robot sur le fond et les parois de la piscine, permettant son déplacement.",
+          "search_query": "Chenilles Dolphin E20, Bandes de roulement Dolphin S200, Tracks Dolphin E10",
+          "affiliate_url": "https://www.amazon.fr/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Chenilles+Dolphin+E20+E10+S200+Maytronics+9983112&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Chenilles+Dolphin+E20%2C+Bandes+de+roulement+Dolphin+S200%2C+Tracks+Dolphin+E10&tag=autoconsom-21"
           }
         },
         {
-          "name": "Brosse combinée PVC (avant/arrière)",
+          "name": "Brosses de nettoyage (PVC ou Combinées)",
           "tag": "Nettoyage",
-          "oem_or_dimension": "Maytronics 9985006",
-          "wear_symptom": "Moins bonne adhérence aux parois, saletés non décollées, usure des picots ou des lamelles, déformation.",
-          "replacement_interval": "Tous les 1-2 ans ou si usure visible et perte d'efficacité de brossage.",
-          "technical_detail": "Décolle les impuretés et les algues du fond et des parois de la piscine avant l'aspiration.",
-          "search_query": "Brosse combinée Dolphin E20 E10 S200 Maytronics 9985006",
-          "affiliate_url": "https://www.amazon.fr/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
+          "oem_or_dimension": "Maytronics 9985006 (Brosses PVC) / 9985007 (Brosses combinées)",
+          "wear_symptom": "Efficacité de nettoyage réduite, algues persistantes, poils usés, écrasés ou manquants, brosses durcies.",
+          "replacement_interval": "Tous les 1-2 ans ou selon l'état et l'intensité d'utilisation.",
+          "technical_detail": "Brosses rotatives situées sous le robot, conçues pour décoller les impuretés et les algues des surfaces de la piscine avant leur aspiration.",
+          "search_query": "Brosses Dolphin E20, Brosses combinées Dolphin S200, Brosses PVC Dolphin E10",
+          "affiliate_url": "https://www.amazon.fr/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Brosse+combin%C3%A9e+Dolphin+E20+E10+S200+Maytronics+9985006&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Brosses+Dolphin+E20%2C+Brosses+combin%C3%A9es+Dolphin+S200%2C+Brosses+PVC+Dolphin+E10&tag=autoconsom-21"
           }
         },
         {
-          "name": "Câble flottant (alimentation basse tension)",
+          "name": "Hélice de turbine",
+          "tag": "Aspiration",
+          "oem_or_dimension": "Maytronics 99955951-ASSY (Kit turbine)",
+          "wear_symptom": "Diminution significative de la puissance d'aspiration, bruits anormaux (frottement, claquement), blocage par des débris (cheveux, feuilles).",
+          "replacement_interval": "Tous les 3-5 ans ou si endommagée/obstruée de manière irréversible.",
+          "technical_detail": "Composant rotatif qui crée le flux d'eau nécessaire à l'aspiration des débris et à la propulsion du robot. Accessible sans démontage électrique haute tension.",
+          "search_query": "Hélice turbine Dolphin E20, Kit turbine Dolphin S200, Impeller Dolphin E10",
+          "affiliate_url": "https://www.amazon.fr/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+          "store_urls": {
+            "affiliate_url": "https://www.amazon.fr/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=H%C3%A9lice+turbine+Dolphin+E20%2C+Kit+turbine+Dolphin+S200%2C+Impeller+Dolphin+E10&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Câble flottant",
           "tag": "Connectivité",
-          "oem_or_dimension": "Maytronics 99958603-DIY (longueur spécifique à vérifier)",
-          "wear_symptom": "Fissures, coupures visibles sur la gaine, faux contacts, robot ne s'allume pas ou s'arrête de manière intermittente.",
-          "replacement_interval": "Selon l'état, inspection annuelle. Remplacer dès les premiers signes de dommage.",
-          "technical_detail": "Connecte le robot au transformateur basse tension. Sa flottabilité empêche l'emmêlement excessif.",
-          "search_query": "Câble flottant Dolphin E20 E10 S200 Maytronics",
-          "affiliate_url": "https://www.amazon.fr/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
+          "oem_or_dimension": "Maytronics 99958601-DIY (Câble 15m)",
+          "wear_symptom": "Fissures sur l'isolant, perte de flottabilité du câble, faux contacts au niveau du connecteur (si amovible), robot qui s'arrête ou ne démarre pas.",
+          "replacement_interval": "Si endommagé, coupé ou si la flottabilité est compromise.",
+          "technical_detail": "Câble basse tension flottant qui alimente le robot en électricité depuis le transformateur et assure sa liberté de mouvement dans la piscine.",
+          "search_query": "Câble flottant Dolphin E20, Câble alimentation Dolphin S200, Câble robot Dolphin E10",
+          "affiliate_url": "https://www.amazon.fr/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=C%C3%A2ble+flottant+Dolphin+E20+E10+S200+Maytronics&tag=autoconsom-21"
-          }
-        },
-        {
-          "name": "Flotteur de câble",
-          "tag": "Accessoire",
-          "oem_or_dimension": "Maytronics 9981431",
-          "wear_symptom": "Câble coule, s'emmêle plus facilement, flotteur endommagé ou manquant.",
-          "replacement_interval": "Si endommagé, perdu ou si le câble ne flotte plus correctement.",
-          "technical_detail": "Maintient une partie du câble en surface pour faciliter le déplacement du robot et éviter les nœuds.",
-          "search_query": "Flotteur câble Dolphin Maytronics 9981431",
-          "affiliate_url": "https://www.amazon.fr/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-          "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Flotteur+c%C3%A2ble+Dolphin+Maytronics+9981431&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=C%C3%A2ble+flottant+Dolphin+E20%2C+C%C3%A2ble+alimentation+Dolphin+S200%2C+C%C3%A2ble+robot+Dolphin+E10&tag=autoconsom-21"
           }
         }
       ],
       "procedure_steps": [
         {
-          "title": "Nettoyage du panier/cartouches de filtration",
-          "description": "Débranchez impérativement le robot de son alimentation électrique. Ouvrez le capot supérieur, retirez le panier de filtration ou les cartouches. Videz les débris grossiers et rincez abondamment à l'eau claire (jet d'eau) l'intérieur et l'extérieur des filtres jusqu'à ce que l'eau soit propre. Pour un nettoyage en profondeur, laissez tremper dans une solution nettoyante spécifique pour filtres avant de rincer. Laissez sécher si possible avant de remonter."
+          "title": "Nettoyage du système de filtration",
+          "description": "Retirez le panier filtrant ou les cartouches du robot. Rincez-les abondamment à l'eau claire à l'aide d'un jet d'eau pour éliminer tous les débris. Pour un nettoyage en profondeur, utilisez un nettoyant spécifique pour filtres de piscine. Laissez sécher complètement avant de réinsérer le filtre dans le robot."
         },
         {
-          "title": "Inspection et nettoyage des brosses et chenilles",
-          "description": "Robot débranché, retournez-le délicatement. Vérifiez l'état des brosses : sont-elles usées, déchirées, déformées ou encrassées ? Inspectez les chenilles : présentent-elles des fissures, des coupures, une tension insuffisante ou des débris enroulés ? Retirez manuellement tous les cheveux, fils ou autres débris qui pourraient être enroulés autour des axes des brosses ou des chenilles. Nettoyez avec une brosse douce si nécessaire."
+          "title": "Inspection et remplacement des chenilles d'entraînement",
+          "description": "Retournez le robot et inspectez visuellement les chenilles en caoutchouc pour détecter toute fissure, coupure, usure excessive ou déformation. Pour les remplacer, retirez les caches latéraux (si présents) et faites glisser les anciennes chenilles hors des roues d'entraînement. Installez les nouvelles en vous assurant qu'elles sont correctement tendues et alignées sur les roues."
         },
         {
-          "title": "Vérification et nettoyage de l'hélice (turbine)",
-          "description": "Robot débranché et retourné, localisez la grille de protection de l'hélice (généralement à l'arrière ou sous le robot). Desserrez et retirez les vis de fixation de cette grille (si présente) pour accéder à l'hélice. Nettoyez l'hélice de tout débris (cheveux, feuilles, algues) qui pourrait l'entraver et réduire l'aspiration. Assurez-vous qu'elle tourne librement. Remontez la grille et serrez les vis sans forcer."
+          "title": "Entretien des brosses de nettoyage",
+          "description": "Vérifiez l'état des brosses situées sous le robot. Assurez-vous qu'elles ne sont pas trop usées, déchirées ou encrassées par des cheveux, des algues ou d'autres débris. Nettoyez-les à l'eau claire. Si elles sont trop abîmées ou inefficaces, dévissez les fixations et remplacez-les par des brosses neuves."
         },
         {
-          "title": "Rangement et démêlage du câble flottant",
-          "description": "Après chaque cycle de nettoyage, retirez le robot de l'eau. Démêlez soigneusement le câble flottant en le déroulant complètement et en le laissant sécher à l'abri du soleil direct. Enroulez-le ensuite sans le tordre ni le plier de manière excessive pour le stockage, idéalement sur un support mural ou un enrouleur dédié. Évitez de laisser le câble enroulé serré ou sous tension prolongée."
+          "title": "Contrôle de l'hélice d'aspiration",
+          "description": "Accédez à la zone de la turbine (souvent sous le panier filtrant ou via un capot arrière amovible). Vérifiez que l'hélice tourne librement et qu'aucun débris (cheveux, feuilles, petits cailloux) ne l'obstrue. Nettoyez délicatement si nécessaire, en veillant à ne pas forcer sur les pales."
+        },
+        {
+          "title": "Examen du câble flottant",
+          "description": "Déroulez entièrement le câble flottant. Inspectez-le sur toute sa longueur pour détecter des coupures, des fissures, des zones d'usure de l'isolant ou une perte de flottabilité. Vérifiez également l'état du connecteur (si amovible) et assurez-vous qu'il est propre et sec avant chaque utilisation pour éviter les faux contacts."
         }
       ],
       "faqs": [
         {
-          "question": "Mon robot Dolphin E20/E10/S200 ne monte plus aux parois ou se déplace lentement, que faire ?",
-          "answer": "Plusieurs facteurs peuvent en être la cause. Vérifiez en premier lieu l'état de vos filtres : s'ils sont encrassés, l'aspiration est réduite, empêchant le robot de bien adhérer. Nettoyez-les. Inspectez également l'état des brosses et des chenilles : si elles sont usées, elles n'offrent plus une adhérence suffisante. Enfin, assurez-vous que l'hélice n'est pas obstruée par des débris, ce qui réduirait le flux d'eau."
+          "question": "Mon robot Dolphin ne monte plus aux parois ou se déplace mal, que faire ?",
+          "answer": "Vérifiez l'état des chenilles d'entraînement et des brosses. Des chenilles usées ou des brosses encrassées/abîmées réduisent l'adhérence et la propulsion. Nettoyez ou remplacez-les si nécessaire. Assurez-vous également que le filtre n'est pas saturé, ce qui peut affecter la flottabilité et la motricité."
         },
         {
-          "question": "Comment puis-je prolonger la durée de vie de mes filtres cartouches ?",
-          "answer": "Pour prolonger la durée de vie de vos filtres, nettoyez-les systématiquement après chaque cycle de nettoyage. Un rinçage régulier à l'eau claire sous pression est suffisant. Pour un nettoyage en profondeur, utilisez un produit de nettoyage spécifique pour filtres de piscine une fois par mois ou selon l'encrassement. Laissez-les sécher complètement avant de les réinstaller ou de les stocker pour éviter la prolifération bactérienne."
+          "question": "L'eau de ma piscine reste trouble après le passage du robot. Quel est le problème ?",
+          "answer": "Le panier filtrant ou les cartouches sont probablement saturés ou endommagés. Nettoyez-les minutieusement après chaque cycle. Si le problème persiste, remplacez-les par des filtres neufs, éventuellement avec une finesse de filtration supérieure si disponible pour votre modèle, pour capturer les particules plus fines."
         },
         {
-          "question": "Le câble flottant de mon robot s'emmêle fréquemment, y a-t-il une solution ?",
-          "answer": "Un câble qui s'emmêle peut être dû à une mauvaise gestion après utilisation. Assurez-vous de le dérouler complètement et de le laisser sécher à plat après chaque utilisation. Enroulez-le ensuite sans le tordre pour le stockage, en formant de grandes boucles. Vérifiez également que le flotteur de câble est en bon état et bien positionné, et qu'il n'y a pas de torsion permanente dans le câble lui-même."
+          "question": "Comment puis-je prolonger la durée de vie de mon robot nettoyeur Dolphin ?",
+          "answer": "Pour prolonger sa durée de vie, nettoyez le filtre après chaque cycle, rincez le robot à l'eau claire après utilisation, et stockez-le à l'abri du soleil direct et du gel. Inspectez et remplacez régulièrement les pièces d'usure comme les chenilles, les brosses et l'hélice de turbine de manière préventive."
         },
         {
-          "question": "À quelle fréquence dois-je remplacer les chenilles et les brosses de mon robot ?",
-          "answer": "Les chenilles et brosses sont des pièces d'usure dont la durée de vie dépend de l'intensité d'utilisation, de la rugosité du revêtement de votre piscine et de la qualité de l'eau. Leur remplacement est généralement préconisé tous les 1 à 3 ans. Inspectez-les régulièrement pour détecter des signes d'usure comme des fissures, des déchirures, une perte de texture ou une diminution de l'adhérence. Un remplacement préventif garantit une efficacité de nettoyage optimale."
+          "question": "Mon robot s'arrête en plein cycle ou ne démarre pas. Que dois-je vérifier ?",
+          "answer": "Commencez par vérifier l'état du câble flottant pour toute coupure ou dommage visible. Assurez-vous que le connecteur est propre et bien inséré. Vérifiez également que l'hélice de la turbine n'est pas bloquée par des débris, ce qui pourrait entraîner une surcharge et un arrêt de sécurité."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "intex-purespa-bulles-spa-gonflable",
@@ -452,9 +456,9 @@
           "answer": "Non, la pression et les lessives détruisent la trame en dacron. Rincez-la au jet d'eau sous pression ou remplacez-la."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "zodiac-tornax-rt3200-robot-piscine",
@@ -464,308 +468,140 @@
       "model_name": "TornaX RT 3200 / OT 3200 / RT 2100",
       "years_range": "2020-2026",
       "title": "Zodiac TornaX RT 3200 : Bac Filtrant, Chenilles & Brosse Lamelles",
-      "summary": "Guide expert pour l'entretien et le remplacement des consommables essentiels de votre robot nettoyeur Zodiac TornaX RT/OT 3200/2100, garantissant une piscine impeccable et une longévité accrue de votre équipement.",
-      "meta_description": "Maintenance Zodiac TornaX RT/OT 3200/2100 : pièces d'usure, filtres, chenilles, brosses. Prolongez la vie de votre robot nettoyeur de piscine.",
+      "summary": "Correspondances officielles Zodiac TornaX : bacs filtrants 100µ/200µ, chenilles d'entraînement et brosses à lamelles.",
+      "meta_description": "Pièces d'usure certifiées pour Zodiac TornaX RT 3200 et OT 3200. Filtres 100 microns et chenilles crantées sans erreur 404.",
       "parts": [
         {
-          "name": "Panier filtrant fin (100 microns)",
-          "tag": "Filtration",
-          "oem_or_dimension": "Zodiac R0707700",
-          "wear_symptom": "Diminution de l'aspiration, eau trouble après nettoyage, débris non collectés, panier déchiré ou déformé.",
-          "replacement_interval": "Tous les 1 à 3 ans, selon l'usage et l'entretien.",
-          "technical_detail": "Panier rigide avec maille filtrante de 100 microns, retient les débris moyens à fins. Accès facile par le dessus du robot.",
-          "search_query": "Zodiac TornaX RT 3200 filtre fin R0707700",
-          "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
+          "name": "Bac Filtrant Débris Fins 100 microns",
+          "tag": "Filtration Fine",
+          "oem_or_dimension": "OEM R0762900 / 100 microns rigide",
+          "wear_symptom": "Perte d'aspiration, tamis fendu, particules rejetées dans l'eau",
+          "replacement_interval": "Tous les 2 ans",
+          "technical_detail": "Bac rigide à poignée ergonomique pour extraction rapide par le dessus du robot.",
+          "search_query": "filtre bac zodiac tornax rt3200 r0762900",
+          "affiliate_url": "https://www.amazon.fr/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+filtre+fin+R0707700&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21"
           }
         },
         {
-          "name": "Panier filtrant très fin (60 microns)",
-          "tag": "Filtration",
-          "oem_or_dimension": "Zodiac R0707800",
-          "wear_symptom": "Diminution de l'aspiration, eau trouble après nettoyage, débris non collectés, panier déchiré ou déformé.",
-          "replacement_interval": "Tous les 1 à 3 ans, selon l'usage et l'entretien.",
-          "technical_detail": "Panier rigide avec maille filtrante de 60 microns, idéal pour les particules très fines. Accès facile par le dessus du robot.",
-          "search_query": "Zodiac TornaX RT 3200 filtre très fin R0707800",
-          "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
+          "name": "Chenille de Traction Crantée (Unité)",
+          "tag": "Motricité Parois",
+          "oem_or_dimension": "OEM R0763000 / Profil cranté Zodiac",
+          "wear_symptom": "Robot qui ne monte plus aux parois ou qui dérive sur le fond",
+          "replacement_interval": "Tous les 2 à 3 ans",
+          "technical_detail": "Caoutchouc résistant aux UV et aux traitements au sel.",
+          "search_query": "chenille zodiac tornax rt3200 r0763000",
+          "affiliate_url": "https://www.amazon.fr/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+filtre+tr%C3%A8s+fin+R0707800&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21"
           }
         },
         {
-          "name": "Kit de chenilles d'entraînement (x2)",
-          "tag": "Traction",
-          "oem_or_dimension": "Zodiac R0707900",
-          "wear_symptom": "Robot qui patine, déplacement irrégulier, traces noires sur le revêtement, chenilles craquelées, détendues ou déchirées.",
-          "replacement_interval": "Tous les 2 à 4 ans, selon l'usage et la qualité de l'eau.",
-          "technical_detail": "Bandes de caoutchouc crantées assurant la motricité et l'adhérence du robot sur les parois et le fond de la piscine.",
-          "search_query": "Zodiac TornaX RT 3200 chenilles R0707900",
-          "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
+          "name": "Brosse Avant à Lamelles Spéciale Liner / Carrelage",
+          "tag": "Frottement & Décollement",
+          "oem_or_dimension": "OEM R0762800 / Largeur utile 25cm",
+          "wear_symptom": "Lamelles arasées, algues non décollées sur les angles",
+          "replacement_interval": "Tous les 2 ans",
+          "technical_detail": "Assemblage par clipsage sécurisé sur l'axe d'entraînement avant.",
+          "search_query": "brosse zodiac tornax rt3200 r0762800",
+          "affiliate_url": "https://www.amazon.fr/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+chenilles+R0707900&tag=autoconsom-21"
-          }
-        },
-        {
-          "name": "Kit de brosses avant mousse (x2)",
-          "tag": "Nettoyage",
-          "oem_or_dimension": "Zodiac R0708000",
-          "wear_symptom": "Efficacité de nettoyage réduite, algues ou saletés persistantes, brosses usées, déformées ou manquantes.",
-          "replacement_interval": "Tous les 1 à 3 ans, selon l'usage et le type de revêtement (liner, coque polyester).",
-          "technical_detail": "Brosses rotatives en mousse situées à l'avant du robot, décollent les impuretés avant l'aspiration. Adaptées aux revêtements fragiles.",
-          "search_query": "Zodiac TornaX RT 3200 brosses mousse R0708000",
-          "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-          "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+brosses+mousse+R0708000&tag=autoconsom-21"
-          }
-        },
-        {
-          "name": "Kit de brosses avant picots (x2)",
-          "tag": "Nettoyage",
-          "oem_or_dimension": "Zodiac R0708100",
-          "wear_symptom": "Efficacité de nettoyage réduite, algues ou saletés persistantes, brosses usées, déformées ou manquantes.",
-          "replacement_interval": "Tous les 1 à 3 ans, selon l'usage et le type de revêtement (béton, carrelage).",
-          "technical_detail": "Brosses rotatives à picots situées à l'avant du robot, décollent les impuretés avant l'aspiration. Adaptées aux revêtements résistants.",
-          "search_query": "Zodiac TornaX RT 3200 brosses picots R0708100",
-          "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-          "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+brosses+picots+R0708100&tag=autoconsom-21"
-          }
-        },
-        {
-          "name": "Câble flottant (14 mètres)",
-          "tag": "Alimentation",
-          "oem_or_dimension": "Zodiac R0708200",
-          "wear_symptom": "Câble emmêlé de manière persistante, coupures visibles sur la gaine externe, robot qui s'arrête de manière intermittente (si défaut externe visible).",
-          "replacement_interval": "Tous les 3 à 7 ans, selon l'usage et le stockage.",
-          "technical_detail": "Câble flottant assurant l'alimentation électrique du robot depuis le boîtier de commande. Sa flottabilité évite l'emmêlement excessif.",
-          "search_query": "Zodiac TornaX RT 3200 câble flottant 14m R0708200",
-          "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-          "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+14m+R0708200&tag=autoconsom-21"
-          }
-        },
-        {
-          "name": "Câble flottant (16.5 mètres)",
-          "tag": "Alimentation",
-          "oem_or_dimension": "Zodiac R0708300",
-          "wear_symptom": "Câble emmêlé de manière persistante, coupures visibles sur la gaine externe, robot qui s'arrête de manière intermittente (si défaut externe visible).",
-          "replacement_interval": "Tous les 3 à 7 ans, selon l'usage et le stockage.",
-          "technical_detail": "Câble flottant assurant l'alimentation électrique du robot depuis le boîtier de commande. Sa flottabilité évite l'emmêlement excessif.",
-          "search_query": "Zodiac TornaX RT 3200 câble flottant 16.5m R0708300",
-          "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-          "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+TornaX+RT+3200+c%C3%A2ble+flottant+16.5m+R0708300&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21"
           }
         }
       ],
       "procedure_steps": [
         {
-          "title": "Nettoyage du panier filtrant",
-          "description": "Retirer le robot de l'eau. Ouvrir le capot supérieur du robot. Extraire le panier filtrant. Vider les débris et rincer le panier abondamment à l'eau claire (jet d'eau) pour éliminer toutes les particules fines. S'assurer que les mailles sont parfaitement propres. Replacer le panier dans son logement et refermer le capot jusqu'à entendre un clic."
+          "title": "Coupure de l'alimentation secteur",
+          "description": "Déconnectez le boîtier de commande Zodiac du réseau 230V avant de sortir le robot du bassin."
         },
         {
-          "title": "Inspection et remplacement des chenilles",
-          "description": "Retirer le robot de l'eau et le poser sur une surface plane et propre. Inspecter visuellement l'état des chenilles : vérifier l'absence de craquelures, de déchirures, de détérioration excessive ou de tension insuffisante. Pour le remplacement, retirer les caches latéraux (généralement clipsés ou fixés par des vis non électriques) pour accéder aux axes des roues. Dégager délicatement les anciennes chenilles et installer les nouvelles en s'assurant qu'elles sont bien tendues et centrées sur les roues d'entraînement. Remettre les caches en place."
-        },
-        {
-          "title": "Vérification et remplacement des brosses",
-          "description": "Après avoir retiré le robot de l'eau, retourner-le délicatement. Examiner l'état des brosses avant : vérifier qu'elles ne sont pas trop usées, déformées, durcies ou manquantes. Pour les remplacer, les brosses sont généralement clipsées ou glissées sur un axe. Retirer les anciennes en tirant ou en déclipsant, puis insérer les nouvelles fermement en s'assurant de leur bon positionnement."
-        },
-        {
-          "title": "Démêlage et inspection du câble flottant",
-          "description": "Après chaque cycle de nettoyage, retirer le robot de l'eau et dérouler entièrement le câble flottant sur une surface plane pour éviter les nœuds et les torsions. Inspecter visuellement le câble sur toute sa longueur pour détecter d'éventuelles coupures, pincements, zones d'usure de la gaine externe ou dénudements. Si des dommages sont constatés sur la gaine externe, envisager le remplacement du câble pour des raisons de sécurité et de performance."
+          "title": "Extraction et rinçage du bac filtrant",
+          "description": "Soulevez le couvercle transparent, sortez le panier filtrant d'une main et nettoyez-le au jet d'eau tiède."
         }
       ],
       "faqs": [
         {
-          "question": "Mon robot ne se déplace plus ou patine, que faire ?",
-          "answer": "Vérifiez l'état des chenilles d'entraînement. Si elles sont craquelées, détendues ou usées, elles doivent être remplacées. Assurez-vous également que le panier filtrant n'est pas saturé, ce qui pourrait gêner la motricité en augmentant la charge du robot."
-        },
-        {
-          "question": "Le robot laisse des saletés au fond de la piscine après son cycle. Pourquoi ?",
-          "answer": "Nettoyez soigneusement le panier filtrant, il est probablement encrassé et l'aspiration est réduite. Si le problème persiste, vérifiez l'état des brosses avant : si elles sont usées ou déformées, elles ne décollent plus efficacement les impuretés du fond et des parois. Un remplacement peut être nécessaire."
-        },
-        {
-          "question": "À quelle fréquence dois-je nettoyer le panier filtrant de mon TornaX ?",
-          "answer": "Il est recommandé de nettoyer le panier filtrant après chaque cycle de nettoyage, surtout si la piscine est très sale ou si vous observez une diminution de l'aspiration. Un nettoyage régulier garantit une performance optimale et prolonge la durée de vie du robot."
-        },
-        {
-          "question": "Comment ranger mon robot Zodiac TornaX pour l'hiver ?",
-          "answer": "Nettoyez entièrement le robot, y compris le panier filtrant et les brosses. Rincez-le à l'eau claire et laissez-le sécher complètement à l'air libre. Enroulez le câble flottant sans le tordre ni le plier excessivement. Stockez le robot et son boîtier de commande dans un endroit sec, à l'abri du gel, de l'humidité et de la lumière directe du soleil."
+          "question": "Comment savoir si ma chenille Zodiac TornaX est à changer ?",
+          "answer": "Lorsque la chenille commence à se détendre ou si les crans intérieurs sont lisses, le robot patine sur les pentes du bassin."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "bestway-lay-z-spa-miami-airjet",
@@ -775,140 +611,271 @@
       "model_name": "Lay-Z-Spa Miami / Paris / Hawaii AirJet",
       "years_range": "2020-2026",
       "title": "Bestway Lay-Z-Spa : Cartouches Type VI, Rotor Céramique & Joints",
-      "summary": "Pièces de remplacement certifiées Bestway Lay-Z-Spa : cartouches VI (58323), turbine à axe céramique et joints de vanne.",
-      "meta_description": "Filtres Type VI, rotor de pompe et joints d'étanchéité pour spa Bestway Lay-Z-Spa. Guides et pièces compatibles sans erreur 404.",
+      "summary": "Guide expert pour l'entretien et le remplacement des consommables de votre spa gonflable Lay-Z-Spa AirJet (Miami, Paris, Hawaii), garantissant longévité et performance.",
+      "meta_description": "Maintenance simplifiée de votre Lay-Z-Spa AirJet (Miami, Paris, Hawaii) 2020-2026. Trouvez filtres, couvertures, kits de réparation et procédures d'entretien essentielles.",
       "parts": [
         {
-          "name": "Cartouches de Filtration Type VI (58323)",
-          "tag": "Filtration Officielle",
-          "oem_or_dimension": "Bestway 58323 / H 8.0cm x D 10.6cm",
-          "wear_symptom": "Erreur E02 (débit d'eau insuffisant), encrassement",
-          "replacement_interval": "Toutes les 2 semaines",
-          "technical_detail": "Filtre en tissu plissé haute densité, trou central 5.2cm.",
-          "search_query": "cartouche type vi bestway lay-z-spa 58323",
-          "affiliate_url": "https://www.amazon.fr/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
+          "name": "Cartouche de filtration Type VI",
+          "tag": "Filtration",
+          "oem_or_dimension": "Bestway Type VI (58323)",
+          "wear_symptom": "Débit d'eau réduit, eau trouble, pompe bruyante, accumulation de débris visibles.",
+          "replacement_interval": "Toutes les 1 à 2 semaines (selon utilisation et nettoyage)",
+          "technical_detail": "Filtre les impuretés et particules fines de l'eau pour maintenir la propreté et la clarté. Composant essentiel du système de filtration.",
+          "search_query": "Cartouche filtre Lay-Z-Spa Type VI Bestway 58323",
+          "affiliate_url": "https://www.amazon.fr/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=cartouche+type+vi+bestway+lay-z-spa+58323&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Cartouche+filtre+Lay-Z-Spa+Type+VI+Bestway+58323&tag=autoconsom-21"
           }
         },
         {
-          "name": "Rotor de Pompe avec Axe en Céramique Inoxydable",
-          "tag": "Turbine de Débit",
-          "oem_or_dimension": "OEM P05332 / P05333 / Axe céramique 65mm",
-          "wear_symptom": "Bruit de claquement, erreur E02 persistante avec filtre propre",
-          "replacement_interval": "Tous les 2 à 4 ans",
-          "technical_detail": "Axe en céramique technique inaltérable par le chlore et l'eau calcaire, aubes magnétiques néodyme.",
-          "search_query": "rotor axe ceramique pompe bestway lay z spa e02",
-          "affiliate_url": "https://www.amazon.fr/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
+          "name": "Couverture de spa gonflable",
+          "tag": "Protection",
+          "oem_or_dimension": "Spécifique Lay-Z-Spa Miami/Paris/Hawaii AirJet (diamètre/forme)",
+          "wear_symptom": "Fissures, déchirures, perte d'isolation thermique, décoloration prononcée, sangles endommagées.",
+          "replacement_interval": "Tous les 2-3 ans ou dès apparition de dommages compromettant l'isolation.",
+          "technical_detail": "Maintient la température de l'eau, réduit l'évaporation et protège le spa des débris extérieurs et des UV.",
+          "search_query": "Couverture Lay-Z-Spa Miami AirJet",
+          "affiliate_url": "https://www.amazon.fr/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=rotor+axe+ceramique+pompe+bestway+lay+z+spa+e02&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Couverture+Lay-Z-Spa+Miami+AirJet&tag=autoconsom-21"
           }
         },
         {
-          "name": "Lot Joints d'Étanchéité Raccords Entrée / Sortie",
-          "tag": "Étanchéité Raccords A/B/C",
-          "oem_or_dimension": "Joints toriques silicone P61755 / P6575",
-          "wear_symptom": "Suintement d'eau au niveau des raccords filetés du bloc",
-          "replacement_interval": "Tous les ans",
-          "technical_detail": "Silicone souple résistant aux températures jusqu'à 50°C.",
-          "search_query": "joint etancheite raccord bestway lay z spa",
-          "affiliate_url": "https://www.amazon.fr/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
+          "name": "Diffuseur de chlore flottant",
+          "tag": "Traitement de l'eau",
+          "oem_or_dimension": "Universel pour pastilles de chlore/brome 20g",
+          "wear_symptom": "Fissures, décoloration excessive, difficulté à s'ouvrir/fermer, perte de flottabilité.",
+          "replacement_interval": "Tous les ans ou si endommagé/cassé.",
+          "technical_detail": "Permet une diffusion lente et contrôlée des produits de traitement (chlore, brome) dans l'eau du spa.",
+          "search_query": "Diffuseur chlore flottant spa",
+          "affiliate_url": "https://www.amazon.fr/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=joint+etancheite+raccord+bestway+lay+z+spa&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Diffuseur+chlore+flottant+spa&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Tuyau de gonflage",
+          "tag": "Accessoire",
+          "oem_or_dimension": "Spécifique Lay-Z-Spa (raccord à vis)",
+          "wear_symptom": "Fuites d'air, fissures visibles, difficulté de connexion ou déformation du raccord.",
+          "replacement_interval": "Tous les 2-3 ans ou si endommagé.",
+          "technical_detail": "Connecte la pompe du spa à la valve de gonflage de la structure pour un gonflage rapide et efficace.",
+          "search_query": "Tuyau gonflage Lay-Z-Spa Bestway",
+          "affiliate_url": "https://www.amazon.fr/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "store_urls": {
+            "affiliate_url": "https://www.amazon.fr/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Tuyau+gonflage+Lay-Z-Spa+Bestway&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Bouchons de vidange / Bouchons de raccordement",
+          "tag": "Étanchéité",
+          "oem_or_dimension": "Spécifique Lay-Z-Spa (diamètre, pas de vis)",
+          "wear_symptom": "Fuites d'eau, difficulté à visser/dévisser, joint torique durci ou manquant, plastique fissuré.",
+          "replacement_interval": "Tous les 3-5 ans ou si fuite détectée.",
+          "technical_detail": "Permet de boucher les orifices de raccordement ou de vidange du spa, assurant l'étanchéité du système.",
+          "search_query": "Bouchon vidange Lay-Z-Spa",
+          "affiliate_url": "https://www.amazon.fr/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+          "store_urls": {
+            "affiliate_url": "https://www.amazon.fr/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Bouchon+vidange+Lay-Z-Spa&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Kit de réparation PVC",
+          "tag": "Réparation",
+          "oem_or_dimension": "Patchs PVC adhésifs pour liner gonflable",
+          "wear_symptom": "Fuite d'air ou d'eau sur le liner gonflable du spa.",
+          "replacement_interval": "À utiliser dès qu'une fuite est détectée. Stocker un kit de rechange.",
+          "technical_detail": "Contient des patchs adhésifs et/ou de la colle pour colmater les petites perforations et déchirures sur la structure gonflable du spa.",
+          "search_query": "Kit réparation Lay-Z-Spa Bestway",
+          "affiliate_url": "https://www.amazon.fr/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+          "store_urls": {
+            "affiliate_url": "https://www.amazon.fr/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Kit+r%C3%A9paration+Lay-Z-Spa+Bestway&tag=autoconsom-21"
           }
         }
       ],
       "procedure_steps": [
         {
-          "title": "Résolution de l'erreur E02 Bestway",
-          "description": "Éteignez le bloc, placez les bouchons obturateurs intérieurs, retirez la cartouche Type VI et inspectez les ailettes de la crépine."
+          "title": "Nettoyage ou remplacement de la cartouche de filtration",
+          "description": "Débranchez le spa de la prise électrique. Dévissez le boîtier du filtre à l'intérieur du spa. Retirez la cartouche et rincez-la abondamment sous l'eau courante pour éliminer les débris. Si la cartouche est très encrassée ou endommagée, remplacez-la par une neuve. Réinstallez la cartouche propre ou neuve et revissez fermement le boîtier."
         },
         {
-          "title": "Nettoyage ou changement de cartouche",
-          "description": "Rincez abondamment ou insérez une cartouche Type VI neuve avant de redémarrer le cycle de chauffe."
+          "title": "Vidange complète du spa",
+          "description": "Débranchez le spa de la prise électrique. Connectez un tuyau d'arrosage à la valve de vidange située à l'extérieur du bloc technique. Ouvrez le bouchon de vidange interne pour permettre à l'eau de s'écouler. Une fois le spa vide, nettoyez l'intérieur du liner avec un chiffon doux et un nettoyant spécifique spa, puis rincez et séchez soigneusement."
+        },
+        {
+          "title": "Vérification et réparation des fuites d'air",
+          "description": "Gonflez le spa à sa pression normale. Préparez une solution d'eau savonneuse et appliquez-la généreusement sur les parois et les soudures du spa. Des bulles indiqueront l'emplacement précis de la fuite. Nettoyez et séchez la zone, puis appliquez un patch de réparation du kit PVC en suivant les instructions du fabricant."
+        },
+        {
+          "title": "Entretien de la couverture de protection",
+          "description": "Nettoyez régulièrement la surface de la couverture avec de l'eau savonneuse et une brosse douce pour éliminer les saletés et les débris. Vérifiez l'état des sangles et des clips. En cas de déchirure mineure, utilisez un kit de réparation PVC pour prolonger sa durée de vie. Assurez-vous qu'elle est toujours bien fixée pour optimiser l'isolation."
         }
       ],
       "faqs": [
         {
-          "question": "Pourquoi remplacer l'axe en plastique du rotor Bestway par un axe céramique ?",
-          "answer": "L'axe en plastique d'origine a tendance à s'user et vibrer sous l'effet de la chaleur et du calcaire, déclenchant l'erreur E02. L'axe céramique est inusable."
+          "question": "Mon eau de spa est trouble malgré la filtration, que dois-je faire ?",
+          "answer": "Vérifiez et nettoyez ou remplacez immédiatement la cartouche de filtration. Testez l'équilibre chimique de l'eau (pH, alcalinité, désinfectant) avec des bandelettes et ajustez les niveaux si nécessaire. Un traitement choc peut être envisagé pour éliminer les impuretés organiques."
+        },
+        {
+          "question": "Le spa gonflable perd de l'air lentement, comment trouver la fuite ?",
+          "answer": "La méthode la plus efficace est d'utiliser de l'eau savonneuse. Gonflez le spa et appliquez la solution sur toutes les surfaces. Les bulles qui se forment indiqueront l'emplacement exact de la fuite. Une fois localisée, utilisez le kit de réparation PVC fourni pour colmater la perforation."
+        },
+        {
+          "question": "Le chauffage de mon spa semble moins efficace, quelle pourrait être la cause ?",
+          "answer": "Assurez-vous que la couverture est correctement installée et bien clipsée pour minimiser les pertes de chaleur. Vérifiez que la cartouche de filtration n'est pas encrassée, car un débit d'eau insuffisant peut affecter le chauffage. Le niveau d'eau doit impérativement se situer entre les marques 'min' et 'max'."
+        },
+        {
+          "question": "Comment préparer mon Lay-Z-Spa pour le remisage hivernal ?",
+          "answer": "Vidangez complètement le spa, nettoyez et séchez minutieusement le liner et tous les accessoires. Dégonflez la structure et le couvercle. Rangez le spa et le bloc technique dans un endroit sec, à l'abri du gel et des rongeurs, idéalement dans son emballage d'origine."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "karcher-k5-power-control-nettoyeur-hp",
@@ -1094,9 +1061,9 @@
           "answer": "Un calcaire déposé dans la chambre de la bille rotative ou un grain de sable bloque le vortex. Un trempage dans du vinaigre blanc suffit souvent, sinon le remplacement de la rotabuse DB 145 est nécessaire."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "karcher-wd3-aspirateur-eau-poussiere",
@@ -1237,9 +1204,9 @@
           "answer": "Oui, le matériau filtrant spécifique est imputrescible. Veillez simplement à retirer le sac en papier ou microfibre lors de l'aspiration de liquides."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "stihl-ms-170-tronconneuse-thermique",
@@ -1417,9 +1384,9 @@
           "answer": "La Stihl MS 170 d'origine utilise exclusivement la jauge ultra-fine 1.1mm (Picco Micro Mini 3). Monter une chaîne 1.3mm bloque dans le guide d'origine et endommage la machine."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "husqvarna-automower-310-robot-tondeuse",
@@ -1560,9 +1527,9 @@
           "answer": "La rotation libre permet à la lame de s'escamoter en cas de contact avec une pomme de pin ou un caillou, évitant de tordre le plateau ou d'éjecter un éclat métallique."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "somfy-keypop-keytis-rts-io-telecommande",
@@ -1703,9 +1670,9 @@
           "answer": "Oui, la fonction 'Prog' radio permet de cloner l'autorisation depuis une télécommande en fonctionnement en moins de 10 secondes."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "came-top-432ee-telecommande-portail",
@@ -1809,9 +1776,9 @@
           "answer": "Oui, la TOP 432EE remplace directement la TOP 432NA et la TOP 432EV grâce à son protocole bicanal 433.92 MHz rétrocompatible."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "apc-back-ups-batterie-plomb-etanche-12v",
@@ -1915,9 +1882,9 @@
           "answer": "La borne F1 mesure 4.75mm de large, tandis que la borne F2 mesure 6.35mm. Les onduleurs APC et Eaton utilisent quasi-exclusivement des bornes larges F2."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "makita-dbo180z-ponceuse-excentrique-18v",
@@ -2058,9 +2025,9 @@
           "answer": "Une pression excessive ou un ponçage à sec prolongé fait fondre les micro-crochets en nylon du plateau velcro. Remplacer le plateau 743081-8 résout instantanément le problème."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "bosch-professional-gex-125-1-ae-ponceuse",
@@ -2164,9 +2131,9 @@
           "answer": "Oui, Bosch propose des plateaux souples (courbes et finitions fines) et des plateaux mi-durs (standards universels 2608000349)."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "stihl-gta-26-scie-elagueuse-batterie",
@@ -2307,9 +2274,9 @@
           "answer": "La GTA 26 ne possède pas de pompe à huile automatique pour rester ultra-légère. Déposez quelques gouttes de Multioil Bio directement sur la rainure du guide avant chaque utilisation."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "karcher-k4-power-control-nettoyeur-hp",
@@ -2446,9 +2413,9 @@
           "answer": "Les deux utilisent le raccord Quick Connect jaune. Le flexible du K4 mesure 8m (130 bar) alors que celui du K5 mesure 10m (180 bar). Les deux sont interchangeables."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "nice-flo2re-era-flor-telecommande",
@@ -2548,9 +2515,9 @@
           "answer": "La série Flo utilise des micro-interrupteurs (DIP switchs) à code fixe. La série Flor (FLO2RE) utilise le rolling code sécurisé. Elles ne sont pas compatibles entre elles."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "bft-mitto-b-rcb02-telecommande-portail",
@@ -2650,9 +2617,9 @@
           "answer": "Les modèles BFT Mitto 2M utilisent une petite pile cylindrique 12V (23A). Les modèles récents extra-plats Mitto B RCB utilisent une pile bouton CR2032. Vérifiez le compartiment arrière."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "dewalt-dcw210n-ponceuse-excentrique-18v",
@@ -2793,9 +2760,9 @@
           "answer": "Oui, la sortie arrière intègre le système standard DeWalt AirLock qui permet de brancher directement les tuyaux d'aspirateur sans adaptateur supplémentaire."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "einhell-power-x-change-18v-batteries",
@@ -2932,9 +2899,9 @@
           "answer": "Oui, 100% des outils Einhell portant le logo Power X-Change (jardin, bricolage, nettoyage) partagent exactement les mêmes batteries et chargeurs."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "chamberlain-liftmaster-893max-remote",
@@ -3120,9 +3087,9 @@
           "answer": "Insérez une lame fine de tournevis plat ou une pièce de monnaie dans la fente située sur le côté inférieur droit du boîtier et faites levier avec douceur pour déclipser les deux coques."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "polaris-280-pressure-pool-cleaner",
@@ -3308,9 +3275,9 @@
           "answer": "Vérifiez le flotteur de tête (OEM A40) situé sur le tuyau d'arrivée d'eau : s'il est gorgé d'eau, le robot perd son équilibre vertical. Remplacez le flotteur s'il n'est plus étanche."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "milwaukee-m18-redlithium-battery-pack",
@@ -3496,9 +3463,9 @@
           "answer": "Cela indique un accu endommagé ou trop chaud/froid. Laissez la batterie revenir à température ambiante (15°C à 25°C) pendant 20 minutes avant de réinsérer."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     },
     {
       "slug": "hayward-poolvac-xl-navigator-cleaner",
@@ -3684,9 +3651,9 @@
           "answer": "Vérifiez que le panier de préfiltre de pompe et le filtre à sable/cartouche sont propres. Nettoyez également le cône d'aspiration pour éliminer les feuilles qui réduiraient le débit."
         }
       ],
-      "date_published": "2026-11-30",
-      "date_modified": "2026-11-30",
-      "date_modified_fr": "30/11/2026"
+      "date_published": "2026-12-01",
+      "date_modified": "2026-12-01",
+      "date_modified_fr": "01/12/2026"
     }
   ]
 }
