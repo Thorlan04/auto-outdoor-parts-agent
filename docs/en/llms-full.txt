@@ -7,160 +7,142 @@ Base URL: https://Thorlan04.github.io/auto-outdoor-parts-agent/en/
 MODEL : Maytronics (Dolphin) - Dolphin E20 / E10 / S200 (Piscine, Spa & Robots Nettoyeurs)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/dolphin-e20-maytronics-robot-piscine.html
 YEARS : 2020-2026
-SUMMARY : Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure des robots nettoyeurs de piscine Maytronics Dolphin E10, E20 et S200 (2020-2026), garantissant performance et longévité.
+SUMMARY : Guide complet d'entretien et de remplacement des pièces d'usure et consommables pour les robots de piscine Maytronics Dolphin E10, E20 et S200 (2020-2026).
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
 - PART : Panneau filtrant fin (standard)
-  OEM REF / SPECS : 9991467-R1
-  WEAR & INTERVAL : Colmatage rapide, filtration inefficace, débris fins rejetés dans le bassin. (Tous les 2 à 3 ans selon l'utilisation)
-  AMAZON (US) : https://www.amazon.com/s?k=Maytronics+Dolphin+9991467-R1+filtre+fin&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Maytronics+Dolphin+9991467-R1+filtre+fin&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Maytronics+Dolphin+9991467-R1+filtre+fin&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Maytronics+Dolphin+9991467-R1+filtre+fin&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Maytronics+Dolphin+9991467-R1+filtre+fin&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Maytronics+Dolphin+9991467-R1+filtre+fin&tag=autoconsom-21
-- PART : Panneau filtrant ultra-fin (cartouche)
   OEM REF / SPECS : 9991458-R1
-  WEAR & INTERVAL : Déchirure de la structure plissée, colmatage irrécupérable malgré un nettoyage haute pression. (Tous les 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Maytronics+Dolphin+filtre+ultra+fin+9991458-R1&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Maytronics+Dolphin+filtre+ultra+fin+9991458-R1&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Maytronics+Dolphin+filtre+ultra+fin+9991458-R1&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Maytronics+Dolphin+filtre+ultra+fin+9991458-R1&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Maytronics+Dolphin+filtre+ultra+fin+9991458-R1&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Maytronics+Dolphin+filtre+ultra+fin+9991458-R1&tag=autoconsom-21
-- PART : Chenilles / Courroies de traction
-  OEM REF / SPECS : 9983165-R (ou équivalent selon modèle exact)
-  WEAR & INTERVAL : Patinage du robot, incapacité à grimper aux parois, blocage sur les bondes de fond. (Tous les 3 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Chenilles+courroies+robot+Dolphin+E20+S200&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Chenilles+courroies+robot+Dolphin+E20+S200&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Chenilles+courroies+robot+Dolphin+E20+S200&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Chenilles+courroies+robot+Dolphin+E20+S200&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Chenilles+courroies+robot+Dolphin+E20+S200&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Chenilles+courroies+robot+Dolphin+E20+S200&tag=autoconsom-21
-- PART : Brosse picots PVC
-  OEM REF / SPECS : 9988450-R
-  WEAR & INTERVAL : Usure des picots, perte d'adhérence et d'efficacité de récurage sur le liner ou le carrelage. (Tous les 2 à 3 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Brosse+picots+PVC+Dolphin+E10+E20+S200&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Brosse+picots+PVC+Dolphin+E10+E20+S200&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Brosse+picots+PVC+Dolphin+E10+E20+S200&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Brosse+picots+PVC+Dolphin+E10+E20+S200&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Brosse+picots+PVC+Dolphin+E10+E20+S200&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Brosse+picots+PVC+Dolphin+E10+E20+S200&tag=autoconsom-21
-- PART : Brosse mousse PVA (Wonder Brush)
-  OEM REF / SPECS : 9985006-R
-  WEAR & INTERVAL : Durcissement de la mousse (si séchée au soleil), craquelures, perte d'absorption sur coque polyester ou carrelage glissant. (Tous les 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Brosse+mousse+PVA+Dolphin+S200&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Brosse+mousse+PVA+Dolphin+S200&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Brosse+mousse+PVA+Dolphin+S200&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Brosse+mousse+PVA+Dolphin+S200&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Brosse+mousse+PVA+Dolphin+S200&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Brosse+mousse+PVA+Dolphin+S200&tag=autoconsom-21
+  WEAR & INTERVAL : Colmatage rapide, passage des fines particules, déformation du plastique. (Tous les 1 à 2 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=Maytronics+Dolphin+9991458-R1+panier+filtre+fin&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Maytronics+Dolphin+9991458-R1+panier+filtre+fin&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Maytronics+Dolphin+9991458-R1+panier+filtre+fin&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Maytronics+Dolphin+9991458-R1+panier+filtre+fin&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Maytronics+Dolphin+9991458-R1+panier+filtre+fin&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Maytronics+Dolphin+9991458-R1+panier+filtre+fin&tag=autoconsom-21
+- PART : Panneau filtrant ultra-fin (cartouche Printanier)
+  OEM REF / SPECS : 9991460-R1
+  WEAR & INTERVAL : Déchirure de la maille, colmatage irrécupérable par lavage. (Tous les 2 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=Maytronics+Dolphin+filtre+ultra+fin+9991460-R1&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Maytronics+Dolphin+filtre+ultra+fin+9991460-R1&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Maytronics+Dolphin+filtre+ultra+fin+9991460-R1&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Maytronics+Dolphin+filtre+ultra+fin+9991460-R1&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Maytronics+Dolphin+filtre+ultra+fin+9991460-R1&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Maytronics+Dolphin+filtre+ultra+fin+9991460-R1&tag=autoconsom-21
+- PART : Chenilles de traction
+  OEM REF / SPECS : 9983165-R
+  WEAR & INTERVAL : Patinage sur les parois, craquelure du caoutchouc, manque d'adhérence. (Tous les 2 à 3 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=Chenille+Dolphin+Maytronics+9983165-R&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Chenille+Dolphin+Maytronics+9983165-R&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Chenille+Dolphin+Maytronics+9983165-R&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Chenille+Dolphin+Maytronics+9983165-R&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Chenille+Dolphin+Maytronics+9983165-R&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Chenille+Dolphin+Maytronics+9983165-R&tag=autoconsom-21
+- PART : Brosse PVC standard
+  OEM REF / SPECS : 9981315-R
+  WEAR & INTERVAL : Picots usés ou aplatis, perte d'efficacité de brossage sur le lino ou béton. (Tous les 2 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=Brosse+PVC+Dolphin+E20+S200+9981315-R&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Brosse+PVC+Dolphin+E20+S200+9981315-R&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Brosse+PVC+Dolphin+E20+S200+9981315-R&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Brosse+PVC+Dolphin+E20+S200+9981315-R&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Brosse+PVC+Dolphin+E20+S200+9981315-R&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Brosse+PVC+Dolphin+E20+S200+9981315-R&tag=autoconsom-21
 
 ================================================================================
 MODEL : Intex - PureSpa Bulles & Jets (28426 / 28428 / 28440) (Piscine, Spa & Robots Nettoyeurs)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/intex-purespa-bulles-spa-gonflable.html
 YEARS : 2020-2026
-SUMMARY : Guide technique expert pour la maintenance et le remplacement des pièces d'usure et consommables du spa Intex PureSpa Bulles & Jets (28426, 28428, 28440) de 2020 à 2026.
+SUMMARY : Guide complet d'entretien et de remplacement des pièces d'usure externes pour les spas Intex PureSpa Bulles & Jets (modèles 28426, 28428, 28440). Optimisez la durée de vie de votre équipement en toute sécurité.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Cartouche filtrante S1
-  OEM REF / SPECS : Intex 29001E / Type S1 (Diamètre 108 mm, Hauteur 73 mm)
-  WEAR & INTERVAL : Débit de filtration réduit, message d'erreur E90 sur le bloc technique, eau trouble. (Toutes les 1 à 2 semaines (nettoyage) / Remplacement toutes les 4 à 6 semaines)
-  AMAZON (US) : https://www.amazon.com/s?k=Cartouche+filtrante+Intex+Type+S1+PureSpa&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Cartouche+filtrante+Intex+Type+S1+PureSpa&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Cartouche+filtrante+Intex+Type+S1+PureSpa&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Cartouche+filtrante+Intex+Type+S1+PureSpa&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Cartouche+filtrante+Intex+Type+S1+PureSpa&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Cartouche+filtrante+Intex+Type+S1+PureSpa&tag=autoconsom-21
-- PART : Diffuseur de produit flottant
-  OEM REF / SPECS : Intex 29040 / Standard pastilles brome ou chlore 20g
-  WEAR & INTERVAL : Fissuration du plastique, blocage de la molette de régulation. (Tous les 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Diffuseur+flotteur+produit+chimique+Intex+Spa&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Diffuseur+flotteur+produit+chimique+Intex+Spa&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Diffuseur+flotteur+produit+chimique+Intex+Spa&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Diffuseur+flotteur+produit+chimique+Intex+Spa&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Diffuseur+flotteur+produit+chimique+Intex+Spa&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Diffuseur+flotteur+produit+chimique+Intex+Spa&tag=autoconsom-21
-- PART : Bouchon de purge et bouchons de buse
-  OEM REF / SPECS : Intex Pièce détachée officielle bouchon de vidange PureSpa
-  WEAR & INTERVAL : Fuite d'eau lente au niveau de la bonde de fond ou des raccords de la unité technique. (En cas de perte ou de craquelure du caoutchouc)
-  AMAZON (US) : https://www.amazon.com/s?k=Bouchon+vidange+et+buse+Intex+PureSpa&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Bouchon+vidange+et+buse+Intex+PureSpa&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Bouchon+vidange+et+buse+Intex+PureSpa&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Bouchon+vidange+et+buse+Intex+PureSpa&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Bouchon+vidange+et+buse+Intex+PureSpa&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Bouchon+vidange+et+buse+Intex+PureSpa&tag=autoconsom-21
-- PART : Joints toriques de raccordement bloc technique
-  OEM REF / SPECS : Joints plats et toriques spécifiques bloc moteur Intex PureSpa
-  WEAR & INTERVAL : Suintement ou fuite d'eau aux raccords vissés entre le bassin et le bloc technique. (Tous les ans lors du remplissage saisonnier)
-  AMAZON (US) : https://www.amazon.com/s?k=Joints+toriques+bloc+technique+Intex+PureSpa&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Joints+toriques+bloc+technique+Intex+PureSpa&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Joints+toriques+bloc+technique+Intex+PureSpa&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Joints+toriques+bloc+technique+Intex+PureSpa&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Joints+toriques+bloc+technique+Intex+PureSpa&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Joints+toriques+bloc+technique+Intex+PureSpa&tag=autoconsom-21
+- PART : Cartouche de filtration S1
+  OEM REF / SPECS : Intex 29001E / Type S1
+  WEAR & INTERVAL : Débit d'eau réduit, code erreur E90 sur le bloc technique, encrassement visible des lamelles (Toutes les 2 semaines en saison (nettoyage hebdomadaire requis))
+  AMAZON (US) : https://www.amazon.com/s?k=Cartouche+filtrante+Intex+S1+29001&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Cartouche+filtrante+Intex+S1+29001&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Cartouche+filtrante+Intex+S1+29001&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Cartouche+filtrante+Intex+S1+29001&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Cartouche+filtrante+Intex+S1+29001&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Cartouche+filtrante+Intex+S1+29001&tag=autoconsom-21
+- PART : Diffuseur de produits chimiques (Flotteur)
+  OEM REF / SPECS : Intex 29040 / Standard pastilles 20g
+  WEAR & INTERVAL : Plastique décoloré, craquelures, blocage de la molette de dosage (Tous les 2 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=Diffuseur+chlore+brome+spa+Intex&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Diffuseur+chlore+brome+spa+Intex&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Diffuseur+chlore+brome+spa+Intex&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Diffuseur+chlore+brome+spa+Intex&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Diffuseur+chlore+brome+spa+Intex&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Diffuseur+chlore+brome+spa+Intex&tag=autoconsom-21
+- PART : Bouchon de vidange extérieur
+  OEM REF / SPECS : Pièce OEM Intex pour fond de cuve
+  WEAR & INTERVAL : Fuite d'eau lente au niveau de la bonde de vidange extérieure, filetage endommagé (En cas de perte ou de fuite avérée)
+  AMAZON (US) : https://www.amazon.com/s?k=Bouchon+de+vidange+spa+Intex+PureSpa&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Bouchon+de+vidange+spa+Intex+PureSpa&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Bouchon+de+vidange+spa+Intex+PureSpa&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Bouchon+de+vidange+spa+Intex+PureSpa&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Bouchon+de+vidange+spa+Intex+PureSpa&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Bouchon+de+vidange+spa+Intex+PureSpa&tag=autoconsom-21
+- PART : Joint torique de raccord de bloc technique
+  OEM REF / SPECS : Joint torique standard pour tuyaux annelés Intex
+  WEAR & INTERVAL : Suintement ou fuite d'eau au raccordement entre la cuve du spa et le bloc moteur (Annuel (lors de la remise en service))
+  AMAZON (US) : https://www.amazon.com/s?k=Joint+torique+raccord+bloc+technique+spa+Intex&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Joint+torique+raccord+bloc+technique+spa+Intex&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Joint+torique+raccord+bloc+technique+spa+Intex&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Joint+torique+raccord+bloc+technique+spa+Intex&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Joint+torique+raccord+bloc+technique+spa+Intex&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Joint+torique+raccord+bloc+technique+spa+Intex&tag=autoconsom-21
+- PART : Appui-tête en mousse PU
+  OEM REF / SPECS : Intex 28501
+  WEAR & INTERVAL : Effritement de la mousse, décollement du revêtement, décoloration par les UV (Tous les 2 à 3 ans selon entretien)
+  AMAZON (US) : https://www.amazon.com/s?k=Appui+t%C3%AAte+Intex+PureSpa+28501&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Appui+t%C3%AAte+Intex+PureSpa+28501&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Appui+t%C3%AAte+Intex+PureSpa+28501&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Appui+t%C3%AAte+Intex+PureSpa+28501&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Appui+t%C3%AAte+Intex+PureSpa+28501&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Appui+t%C3%AAte+Intex+PureSpa+28501&tag=autoconsom-21
 - PART : Couverture isolante gonflable
-  OEM REF / SPECS : Pièce OEM Intex pour modèles 28426 / 28428 / 28440
-  WEAR & INTERVAL : Perte de pression d'air récurrente, affaissement, déchirure de la soudure thermique. (Tous les 3 à 5 ans selon l'exposition aux UV)
-  AMAZON (US) : https://www.amazon.com/s?k=Couvercle+gonflable+isolation+Intex+PureSpa+Bulles+et+Jets&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Couvercle+gonflable+isolation+Intex+PureSpa+Bulles+et+Jets&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Couvercle+gonflable+isolation+Intex+PureSpa+Bulles+et+Jets&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Couvercle+gonflable+isolation+Intex+PureSpa+Bulles+et+Jets&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Couvercle+gonflable+isolation+Intex+PureSpa+Bulles+et+Jets&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Couvercle+gonflable+isolation+Intex+PureSpa+Bulles+et+Jets&tag=autoconsom-21
+  OEM REF / SPECS : Modèle spécifique PureSpa 4 places (28426/28428/28440)
+  WEAR & INTERVAL : Perte de pression d'air récurrente, déchirure de la soudure thermique, déperdition de chaleur (Tous les 3 à 5 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=Couvercle+gonflable+de+rechange+spa+Intex+4+places&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Couvercle+gonflable+de+rechange+spa+Intex+4+places&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Couvercle+gonflable+de+rechange+spa+Intex+4+places&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Couvercle+gonflable+de+rechange+spa+Intex+4+places&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Couvercle+gonflable+de+rechange+spa+Intex+4+places&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Couvercle+gonflable+de+rechange+spa+Intex+4+places&tag=autoconsom-21
 
 ================================================================================
 MODEL : Zodiac - TornaX RT 3200 / OT 3200 / RT 2100 (Piscine, Spa & Robots Nettoyeurs)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/zodiac-tornax-rt3200-robot-piscine.html
 YEARS : 2020-2026
-SUMMARY : Guide technique d'expertise et de maintenance pour les robots nettoyeurs de piscine Zodiac TornaX RT 3200, OT 3200 et RT 2100 (2020-2026). Optimisez la durée de vie de votre équipement avec les pièces d'usure conformes et des procédures d'entretien sécurisées.
+SUMMARY : Correspondances officielles Zodiac TornaX : bacs filtrants 100µ/200µ, chenilles d'entraînement et brosses à lamelles.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Bac filtrant 100 microns
-  OEM REF / SPECS : R0638100
-  WEAR & INTERVAL : Colmatage excessif, perte d'aspiration, le robot ne décolle plus des parois. (Tous les 2 à 3 ans selon l'usage)
-  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+TornaX+filtre+100+microns+R0638100&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Zodiac+TornaX+filtre+100+microns+R0638100&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Zodiac+TornaX+filtre+100+microns+R0638100&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Zodiac+TornaX+filtre+100+microns+R0638100&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Zodiac+TornaX+filtre+100+microns+R0638100&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+TornaX+filtre+100+microns+R0638100&tag=autoconsom-21
-- PART : Bac filtrant 60 microns (Fines)
-  OEM REF / SPECS : R0638300
-  WEAR & INTERVAL : Passage des particules très fines (poussières, pollen), feutrage de la maille irrécupérable au nettoyage. (Tous les 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+TornaX+filtre+fin+60+microns+R0638300&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Zodiac+TornaX+filtre+fin+60+microns+R0638300&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Zodiac+TornaX+filtre+fin+60+microns+R0638300&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Zodiac+TornaX+filtre+fin+60+microns+R0638300&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Zodiac+TornaX+filtre+fin+60+microns+R0638300&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+TornaX+filtre+fin+60+microns+R0638300&tag=autoconsom-21
-- PART : Jeu de chenilles crantées
-  OEM REF / SPECS : R0638400
-  WEAR & INTERVAL : Patinage sur la pente, blocage sur les radiers, usure des crampons en caoutchouc. (Tous les 2 à 4 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+TornaX+chenilles+de+rechange+R0638400&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Zodiac+TornaX+chenilles+de+rechange+R0638400&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Zodiac+TornaX+chenilles+de+rechange+R0638400&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Zodiac+TornaX+chenilles+de+rechange+R0638400&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Zodiac+TornaX+chenilles+de+rechange+R0638400&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+TornaX+chenilles+de+rechange+R0638400&tag=autoconsom-21
-- PART : Brosse lamellaire avant
-  OEM REF / SPECS : R0638200
-  WEAR & INTERVAL : Déchirure des lamelles, perte d'efficacité du brossage actif sur les algues et le biofilm. (Tous les 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+TornaX+brosse+lamellaire+R0638200&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Zodiac+TornaX+brosse+lamellaire+R0638200&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Zodiac+TornaX+brosse+lamellaire+R0638200&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Zodiac+TornaX+brosse+lamellaire+R0638200&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Zodiac+TornaX+brosse+lamellaire+R0638200&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+TornaX+brosse+lamellaire+R0638200&tag=autoconsom-21
-- PART : Câble flottant avec émerillon
-  OEM REF / SPECS : R0638500
-  WEAR & INTERVAL : Torsions excessives du câble, coupures de signal, enroulement permanent entravant le déplacement. (En cas de dommage visible de la gaine)
-  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+TornaX+c%C3%A2ble+flottant+%C3%A9merillon+R0638500&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Zodiac+TornaX+c%C3%A2ble+flottant+%C3%A9merillon+R0638500&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Zodiac+TornaX+c%C3%A2ble+flottant+%C3%A9merillon+R0638500&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Zodiac+TornaX+c%C3%A2ble+flottant+%C3%A9merillon+R0638500&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Zodiac+TornaX+c%C3%A2ble+flottant+%C3%A9merillon+R0638500&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+TornaX+c%C3%A2ble+flottant+%C3%A9merillon+R0638500&tag=autoconsom-21
+- PART : Bac Filtrant Débris Fins 100 microns
+  OEM REF / SPECS : OEM R0762900 / 100 microns rigide
+  WEAR & INTERVAL : Perte d'aspiration, tamis fendu, particules rejetées dans l'eau (Tous les 2 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
+- PART : Chenille de Traction Crantée (Unité)
+  OEM REF / SPECS : OEM R0763000 / Profil cranté Zodiac
+  WEAR & INTERVAL : Robot qui ne monte plus aux parois ou qui dérive sur le fond (Tous les 2 à 3 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
+- PART : Brosse Avant à Lamelles Spéciale Liner / Carrelage
+  OEM REF / SPECS : OEM R0762800 / Largeur utile 25cm
+  WEAR & INTERVAL : Lamelles arasées, algues non décollées sur les angles (Tous les 2 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
 
 ================================================================================
 MODEL : Bestway - Lay-Z-Spa Miami / Paris / Hawaii AirJet (Piscine, Spa & Robots Nettoyeurs)
@@ -201,45 +183,63 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Kärcher - K5 Power Control / Full Control / Premium (Jardin Motorisé & Nettoyeurs Haute Pression)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/karcher-k5-power-control-nettoyeur-hp.html
 YEARS : 2020-2026
-SUMMARY : Correspondances exactes des pièces d'usure Kärcher K5 : flexible 10m 180 bar, lance rotabuse DB 145 et kit joints toriques.
+SUMMARY : Guide technique expert pour la maintenance externe et le remplacement des pièces d'usure des nettoyeurs haute pression Kärcher K5 Power Control, Full Control et Premium (2020-2026).
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Flexible Haute Pression 10m Quick Connect (180 bar)
-  OEM REF / SPECS : OEM 6.396-429.0 / Raccords Quick Connect jaunes
-  WEAR & INTERVAL : Frottement abrasif, hernie, fuite sous pression au raccord (Tous les 3 à 5 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=flexible+karcher+k5+10m+quick+connect&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=flexible+karcher+k5+10m+quick+connect&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=flexible+karcher+k5+10m+quick+connect&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=flexible+karcher+k5+10m+quick+connect&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=flexible+karcher+k5+10m+quick+connect&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=flexible+karcher+k5+10m+quick+connect&tag=autoconsom-21
-- PART : Lance Rotabuse Décapante Dirt Blaster DB 145
-  OEM REF / SPECS : OEM 2.643-244.0 / Jet rotatif crayon 145 bar
-  WEAR & INTERVAL : Jet qui ne tourne plus (bille bloquée), pulvérisation diffuse (En cas d'usure de buse céramique)
-  AMAZON (US) : https://www.amazon.com/s?k=rotabuse+karcher+k5+db+145+2.643-244.0&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=rotabuse+karcher+k5+db+145+2.643-244.0&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=rotabuse+karcher+k5+db+145+2.643-244.0&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=rotabuse+karcher+k5+db+145+2.643-244.0&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=rotabuse+karcher+k5+db+145+2.643-244.0&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=rotabuse+karcher+k5+db+145+2.643-244.0&tag=autoconsom-21
-- PART : Kit de Joints Toriques de Rechange Haute Pression
-  OEM REF / SPECS : OEM 2.880-990.0 / Bagues NBR & Clips
-  WEAR & INTERVAL : Fuite d'eau au pistolet ou au raccord de lance, perte de pression (À remplacer dès apparition d'un suintement)
-  AMAZON (US) : https://www.amazon.com/s?k=kit+joints+toriques+karcher+2.880-990.0&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=kit+joints+toriques+karcher+2.880-990.0&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=kit+joints+toriques+karcher+2.880-990.0&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=kit+joints+toriques+karcher+2.880-990.0&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=kit+joints+toriques+karcher+2.880-990.0&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=kit+joints+toriques+karcher+2.880-990.0&tag=autoconsom-21
-- PART : Filtre à Eau Transparent Entrée d'Eau 3/4"
-  OEM REF / SPECS : OEM 4.730-059.0 / Filetage 3/4" standard
-  WEAR & INTERVAL : Tamis percé, corps transparent fendu par le gel (Contrôle avant chaque saison)
-  AMAZON (US) : https://www.amazon.com/s?k=filtre+eau+transparent+karcher+4.730-059.0&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=filtre+eau+transparent+karcher+4.730-059.0&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=filtre+eau+transparent+karcher+4.730-059.0&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=filtre+eau+transparent+karcher+4.730-059.0&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=filtre+eau+transparent+karcher+4.730-059.0&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=filtre+eau+transparent+karcher+4.730-059.0&tag=autoconsom-21
+- PART : Filtre à eau d'admission
+  OEM REF / SPECS : 4.730-059.0
+  WEAR & INTERVAL : Baisse de débit, claquements intermittents de la pompe, impuretés visibles dans le bol transparent. (1 fois par an (ou tous les 50h d'utilisation))
+  AMAZON (US) : https://www.amazon.com/s?k=Karcher+4.730-059.0+filtre+a+eau&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Karcher+4.730-059.0+filtre+a+eau&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Karcher+4.730-059.0+filtre+a+eau&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Karcher+4.730-059.0+filtre+a+eau&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Karcher+4.730-059.0+filtre+a+eau&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Karcher+4.730-059.0+filtre+a+eau&tag=autoconsom-21
+- PART : Flexible haute pression Quick Connect
+  OEM REF / SPECS : 6.396-503.0 (10m - clipsage rapide)
+  WEAR & INTERVAL : Fuite d'eau au niveau du sertissage, hernie sur la gaine extérieure, perte de pression. (Tous les 3 à 5 ans selon l'intensité d'usage)
+  AMAZON (US) : https://www.amazon.com/s?k=Karcher+flexible+haute+pression+10m+Quick+Connect&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Karcher+flexible+haute+pression+10m+Quick+Connect&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Karcher+flexible+haute+pression+10m+Quick+Connect&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Karcher+flexible+haute+pression+10m+Quick+Connect&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Karcher+flexible+haute+pression+10m+Quick+Connect&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Karcher+flexible+haute+pression+10m+Quick+Connect&tag=autoconsom-21
+- PART : Joints toriques de raccordement (kit complet)
+  OEM REF / SPECS : 2.640-729.0
+  WEAR & INTERVAL : Fuites d'eau au niveau du raccord de robinet 3/4", de l'entrée d'eau ou de la connexion du pistolet. (Tous les 2 ans ou dès apparition d'une fuite)
+  AMAZON (US) : https://www.amazon.com/s?k=Karcher+kit+de+joints+toriques+2.640-729.0&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Karcher+kit+de+joints+toriques+2.640-729.0&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Karcher+kit+de+joints+toriques+2.640-729.0&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Karcher+kit+de+joints+toriques+2.640-729.0&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Karcher+kit+de+joints+toriques+2.640-729.0&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Karcher+kit+de+joints+toriques+2.640-729.0&tag=autoconsom-21
+- PART : Lance Vario Power Jet (K5)
+  OEM REF / SPECS : 2.643-634.0
+  WEAR & INTERVAL : Impossibilité de réguler la pression, jet diffuseur bloqué, fuite interne au niveau de la bague de réglage. (En cas de dommage mécanique ou usure de la buse interne)
+  AMAZON (US) : https://www.amazon.com/s?k=Karcher+lance+Vario+Power+K5+2.643-634.0&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Karcher+lance+Vario+Power+K5+2.643-634.0&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Karcher+lance+Vario+Power+K5+2.643-634.0&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Karcher+lance+Vario+Power+K5+2.643-634.0&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Karcher+lance+Vario+Power+K5+2.643-634.0&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Karcher+lance+Vario+Power+K5+2.643-634.0&tag=autoconsom-21
+- PART : Buse rotative (Dirt Blaster / Killer)
+  OEM REF / SPECS : 4.764-280.0
+  WEAR & INTERVAL : Jet rotatif inconstant, vibration excessive de la lance, perte de l'effet cyclone concentré. (Selon usure de la pastille céramique interne (tous les 3 ans env.))
+  AMAZON (US) : https://www.amazon.com/s?k=Karcher+buse+rotative+Dirt+Blaster+K5&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Karcher+buse+rotative+Dirt+Blaster+K5&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Karcher+buse+rotative+Dirt+Blaster+K5&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Karcher+buse+rotative+Dirt+Blaster+K5&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Karcher+buse+rotative+Dirt+Blaster+K5&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Karcher+buse+rotative+Dirt+Blaster+K5&tag=autoconsom-21
+- PART : Pistolet haute pression Power Control G 180 Q
+  OEM REF / SPECS : 2.643-910.0
+  WEAR & INTERVAL : Gâchette bloquée, affichage LED défectueux (sur modèles connectés), fuite au raccord du flexible. (En cas de casse mécanique suite à une chute)
+  AMAZON (US) : https://www.amazon.com/s?k=Karcher+pistolet+G+180+Q+Power+Control&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Karcher+pistolet+G+180+Q+Power+Control&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Karcher+pistolet+G+180+Q+Power+Control&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Karcher+pistolet+G+180+Q+Power+Control&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Karcher+pistolet+G+180+Q+Power+Control&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Karcher+pistolet+G+180+Q+Power+Control&tag=autoconsom-21
 
 ================================================================================
 MODEL : Kärcher - Kärcher WD3 / WD3 S V-17/4/20 / Premium (Jardin Motorisé & Nettoyeurs Haute Pression)
@@ -324,54 +324,63 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Husqvarna / Gardena - Automower 305 / 310 / 405X / Gardena Sileno (Jardin Motorisé & Nettoyeurs Haute Pression)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/husqvarna-automower-310-robot-tondeuse.html
 YEARS : 2020-2026
-SUMMARY : Guide technique d'expert pour la maintenance des robots tondeuses Husqvarna Automower 305, 310, 405X et Gardena Sileno. Identification des pièces d'usure externes et bonnes pratiques de remplacement.
+SUMMARY : Guide technique expert de maintenance et de remplacement des pièces d'usure et consommables pour robots tondeuses Husqvarna Automower 305/310/405X et Gardena Sileno (millésimes 2020-2026).
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Lames de coupe pivotantes
-  OEM REF / SPECS : Husqvarna OEM 5954686-01 / Adaptable titane standard
-  WEAR & INTERVAL : Coupe effilochée de l'herbe, brins jaunis, bruit de frottement accru (Toutes les 4 à 6 semaines en saison)
-  AMAZON (US) : https://www.amazon.com/s?k=lames+robot+tondeuse+Husqvarna+Automower+5954686-01&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=lames+robot+tondeuse+Husqvarna+Automower+5954686-01&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=lames+robot+tondeuse+Husqvarna+Automower+5954686-01&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=lames+robot+tondeuse+Husqvarna+Automower+5954686-01&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=lames+robot+tondeuse+Husqvarna+Automower+5954686-01&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=lames+robot+tondeuse+Husqvarna+Automower+5954686-01&tag=autoconsom-21
-- PART : Batterie Li-Ion de remplacement
-  OEM REF / SPECS : 18.5V / 2.1Ah (OEM 590 21 42-02)
-  WEAR & INTERVAL : Temps de tonte réduit de moitié, retours fréquents à la station de charge (Tous les 3 à 4 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=batterie+Husqvarna+Automower+305+310+405X+OEM&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=batterie+Husqvarna+Automower+305+310+405X+OEM&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=batterie+Husqvarna+Automower+305+310+405X+OEM&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=batterie+Husqvarna+Automower+305+310+405X+OEM&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=batterie+Husqvarna+Automower+305+310+405X+OEM&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=batterie+Husqvarna+Automower+305+310+405X+OEM&tag=autoconsom-21
-- PART : Roulements de roue avant
-  OEM REF / SPECS : Kit roulements étanches 608-2RS
-  WEAR & INTERVAL : Bruit de roulement, jeu excessif sur les roues directrices, blocage (Tous les 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=kit+roulements+roue+avant+Automower+Gardena+Sileno&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=kit+roulements+roue+avant+Automower+Gardena+Sileno&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=kit+roulements+roue+avant+Automower+Gardena+Sileno&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=kit+roulements+roue+avant+Automower+Gardena+Sileno&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=kit+roulements+roue+avant+Automower+Gardena+Sileno&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=kit+roulements+roue+avant+Automower+Gardena+Sileno&tag=autoconsom-21
-- PART : Disque porte-lames
-  OEM REF / SPECS : OEM Husqvarna 587 91 99-01
-  WEAR & INTERVAL : Vibrations anormales, axe voilé suite à un choc sur obstacle fixe (En cas de choc violent ou usure du logement des vis)
-  AMAZON (US) : https://www.amazon.com/s?k=disque+porte-lames+Husqvarna+Automower+305&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=disque+porte-lames+Husqvarna+Automower+305&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=disque+porte-lames+Husqvarna+Automower+305&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=disque+porte-lames+Husqvarna+Automower+305&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=disque+porte-lames+Husqvarna+Automower+305&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=disque+porte-lames+Husqvarna+Automower+305&tag=autoconsom-21
+- PART : Lames de coupe pivotantes type Endurance
+  OEM REF / SPECS : OEM Husqvarna 593 11 83-01 / 588 60 81-02
+  WEAR & INTERVAL : Coupe irrégulière, brins d'herbe effrangés qui jaunissent, bruit de frottement excessif. (Toutes les 2 à 4 semaines en saison (ou toutes les 200 heures))
+  AMAZON (US) : https://www.amazon.com/s?k=lames+robot+tondeuse+husqvarna+automower+endurance+oem&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=lames+robot+tondeuse+husqvarna+automower+endurance+oem&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=lames+robot+tondeuse+husqvarna+automower+endurance+oem&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=lames+robot+tondeuse+husqvarna+automower+endurance+oem&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=lames+robot+tondeuse+husqvarna+automower+endurance+oem&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=lames+robot+tondeuse+husqvarna+automower+endurance+oem&tag=autoconsom-21
+- PART : Disque porte-lames (Plaque de coupe)
+  OEM REF / SPECS : OEM Husqvarna 587 23 88-01
+  WEAR & INTERVAL : Vibrations anormales du robot, bruit de battement sous le châssis, fissures plastiques. (Tous les 2 à 3 ans selon l'abrasivité du terrain)
+  AMAZON (US) : https://www.amazon.com/s?k=disque+porte+lames+automower+305+310+405x&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=disque+porte+lames+automower+305+310+405x&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=disque+porte+lames+automower+305+310+405x&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=disque+porte+lames+automower+305+310+405x&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=disque+porte+lames+automower+305+310+405x&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=disque+porte+lames+automower+305+310+405x&tag=autoconsom-21
+- PART : Batterie Li-ion de rechange
+  OEM REF / SPECS : OEM Husqvarna 590 21 42-02 (18.5V / 2.1Ah)
+  WEAR & INTERVAL : Temps de tonte anormalement court, retours fréquents à la station, erreur de charge. (Tous les 3 à 4 ans (perte de capacité sous les 70%))
+  AMAZON (US) : https://www.amazon.com/s?k=batterie+li-ion+husqvarna+automower+305+310+oem&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=batterie+li-ion+husqvarna+automower+305+310+oem&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=batterie+li-ion+husqvarna+automower+305+310+oem&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=batterie+li-ion+husqvarna+automower+305+310+oem&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=batterie+li-ion+husqvarna+automower+305+310+oem&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=batterie+li-ion+husqvarna+automower+305+310+oem&tag=autoconsom-21
+- PART : Roues motrices crantées (Kit tout-terrain)
+  OEM REF / SPECS : OEM Husqvarna 587 91 97-01
+  WEAR & INTERVAL : Patinage sur sol humide, blocages fréquents, usure prononcée des crampons en caoutchouc. (Tous les 3 ans ou dès l'usure de la bande de roulement)
+  AMAZON (US) : https://www.amazon.com/s?k=roues+motrices+arriere+automower+310+405x&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=roues+motrices+arriere+automower+310+405x&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=roues+motrices+arriere+automower+310+405x&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=roues+motrices+arriere+automower+310+405x&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=roues+motrices+arriere+automower+310+405x&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=roues+motrices+arriere+automower+310+405x&tag=autoconsom-21
+- PART : Roulements de roues avant pivotantes
+  OEM REF / SPECS : OEM Husqvarna 580 75 67-01
+  WEAR & INTERVAL : Bruit de roulement aigu, jeu important dans les roues avant, trajectoire déviée. (Tous les 2 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=kit+roulement+roues+avant+automower+gardena+sileno&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=kit+roulement+roues+avant+automower+gardena+sileno&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=kit+roulement+roues+avant+automower+gardena+sileno&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=kit+roulement+roues+avant+automower+gardena+sileno&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=kit+roulement+roues+avant+automower+gardena+sileno&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=kit+roulement+roues+avant+automower+gardena+sileno&tag=autoconsom-21
 - PART : Station de charge - Plots de contact
-  OEM REF / SPECS : Plaques de contact inox d'origine
-  WEAR & INTERVAL : Erreur de charge, traces d'oxydation ou d'arc électrique (Nettoyage mensuel, remplacement si creusage par étincelles (tous les 4 ans))
-  AMAZON (US) : https://www.amazon.com/s?k=plots+contact+station+charge+Husqvarna+Automower&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=plots+contact+station+charge+Husqvarna+Automower&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=plots+contact+station+charge+Husqvarna+Automower&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=plots+contact+station+charge+Husqvarna+Automower&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=plots+contact+station+charge+Husqvarna+Automower&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=plots+contact+station+charge+Husqvarna+Automower&tag=autoconsom-21
+  OEM REF / SPECS : OEM Husqvarna 587 25 33-01
+  WEAR & INTERVAL : Absence de charge intermittente, oxydation visible, message 'pas de signal de boucle'. (Inspection annuelle, remplacement si corrosion perforante)
+  AMAZON (US) : https://www.amazon.com/s?k=plots+de+contact+station+charge+automower&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=plots+de+contact+station+charge+automower&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=plots+de+contact+station+charge+automower&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=plots+de+contact+station+charge+automower&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=plots+de+contact+station+charge+automower&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=plots+de+contact+station+charge+automower&tag=autoconsom-21
 
 ================================================================================
 MODEL : Somfy - Keypop 2 RTS / Keytis 4 RTS / io (Domotique Portail, Garage & Énergie de Secours)
@@ -412,36 +421,27 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Came - TOP 432EE / TOP 432NA / TOP 432EV (Domotique Portail, Garage & Énergie de Secours)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/came-top-432ee-telecommande-portail.html
 YEARS : 2020-2026
-SUMMARY : Guide de maintenance et de remplacement des pièces d'usure externe pour les émetteurs radio Came TOP 432EE, TOP 432NA et TOP 432EV (2020-2026), incluant piles et coques.
+SUMMARY : Correspondances officielles télécommandes Came TOP 432EE / 432NA : fréquence 433.92 MHz code fixe, piles CR2016 et méthode d'auto-apprentissage.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Pile bouton CR2016 (x2)
-  OEM REF / SPECS : CR2016 3V Lithium
-  WEAR & INTERVAL : Portée radio réduite, LED rouge faible ou clignotante, non-fonctionnement du portail (Tous les 2 à 3 ans selon l'utilisation)
-  AMAZON (US) : https://www.amazon.com/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21
-- PART : Boîtier / Coque de remplacement
-  OEM REF / SPECS : Compatible Came TOP 432 (EE / NA / EV)
-  WEAR & INTERVAL : Boîtier cassé, clips de fermeture usés, boutons souples percés ou déchirés (En cas de dommage physique ou d'infiltration d'humidité)
-  AMAZON (US) : https://www.amazon.com/s?k=Boitier+coque+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Boitier+coque+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Boitier+coque+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Boitier+coque+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Boitier+coque+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Boitier+coque+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21
-- PART : Support mural pour pare-soleil ou fixation
-  OEM REF / SPECS : Clip support universel pare-soleil auto / mural
-  WEAR & INTERVAL : Perte de maintien, patte de fixation cassée (Selon usure mécanique)
-  AMAZON (US) : https://www.amazon.com/s?k=Support+mural+pare-soleil+pour+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Support+mural+pare-soleil+pour+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Support+mural+pare-soleil+pour+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Support+mural+pare-soleil+pour+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Support+mural+pare-soleil+pour+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Support+mural+pare-soleil+pour+telecommande+Came+TOP+432&tag=autoconsom-21
+- PART : Télécommande 2 Canaux 433.92 MHz Came TOP 432EE
+  OEM REF / SPECS : OEM 001TOP-432EE / 433.92 MHz Code Fixe
+  WEAR & INTERVAL : Boîtier fissuré, touches usées, perte de portée (En cas de perte ou défaillance mécanique)
+  AMAZON (US) : https://www.amazon.com/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+- PART : Lot de Piles Bouton CR2016 3V (Alimentation 6V Came)
+  OEM REF / SPECS : CR2016 / 3V x 2 piles superposées = 6 Volts
+  WEAR & INTERVAL : LED rouge qui faiblit à l'appui (Tous les 2 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
 
 ================================================================================
 MODEL : APC (Schneider) / Eaton - Back-UPS ES / Pro / BX1400U / Ellipse ECO (Domotique Portail, Garage & Énergie de Secours)
@@ -473,36 +473,45 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Makita - Makita DBO180 / DBO180Z / BO5031 18V LXT (Outillage Électroportatif)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/makita-dbo180z-ponceuse-excentrique-18v.html
 YEARS : 2020-2026
-SUMMARY : Correspondances consommables pour ponceuse Makita DBO180Z : plateau auto-agrippant 125mm 8 trous (743081-8), sac à poussière et disques abrasifs.
+SUMMARY : Guide technique expert de maintenance des pièces d'usure et consommables pour les ponceuses excentriques Makita DBO180, DBO180Z et BO5031 (2020-2026). Optimisez la performance et la durée de vie de votre électroportatif en toute sécurité.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Plateau de Ponçage Velcro 125mm 8 Trous (Fixation 3 Vis)
-  OEM REF / SPECS : Makita 743081-8 / Diamètre 125mm / 8 trous d'aspiration
-  WEAR & INTERVAL : Disques abrasifs qui s'envolent pendant le ponçage (crochets velcro brûlés) (Dès perte d'adhérence du velcro)
-  AMAZON (US) : https://www.amazon.com/s?k=plateau+ponceuse+makita+dbo180+125mm+743081-8&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=plateau+ponceuse+makita+dbo180+125mm+743081-8&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=plateau+ponceuse+makita+dbo180+125mm+743081-8&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=plateau+ponceuse+makita+dbo180+125mm+743081-8&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=plateau+ponceuse+makita+dbo180+125mm+743081-8&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=plateau+ponceuse+makita+dbo180+125mm+743081-8&tag=autoconsom-21
-- PART : Sac Récepteur de Poussière avec Support Plastique
-  OEM REF / SPECS : Makita 166078-4 / Verrouillage baïonnette
-  WEAR & INTERVAL : Sac papier troué, poussière rejetée dans l'air (En cas de déchirement)
-  AMAZON (US) : https://www.amazon.com/s?k=sac+poussiere+makita+dbo180+166078-4&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=sac+poussiere+makita+dbo180+166078-4&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=sac+poussiere+makita+dbo180+166078-4&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=sac+poussiere+makita+dbo180+166078-4&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=sac+poussiere+makita+dbo180+166078-4&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=sac+poussiere+makita+dbo180+166078-4&tag=autoconsom-21
-- PART : Batterie Compatible 18V 5.0Ah Li-Ion avec Indicateur LED
-  OEM REF / SPECS : Compatible BL1850B / 18V 5000mAh
-  WEAR & INTERVAL : Perte rapide de charge, outil qui coupe sous charge (Tous les 3 à 5 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=batterie+18v+5ah+compatible+makita+bl1850b&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=batterie+18v+5ah+compatible+makita+bl1850b&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=batterie+18v+5ah+compatible+makita+bl1850b&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=batterie+18v+5ah+compatible+makita+bl1850b&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=batterie+18v+5ah+compatible+makita+bl1850b&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=batterie+18v+5ah+compatible+makita+bl1850b&tag=autoconsom-21
+- PART : Plateau de ponçage 125 mm auto-agrippant
+  OEM REF / SPECS : OEM 197468-4 (ou équivalent 8 trous)
+  WEAR & INTERVAL : Perte d'adhérence des abrasifs, arrachements des picots plastiques, vibrations anormales. (Tous les 6 à 12 mois selon l'intensité d'utilisation)
+  AMAZON (US) : https://www.amazon.com/s?k=plateau+ponceuse+Makita+197468-4+125mm&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=plateau+ponceuse+Makita+197468-4+125mm&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=plateau+ponceuse+Makita+197468-4+125mm&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=plateau+ponceuse+Makita+197468-4+125mm&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=plateau+ponceuse+Makita+197468-4+125mm&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=plateau+ponceuse+Makita+197468-4+125mm&tag=autoconsom-21
+- PART : Disques abrasifs 125 mm 8 trous
+  OEM REF / SPECS : Diamètre 125 mm - Perforation 8 trous - Grain P40 à P400
+  WEAR & INTERVAL : Encrassement prononcé, usure du grain, baisse flagrante de l'efficacité de ponçage. (Remplacement immédiat dès saturation ou usure du grain)
+  AMAZON (US) : https://www.amazon.com/s?k=disques+abrasifs+125mm+8+trous+Makita&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=disques+abrasifs+125mm+8+trous+Makita&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=disques+abrasifs+125mm+8+trous+Makita&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=disques+abrasifs+125mm+8+trous+Makita&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=disques+abrasifs+125mm+8+trous+Makita&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=disques+abrasifs+125mm+8+trous+Makita&tag=autoconsom-21
+- PART : Batterie 18V LXT Li-ion
+  OEM REF / SPECS : BL1830B, BL1840B, BL1850B (18V - 3.0Ah à 6.0Ah)
+  WEAR & INTERVAL : Autonomie fortement réduite, coupures intempestives sous charge, témoin de charge en défaut. (3 à 5 ans selon les cycles de charge)
+  AMAZON (US) : https://www.amazon.com/s?k=batterie+Makita+18V+LXT+BL1850B&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=batterie+Makita+18V+LXT+BL1850B&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=batterie+Makita+18V+LXT+BL1850B&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=batterie+Makita+18V+LXT+BL1850B&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=batterie+Makita+18V+LXT+BL1850B&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=batterie+Makita+18V+LXT+BL1850B&tag=autoconsom-21
+- PART : Sac à poussière en papier / texturé
+  OEM REF / SPECS : OEM 166078-4 ou boîtier rigide collecteur
+  WEAR & INTERVAL : Déchirure, colmatage interne, fuites de poussières fines par les coutures. (Vidage toutes les 15 minutes d'utilisation, remplacement si percé)
+  AMAZON (US) : https://www.amazon.com/s?k=sac+poussi%C3%A8re+ponceuse+Makita+166078-4&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=sac+poussi%C3%A8re+ponceuse+Makita+166078-4&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=sac+poussi%C3%A8re+ponceuse+Makita+166078-4&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=sac+poussi%C3%A8re+ponceuse+Makita+166078-4&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=sac+poussi%C3%A8re+ponceuse+Makita+166078-4&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=sac+poussi%C3%A8re+ponceuse+Makita+166078-4&tag=autoconsom-21
 
 ================================================================================
 MODEL : Bosch Professional - GEX 125-1 AE / GEX 18V-125 Professional (Outillage Électroportatif)
@@ -534,45 +543,36 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Stihl - Stihl GTA 26 Scie de Jardin / Mini Élagueuse (Jardin Motorisé & Nettoyeurs Haute Pression)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/stihl-gta-26-scie-elagueuse-batterie.html
 YEARS : 2020-2026
-SUMMARY : Guide technique d'entretien et de remplacement des pièces d'usure pour la mini élagueuse Stihl GTA 26 (2020-2026), axé sur la sécurité, la chaîne, le guide-chaîne et la batterie AS 2.
+SUMMARY : Correspondances exactes Stihl GTA 26 : chaîne 71PM3 (28 maillons), guide Rollomatic Light 10cm et batterie AS 2.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Chaîne de scie 1/4" P Picco Micro 3 (PM3)
-  OEM REF / SPECS : 3660 000 0028 / 1/4" P, 1.1 mm, 28 maillons
-  WEAR & INTERVAL : Coupe lente, déviation de la trajectoire, fumée ou effort excessif du moteur. (Tous les 15 à 30 stères ou dès cassure des gouges)
-  AMAZON (US) : https://www.amazon.com/s?k=Stihl+GTA+26+chaine+1%2F4+1.1mm+28+maillons&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Stihl+GTA+26+chaine+1%2F4+1.1mm+28+maillons&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Stihl+GTA+26+chaine+1%2F4+1.1mm+28+maillons&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Stihl+GTA+26+chaine+1%2F4+1.1mm+28+maillons&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Stihl+GTA+26+chaine+1%2F4+1.1mm+28+maillons&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Stihl+GTA+26+chaine+1%2F4+1.1mm+28+maillons&tag=autoconsom-21
-- PART : Guide-chaîne Light P 10 cm
-  OEM REF / SPECS : GA01 205 0800 / Longueur 10 cm (4")
-  WEAR & INTERVAL : Jeu latéral excessif de la chaîne, rainure pincée ou usure asymétrique des bords du guide. (Tous les 2 changements de chaîne)
-  AMAZON (US) : https://www.amazon.com/s?k=Stihl+GTA+26+guide+chaine+10cm&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Stihl+GTA+26+guide+chaine+10cm&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Stihl+GTA+26+guide+chaine+10cm&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Stihl+GTA+26+guide+chaine+10cm&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Stihl+GTA+26+guide+chaine+10cm&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Stihl+GTA+26+guide+chaine+10cm&tag=autoconsom-21
-- PART : Batterie Lithium-Ion AS 2
-  OEM REF / SPECS : EA02 400 6500 / 10.8V, 28 Wh (compatible système AS)
-  WEAR & INTERVAL : Autonomie fortement réduite, coupures intempestives en charge ou refus de charge. (3 à 5 ans selon la fréquence d'utilisation et le stockage)
-  AMAZON (US) : https://www.amazon.com/s?k=Batterie+Stihl+AS+2+original&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Batterie+Stihl+AS+2+original&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Batterie+Stihl+AS+2+original&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Batterie+Stihl+AS+2+original&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Batterie+Stihl+AS+2+original&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Batterie+Stihl+AS+2+original&tag=autoconsom-21
-- PART : Huile de chaine Bio Plus
-  OEM REF / SPECS : 0781 516 3201 / Huile éco-lubrifiante biodégradable
-  WEAR & INTERVAL : Surchauffe rapide du guide-chaîne, usure prématurée des maillons et de la chaîne. (Mise à niveau manuelle avant chaque session de coupe)
-  AMAZON (US) : https://www.amazon.com/s?k=Stihl+Multioil+Bio+ou+huile+chaine+Bio+Plus&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Stihl+Multioil+Bio+ou+huile+chaine+Bio+Plus&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Stihl+Multioil+Bio+ou+huile+chaine+Bio+Plus&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Stihl+Multioil+Bio+ou+huile+chaine+Bio+Plus&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Stihl+Multioil+Bio+ou+huile+chaine+Bio+Plus&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Stihl+Multioil+Bio+ou+huile+chaine+Bio+Plus&tag=autoconsom-21
+- PART : Chaîne 1/4" Picco Micro 3 (71 PM3 - 28 Maillons)
+  OEM REF / SPECS : Stihl 3670-000-0028 / Pas 1/4" P / Jauge 1.1mm
+  WEAR & INTERVAL : Dents émoussées, coupe lente, batterie qui se décharge trop vite (Affûtage régulier, renouvellement après 3 à 4 affûtages)
+  AMAZON (US) : https://www.amazon.com/s?k=chaine+stihl+gta+26+71pm3+28+maillons+3670-000-0028&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=chaine+stihl+gta+26+71pm3+28+maillons+3670-000-0028&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=chaine+stihl+gta+26+71pm3+28+maillons+3670-000-0028&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=chaine+stihl+gta+26+71pm3+28+maillons+3670-000-0028&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=chaine+stihl+gta+26+71pm3+28+maillons+3670-000-0028&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=chaine+stihl+gta+26+71pm3+28+maillons+3670-000-0028&tag=autoconsom-21
+- PART : Guide-Chaîne Rollomatic Light 10cm (4 pouces)
+  OEM REF / SPECS : Stihl 3007-003-0102 / Longueur de coupe 10 cm
+  WEAR & INTERVAL : Fente du guide usée, déviation lors de la coupe de branches (Tous les 2 ans selon usage)
+  AMAZON (US) : https://www.amazon.com/s?k=guide+stihl+gta+26+10cm+3007-003-0102&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=guide+stihl+gta+26+10cm+3007-003-0102&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=guide+stihl+gta+26+10cm+3007-003-0102&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=guide+stihl+gta+26+10cm+3007-003-0102&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=guide+stihl+gta+26+10cm+3007-003-0102&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=guide+stihl+gta+26+10cm+3007-003-0102&tag=autoconsom-21
+- PART : Huile Adhésive Bio pour Chaîne et Guide Multioil Bio (50ml)
+  OEM REF / SPECS : Stihl 0782-516-8500 / Flacon doseur 50 ml
+  WEAR & INTERVAL : Échauffement du guide, traces noires sur le bois (À appliquer manuellement avant chaque séance de coupe)
+  AMAZON (US) : https://www.amazon.com/s?k=huile+chaine+stihl+multioil+bio+gta+26&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=huile+chaine+stihl+multioil+bio+gta+26&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=huile+chaine+stihl+multioil+bio+gta+26&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=huile+chaine+stihl+multioil+bio+gta+26&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=huile+chaine+stihl+multioil+bio+gta+26&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=huile+chaine+stihl+multioil+bio+gta+26&tag=autoconsom-21
 
 ================================================================================
 MODEL : Kärcher - Kärcher K4 Power Control / K4 Compact (Jardin Motorisé & Nettoyeurs Haute Pression)
