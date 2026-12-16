@@ -7,63 +7,45 @@ Base URL: https://Thorlan04.github.io/auto-outdoor-parts-agent/en/
 MODEL : Maytronics (Dolphin) - Dolphin E20 / E10 / S200 (Piscine, Spa & Robots Nettoyeurs)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/dolphin-e20-maytronics-robot-piscine.html
 YEARS : 2020-2026
-SUMMARY : Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure des robots nettoyeurs de piscine Dolphin E20, E10 et S200 (Maytronics). Optimisez la durée de vie de votre robot de piscine grâce à des pièces certifiées et des interventions sans risque électrique.
+SUMMARY : Guide technique des pièces d'usure externes : paniers filtrants 100µ/50µ, brosses actives PVC et chenilles crantées.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Panneau filtrant fin (100 microns)
-  OEM REF / SPECS : 9991459-R1
-  WEAR & INTERVAL : Colmatage rapide, perte d'aspiration, débris fins rejetés dans le bassin. (Tous les 2 ans (ou selon usure du maillage))
-  AMAZON (US) : https://www.amazon.com/s?k=Maytronics+Dolphin+panier+filtre+100+microns+9991459&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Maytronics+Dolphin+panier+filtre+100+microns+9991459&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Maytronics+Dolphin+panier+filtre+100+microns+9991459&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Maytronics+Dolphin+panier+filtre+100+microns+9991459&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Maytronics+Dolphin+panier+filtre+100+microns+9991459&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Maytronics+Dolphin+panier+filtre+100+microns+9991459&tag=autoconsom-21
-- PART : Panneau filtrant ultra-fin (50 microns)
-  OEM REF / SPECS : 9991460-R1
-  WEAR & INTERVAL : Filtre déchiré, colmatage irrécupérable après plusieurs lavages au jet d'eau. (Tous les 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Maytronics+Dolphin+plaques+filtres+ultra+fins+50+microns&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Maytronics+Dolphin+plaques+filtres+ultra+fins+50+microns&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Maytronics+Dolphin+plaques+filtres+ultra+fins+50+microns&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Maytronics+Dolphin+plaques+filtres+ultra+fins+50+microns&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Maytronics+Dolphin+plaques+filtres+ultra+fins+50+microns&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Maytronics+Dolphin+plaques+filtres+ultra+fins+50+microns&tag=autoconsom-21
-- PART : Chenilles PVC / traps
-  OEM REF / SPECS : 9983165-R
-  WEAR & INTERVAL : Patinage du robot, incapacité à grimper aux parois, craquelure du caoutchouc. (Tous les 2 à 3 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Chenilles+grises+Dolphin+E20+S200+9983165&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Chenilles+grises+Dolphin+E20+S200+9983165&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Chenilles+grises+Dolphin+E20+S200+9983165&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Chenilles+grises+Dolphin+E20+S200+9983165&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Chenilles+grises+Dolphin+E20+S200+9983165&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Chenilles+grises+Dolphin+E20+S200+9983165&tag=autoconsom-21
-- PART : Brosse PVC standard
-  OEM REF / SPECS : 9983120-R
-  WEAR & INTERVAL : Picots abrasifs usés à plat, perte d'adhérence et d'efficacité de récurage sur le liner ou carrelage. (Tous les 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Brosse+picots+PVC+Dolphin+S200+E20&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Brosse+picots+PVC+Dolphin+S200+E20&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Brosse+picots+PVC+Dolphin+S200+E20&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Brosse+picots+PVC+Dolphin+S200+E20&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Brosse+picots+PVC+Dolphin+S200+E20&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Brosse+picots+PVC+Dolphin+S200+E20&tag=autoconsom-21
-- PART : Brosse mousse PVA (optionnelle pour carrelage/coque glissante)
-  OEM REF / SPECS : 9985006-R
-  WEAR & INTERVAL : Déchirure de la mousse, durcissement au séchage complet, perte d'adhérence. (Tous les 1 à 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Brosses+mousses+PVA+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Brosses+mousses+PVA+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Brosses+mousses+PVA+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Brosses+mousses+PVA+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Brosses+mousses+PVA+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Brosses+mousses+PVA+Dolphin+Maytronics&tag=autoconsom-21
-- PART : Clapet anti-retour (flaps de sortie)
-  OEM REF / SPECS : 9981435
-  WEAR & INTERVAL : Fuite de débris par la buse d'évacuation lorsque le robot s'arrête ou change de direction. (Tous les 3 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Clapet+anti+retour+%C3%A9jection+eau+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Clapet+anti+retour+%C3%A9jection+eau+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Clapet+anti+retour+%C3%A9jection+eau+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Clapet+anti+retour+%C3%A9jection+eau+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Clapet+anti+retour+%C3%A9jection+eau+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Clapet+anti+retour+%C3%A9jection+eau+Dolphin+Maytronics&tag=autoconsom-21
+- PART : Panier Filtrant Ultra-Fin 50 microns (Panneaux Printemps)
+  OEM REF / SPECS : OEM 9991467-ASSY / 50 microns
+  WEAR & INTERVAL : Déchirure du maillage, colmatage persistant, eau trouble (1 à 2 saisons selon turbidité de l'eau)
+  AMAZON (US) : https://www.amazon.com/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+- PART : Chenille d'Entraînement Crantée Haute Adhérence
+  OEM REF / SPECS : OEM 9985006 / Longueur 370mm crantée
+  WEAR & INTERVAL : Patinage sur liner, détricotage des crans, robot qui bloque (Tous les 2 à 3 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+- PART : Brosse Active PVC Lamelles Grise
+  OEM REF / SPECS : OEM 9995546-ASSY / Double vitesse
+  WEAR & INTERVAL : Lamelles usées à plat, perte d'efficacité brossage ligne d'eau (Tous les 2 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+- PART : Clapet Anti-Retour Évacuation Panier
+  OEM REF / SPECS : OEM 9995541 / Membrane silicone souple
+  WEAR & INTERVAL : Saletés qui retombent dans le bassin à la sortie de l'eau (Contrôle annuel)
+  AMAZON (US) : https://www.amazon.com/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
 
 ================================================================================
 MODEL : Intex - PureSpa Bulles & Jets (28426 / 28428 / 28440) (Piscine, Spa & Robots Nettoyeurs)
@@ -113,45 +95,36 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Zodiac - TornaX RT 3200 / OT 3200 / RT 2100 (Piscine, Spa & Robots Nettoyeurs)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/zodiac-tornax-rt3200-robot-piscine.html
 YEARS : 2020-2026
-SUMMARY : Guide technique d'entretien et de remplacement des pièces d'usure externe pour les robots de piscine Zodiac TornaX RT 3200, OT 3200 et RT 2100 (millésimes 2020-2026).
+SUMMARY : Correspondances officielles Zodiac TornaX : bacs filtrants 100µ/200µ, chenilles d'entraînement et brosses à lamelles.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Bac filtrant 100 microns
-  OEM REF / SPECS : R0631300
-  WEAR & INTERVAL : Colmatage rapide, perte de puissance d'aspiration, débris fins rejetés dans le bassin. (Tous les 2 à 3 ans selon l'utilisation)
-  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+TornaX+bac+filtrant+100u+R0631300&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Zodiac+TornaX+bac+filtrant+100u+R0631300&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Zodiac+TornaX+bac+filtrant+100u+R0631300&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Zodiac+TornaX+bac+filtrant+100u+R0631300&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Zodiac+TornaX+bac+filtrant+100u+R0631300&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+TornaX+bac+filtrant+100u+R0631300&tag=autoconsom-21
-- PART : Bac filtrant 60 microns (Débris fins)
-  OEM REF / SPECS : R0631400
-  WEAR & INTERVAL : Filtration inefficace des poussières de pollen ou de sable fin. (Tous les 2 à 3 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+TornaX+filtre+tr%C3%A8s+fin+60u+R0631400&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Zodiac+TornaX+filtre+tr%C3%A8s+fin+60u+R0631400&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Zodiac+TornaX+filtre+tr%C3%A8s+fin+60u+R0631400&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Zodiac+TornaX+filtre+tr%C3%A8s+fin+60u+R0631400&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Zodiac+TornaX+filtre+tr%C3%A8s+fin+60u+R0631400&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+TornaX+filtre+tr%C3%A8s+fin+60u+R0631400&tag=autoconsom-21
-- PART : Jeu de chenilles crantées
-  OEM REF / SPECS : R0631600
-  WEAR & INTERVAL : Le robot patine, ne grimpe plus aux parois ou tourne en rond. (Tous les 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+TornaX+chenilles+de+rechange+R0631600&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Zodiac+TornaX+chenilles+de+rechange+R0631600&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Zodiac+TornaX+chenilles+de+rechange+R0631600&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Zodiac+TornaX+chenilles+de+rechange+R0631600&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Zodiac+TornaX+chenilles+de+rechange+R0631600&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+TornaX+chenilles+de+rechange+R0631600&tag=autoconsom-21
-- PART : Brosse lamellaire avant
-  OEM REF / SPECS : R0631500
-  WEAR & INTERVAL : Usure des picots, diminution de l'accroche et du décollement des algues sur le fond. (Tous les 1 à 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+TornaX+brosse+lamelles+R0631500&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Zodiac+TornaX+brosse+lamelles+R0631500&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Zodiac+TornaX+brosse+lamelles+R0631500&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Zodiac+TornaX+brosse+lamelles+R0631500&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Zodiac+TornaX+brosse+lamelles+R0631500&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+TornaX+brosse+lamelles+R0631500&tag=autoconsom-21
+- PART : Bac Filtrant Débris Fins 100 microns
+  OEM REF / SPECS : OEM R0762900 / 100 microns rigide
+  WEAR & INTERVAL : Perte d'aspiration, tamis fendu, particules rejetées dans l'eau (Tous les 2 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
+- PART : Chenille de Traction Crantée (Unité)
+  OEM REF / SPECS : OEM R0763000 / Profil cranté Zodiac
+  WEAR & INTERVAL : Robot qui ne monte plus aux parois ou qui dérive sur le fond (Tous les 2 à 3 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
+- PART : Brosse Avant à Lamelles Spéciale Liner / Carrelage
+  OEM REF / SPECS : OEM R0762800 / Largeur utile 25cm
+  WEAR & INTERVAL : Lamelles arasées, algues non décollées sur les angles (Tous les 2 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
 
 ================================================================================
 MODEL : Bestway - Lay-Z-Spa Miami / Paris / Hawaii AirJet (Piscine, Spa & Robots Nettoyeurs)
@@ -620,45 +593,36 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : DeWalt - DeWalt DCW210 / DCW210N / DCW210NT 18V XR (Outillage Électroportatif)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/dewalt-dcw210n-ponceuse-excentrique-18v.html
 YEARS : 2020-2026
-SUMMARY : Guide technique complet de maintenance et remplacement des consommables externes pour la ponceuse excentrique DeWalt DCW210 18V XR.
+SUMMARY : Correspondances officielles DeWalt DCW210N : plateau de ponçage auto-agrippant 125mm (N329079), sac récepteur AirLock et batteries 18V XR.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Plateau de ponçage auto-agrippant 125mm
-  OEM REF / SPECS : N398864
-  WEAR & INTERVAL : Arrachement des picots velcro, patin creusé, perte d'adhérence des abrasifs (Tous les 6 à 12 mois selon intensité d'usage)
-  AMAZON (US) : https://www.amazon.com/s?k=DeWalt+N398864+plateau+ponceuse+DCW210&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=DeWalt+N398864+plateau+ponceuse+DCW210&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=DeWalt+N398864+plateau+ponceuse+DCW210&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=DeWalt+N398864+plateau+ponceuse+DCW210&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=DeWalt+N398864+plateau+ponceuse+DCW210&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=DeWalt+N398864+plateau+ponceuse+DCW210&tag=autoconsom-21
-- PART : Disques abrasifs 125mm 8 trous
-  OEM REF / SPECS : Diamètre 125 mm - Perforation 8 trous
-  WEAR & INTERVAL : Gommage du grain, usure de la surface abrasive, encrassement (Selon l'état de surface et le matériau poncé)
-  AMAZON (US) : https://www.amazon.com/s?k=disques+abrasifs+125mm+8+trous+ponceuse+excentrique&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=disques+abrasifs+125mm+8+trous+ponceuse+excentrique&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=disques+abrasifs+125mm+8+trous+ponceuse+excentrique&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=disques+abrasifs+125mm+8+trous+ponceuse+excentrique&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=disques+abrasifs+125mm+8+trous+ponceuse+excentrique&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=disques+abrasifs+125mm+8+trous+ponceuse+excentrique&tag=autoconsom-21
-- PART : Batterie Li-Ion 18V XR
-  OEM REF / SPECS : DCB182 / DCB184 / DCB185 (18V 2Ah à 5Ah)
-  WEAR & INTERVAL : Autonomie réduite, coupures en charge, refus de charge (3 à 5 ans selon les cycles de charge)
-  AMAZON (US) : https://www.amazon.com/s?k=batterie+DeWalt+18V+XR+DCB184&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=batterie+DeWalt+18V+XR+DCB184&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=batterie+DeWalt+18V+XR+DCB184&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=batterie+DeWalt+18V+XR+DCB184&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=batterie+DeWalt+18V+XR+DCB184&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=batterie+DeWalt+18V+XR+DCB184&tag=autoconsom-21
-- PART : Sac à poussière textile avec adaptateur
-  OEM REF / SPECS : Référence OEM DeWalt compatible aspiration
-  WEAR & INTERVAL : Déchirure du tissu, fuite de poussière fine, fermeture éclair bloquée (En cas de dommage mécanique)
-  AMAZON (US) : https://www.amazon.com/s?k=sac+poussi%C3%A8re+ponceuse+DeWalt+DCW210&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=sac+poussi%C3%A8re+ponceuse+DeWalt+DCW210&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=sac+poussi%C3%A8re+ponceuse+DeWalt+DCW210&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=sac+poussi%C3%A8re+ponceuse+DeWalt+DCW210&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=sac+poussi%C3%A8re+ponceuse+DeWalt+DCW210&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=sac+poussi%C3%A8re+ponceuse+DeWalt+DCW210&tag=autoconsom-21
+- PART : Plateau de Ponçage Velcro 125mm 8 Trous (Fixation 4 Vis)
+  OEM REF / SPECS : DeWalt OEM N329079 / Diamètre 125mm 8 trous
+  WEAR & INTERVAL : Disques abrasifs qui glissent ou ne collent plus au support (Dès lissage des micro-crochets velcro)
+  AMAZON (US) : https://www.amazon.com/s?k=plateau+ponceuse+dewalt+dcw210n+125mm+n329079&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=plateau+ponceuse+dewalt+dcw210n+125mm+n329079&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=plateau+ponceuse+dewalt+dcw210n+125mm+n329079&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=plateau+ponceuse+dewalt+dcw210n+125mm+n329079&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=plateau+ponceuse+dewalt+dcw210n+125mm+n329079&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=plateau+ponceuse+dewalt+dcw210n+125mm+n329079&tag=autoconsom-21
+- PART : Sac à Poussière Textile avec Raccord Rapide AirLock
+  OEM REF / SPECS : DeWalt OEM N273733 / Système de verrouillage AirLock
+  WEAR & INTERVAL : Couture déchirée, ressort de collerette détendu (En cas d'usure de la toile filtrante)
+  AMAZON (US) : https://www.amazon.com/s?k=sac+poussiere+dewalt+dcw210+airlock+n273733&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=sac+poussiere+dewalt+dcw210+airlock+n273733&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=sac+poussiere+dewalt+dcw210+airlock+n273733&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=sac+poussiere+dewalt+dcw210+airlock+n273733&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=sac+poussiere+dewalt+dcw210+airlock+n273733&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=sac+poussiere+dewalt+dcw210+airlock+n273733&tag=autoconsom-21
+- PART : Batterie Compatible 18V 5.0Ah Li-Ion XR avec Jauge LED
+  OEM REF / SPECS : Compatible DCB184 / 18V 5000mAh
+  WEAR & INTERVAL : Autonomie tombée à moins de 15 minutes (Tous les 3 à 5 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=batterie+dewalt+18v+5ah+dcb184+compatible&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=batterie+dewalt+18v+5ah+dcb184+compatible&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=batterie+dewalt+18v+5ah+dcb184+compatible&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=batterie+dewalt+18v+5ah+dcb184+compatible&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=batterie+dewalt+18v+5ah+dcb184+compatible&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=batterie+dewalt+18v+5ah+dcb184+compatible&tag=autoconsom-21
 
 ================================================================================
 MODEL : Einhell - Système Power X-Change 18V (Ponceuses, Meuleuses, Tondeuses) (Outillage Électroportatif)
