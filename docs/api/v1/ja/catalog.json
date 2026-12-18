@@ -1,10 +1,10 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-17T21:40:16.456436+00:00",
+  "updated_at": "2026-12-18T03:28:47.708513+00:00",
   "site_base_url": "https://Thorlan04.github.io/auto-outdoor-parts-agent",
   "partner_tag": "autoconsom-21",
   "total_models": 23,
-  "total_parts": 72,
+  "total_parts": 76,
   "supported_languages": [
     "fr",
     "en",
@@ -215,9 +215,9 @@
           "answer": "Absolument pas. Les chenilles et brosses sont 100% externes et se remplacent à la main sans dévisser le bloc moteur étanche."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "intex-purespa-bulles-spa-gonflable",
@@ -403,9 +403,9 @@
           "answer": "Non, la pression et les lessives détruisent la trame en dacron. Rincez-la au jet d'eau sous pression ou remplacez-la."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "zodiac-tornax-rt3200-robot-piscine",
@@ -415,140 +415,185 @@
       "model_name": "TornaX RT 3200 / OT 3200 / RT 2100",
       "years_range": "2020-2026",
       "title": "Zodiac TornaX RT 3200 : Bac Filtrant, Chenilles & Brosse Lamelles",
-      "summary": "Correspondances officielles Zodiac TornaX : bacs filtrants 100µ/200µ, chenilles d'entraînement et brosses à lamelles.",
-      "meta_description": "Pièces d'usure certifiées pour Zodiac TornaX RT 3200 et OT 3200. Filtres 100 microns et chenilles crantées sans erreur 404.",
+      "summary": "Guide complet d'entretien et de remplacement des pièces d'usure et consommables pour les robots de piscine Zodiac TornaX RT 3200, OT 3200 et RT 2100 (2020-2026).",
+      "meta_description": "Trouvez les pièces, filtres et chenilles pour Zodiac TornaX RT3200/OT3200/RT2100. Guide de maintenance expert, références OEM et procédures simples.",
       "parts": [
         {
-          "name": "Bac Filtrant Débris Fins 100 microns",
-          "tag": "Filtration Fine",
-          "oem_or_dimension": "OEM R0762900 / 100 microns rigide",
-          "wear_symptom": "Perte d'aspiration, tamis fendu, particules rejetées dans l'eau",
-          "replacement_interval": "Tous les 2 ans",
-          "technical_detail": "Bac rigide à poignée ergonomique pour extraction rapide par le dessus du robot.",
-          "search_query": "filtre bac zodiac tornax rt3200 r0762900",
-          "affiliate_url": "https://www.amazon.fr/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
+          "name": "Bac filtrant 100 microns",
+          "tag": "Filtration",
+          "oem_or_dimension": "R0633100",
+          "wear_symptom": "Colmatage persistant, déchirure du maillage nylon, perte d'aspiration du robot.",
+          "replacement_interval": "Tous les 2 à 3 ans selon l'usage",
+          "technical_detail": "Filtre rigide accessible par le dessus du robot, piège les débris fins à moyens.",
+          "search_query": "Zodiac R0633100 bac filtrant 100u TornaX",
+          "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21"
           }
         },
         {
-          "name": "Chenille de Traction Crantée (Unité)",
-          "tag": "Motricité Parois",
-          "oem_or_dimension": "OEM R0763000 / Profil cranté Zodiac",
-          "wear_symptom": "Robot qui ne monte plus aux parois ou qui dérive sur le fond",
+          "name": "Bac filtrant 60 microns (Fines)",
+          "tag": "Filtration",
+          "oem_or_dimension": "R0633200",
+          "wear_symptom": "Passage des poussières et algues mortes, usure des soudures plastiques.",
           "replacement_interval": "Tous les 2 à 3 ans",
-          "technical_detail": "Caoutchouc résistant aux UV et aux traitements au sel.",
-          "search_query": "chenille zodiac tornax rt3200 r0763000",
-          "affiliate_url": "https://www.amazon.fr/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
+          "technical_detail": "Filtre ultra-fin recommandé pour l'hivernage ou les eaux chargées en pollen.",
+          "search_query": "Zodiac R0633200 filtre fin 60u TornaX",
+          "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21"
           }
         },
         {
-          "name": "Brosse Avant à Lamelles Spéciale Liner / Carrelage",
-          "tag": "Frottement & Décollement",
-          "oem_or_dimension": "OEM R0762800 / Largeur utile 25cm",
-          "wear_symptom": "Lamelles arasées, algues non décollées sur les angles",
+          "name": "Chenilles crantées (Jeu de 2)",
+          "tag": "Traction",
+          "oem_or_dimension": "R0633400",
+          "wear_symptom": "Patinage sur les parois, blocage du robot sur le fond, usure des crampons.",
           "replacement_interval": "Tous les 2 ans",
-          "technical_detail": "Assemblage par clipsage sécurisé sur l'axe d'entraînement avant.",
-          "search_query": "brosse zodiac tornax rt3200 r0762800",
-          "affiliate_url": "https://www.amazon.fr/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
+          "technical_detail": "Courroies en caoutchouc crantées transmettant le mouvement des moteurs aux roues.",
+          "search_query": "Zodiac R0633400 chenilles TornaX",
+          "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Brosse lamellaire avant",
+          "tag": "Nettoyage",
+          "oem_or_dimension": "R0633300",
+          "wear_symptom": "Effacement des lamelles souples, perte d'adhérence et de frottement sur le revêtement.",
+          "replacement_interval": "Chaque saison (1 à 2 ans)",
+          "technical_detail": "Brosse rotative clipsée sur le rouleau avant du châssis.",
+          "search_query": "Zodiac R0633300 brosse lamelles TornaX",
+          "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+          "store_urls": {
+            "affiliate_url": "https://www.amazon.fr/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21"
           }
         }
       ],
       "procedure_steps": [
         {
-          "title": "Coupure de l'alimentation secteur",
-          "description": "Déconnectez le boîtier de commande Zodiac du réseau 230V avant de sortir le robot du bassin."
+          "title": "1. Sécurisation et extraction du bassin",
+          "description": "Débranchez impérativement le boîtier de commande de la prise secteur 230V avant toute manipulation. Sortez le robot de l'eau en utilisant la poignée et laissez-le s'égoutter au bord du bassin."
         },
         {
-          "title": "Extraction et rinçage du bac filtrant",
-          "description": "Soulevez le couvercle transparent, sortez le panier filtrant d'une main et nettoyez-le au jet d'eau tiède."
+          "title": "2. Nettoyage et dépose du bac filtrant",
+          "description": "Appuyez sur le bouton de déverrouillage situé sur le dessus du robot pour ouvrir le capot. Retirez le bac filtrant, videz les débris et rincez-le abondamment à l'eau claire (jet d'eau ou brosse douce)."
+        },
+        {
+          "title": "3. Remplacement des chenilles de traction",
+          "description": "Faites basculer le robot sur le côté. Saisissez l'ancienne chenille usée, tirez dessus pour la détendre et la faire sortir des roues. Positionnez la nouvelle chenille crantée Zodiac en l'étirant autour des poulies et des roues."
         }
       ],
       "faqs": [
         {
-          "question": "Comment savoir si ma chenille Zodiac TornaX est à changer ?",
-          "answer": "Lorsque la chenille commence à se détendre ou si les crans intérieurs sont lisses, le robot patine sur les pentes du bassin."
+          "question": "Mon robot TornaX monte mal aux parois, que faire ?",
+          "answer": "Vérifiez l'état des chenilles crantées (usure ou détente), assurez-vous que le bac filtrant n'est pas saturé de débris lourds, et contrôlez l'absence d'air emprisonné dans le corps du robot lors de l'immersion."
+        },
+        {
+          "question": "Puis-je nettoyer le bac filtrant au lave-vaisselle ?",
+          "answer": "Non, la chaleur du lave-vaisselle risquerait de déformer irrémédiablement le cadre plastique et d'endommager le maillage synthétique. Préférez un nettoyage manuel au jet d'eau avec éventuellement un produit détartrant spécial cellule/filtre si nécessaire."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "bestway-lay-z-spa-miami-airjet",
@@ -689,9 +734,9 @@
           "answer": "L'axe en plastique d'origine a tendance à s'user et vibrer sous l'effet de la chaleur et du calcaire, déclenchant l'erreur E02. L'axe céramique est inusable."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "karcher-k5-power-control-nettoyeur-hp",
@@ -877,9 +922,9 @@
           "answer": "Un calcaire déposé dans la chambre de la bille rotative ou un grain de sable bloque le vortex. Un trempage dans du vinaigre blanc suffit souvent, sinon le remplacement de la rotabuse DB 145 est nécessaire."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "karcher-wd3-aspirateur-eau-poussiere",
@@ -889,140 +934,230 @@
       "model_name": "Kärcher WD3 / WD3 S V-17/4/20 / Premium",
       "years_range": "2020-2026",
       "title": "Kärcher WD3 : Filtres Cartouche Plissée, Sacs Microfibres & Buses",
-      "summary": "Consommables certifiés pour aspirateur Kärcher WD3 : cartouche filtrante 6.414-552.0, sacs intissés 3 couches et brosses combinées.",
-      "meta_description": "Filtres cartouches, sacs aspirateur microfibres et buses de sol pour Kärcher WD3 et WD3 Premium. Références OEM sans erreur 404.",
+      "summary": "Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure et consommables du Kärcher WD3, WD3 S V-17/4/20 et versions Premium (2020-2026).",
+      "meta_description": "Optimisez votre Kärcher WD3 / WD3 S V-17 : découvrez les pièces d'usure, filtres, sacs, flexibles et procédures de maintenance simples et sécurisées.",
       "parts": [
         {
-          "name": "Filtre Cartouche Cylindrique Lavable Eau & Poussière",
-          "tag": "Filtration Moteur",
-          "oem_or_dimension": "OEM 6.414-552.0 / Avec vis de verrouillage",
-          "wear_symptom": "Colmatage, odeur de poussière, surchauffe moteur, débit d'aspiration faible",
-          "replacement_interval": "Nettoyage régulier, remplacement tous les 12 mois",
-          "technical_detail": "Permet d'aspirer indifféremment eau et poussières sans retirer le filtre cartouche.",
-          "search_query": "filtre cartouche karcher wd3 6.414-552.0",
-          "affiliate_url": "https://www.amazon.fr/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
+          "name": "Filtre cartouche standard / HEPA",
+          "tag": "Filtration",
+          "oem_or_dimension": "2.863-003.0",
+          "wear_symptom": "Perte d'aspiration, odeur de poussière en sortie, colmatage visuel important",
+          "replacement_interval": "Toutes les 50 à 100 heures d'utilisation ou une fois par an",
+          "technical_detail": "Permet l'aspiration eau et poussière sans changer de filtre (selon version). Fixation par écrou de verrouillage central.",
+          "search_query": "filtre cartouche karcher wd3 2.863-003.0",
+          "affiliate_url": "https://www.amazon.fr/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21"
           }
         },
         {
-          "name": "Sacs Filtrants Intissés Microfibres 3 Couches (Lot de 5)",
-          "tag": "Collecte Poussière Fine",
-          "oem_or_dimension": "OEM 2.863-314.0 / Résistance au déchirement",
-          "wear_symptom": "Sac plein, perte de force d'aspiration",
-          "replacement_interval": "À saturation",
-          "technical_detail": "Matériau non-tissé indéchirable retenant le plâtre et les cendres froides sans saturer la cuve.",
-          "search_query": "sac intisse karcher wd3 2.863-314.0",
-          "affiliate_url": "https://www.amazon.fr/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
+          "name": "Sacs filtrants ouate (ou papier)",
+          "tag": "Consommable",
+          "oem_or_dimension": "2.863-314.0",
+          "wear_symptom": "Sac déchiré, poussière dans la cuve, baisse de débit d'air",
+          "replacement_interval": "Dès que le sac atteint 80% de sa capacité",
+          "technical_detail": "Sacs en non-tissé hautement résistants à la déchirure pour retenir les fines poussières et débris secs.",
+          "search_query": "sacs karcher wd3 ouate 2.863-314.0",
+          "affiliate_url": "https://www.amazon.fr/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21"
           }
         },
         {
-          "name": "Buse Combinée Sol Eau et Poussière avec Clips Caoutchouc",
-          "tag": "Accessoire Sol",
-          "oem_or_dimension": "OEM 2.863-000.0 / Diamètre 35mm",
-          "wear_symptom": "Bandes caoutchouc usées, roulettes bloquées",
-          "replacement_interval": "Tous les 3 ans",
-          "technical_detail": "Double insert interchangeable : lamelles caoutchouc pour liquides et brosses pour poussières sèches.",
-          "search_query": "buse sol karcher wd3 eau poussiere 35mm",
-          "affiliate_url": "https://www.amazon.fr/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
+          "name": "Flexible d'aspiration clipsable 2m",
+          "tag": "Accessoire / Étanchéité",
+          "oem_or_dimension": "DN 35 - Longueur 2m",
+          "wear_symptom": "Perte de compression, fissure sur le corps du tuyau, décrochage du raccord",
+          "replacement_interval": "En cas de dommage mécanique ou pincement",
+          "technical_detail": "Flexible annelé avec système de clipsage sécurisé pour cuve et poignée.",
+          "search_query": "flexible aspiration karcher wd3 2m",
+          "affiliate_url": "https://www.amazon.fr/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Suceur sols combiné (eau et poussière)",
+          "tag": "Accessoire",
+          "oem_or_dimension": "2.863-000.0",
+          "wear_symptom": "Usure des battes en caoutchouc ou des bandes brosses, efficacité réduite sur sol dur ou tapis",
+          "replacement_interval": "Tous les 2 à 3 ans selon l'abrasivité des sols",
+          "technical_detail": "Équipé de clips pour insérer des raclettes (eau) ou des brosses (poussière sèche).",
+          "search_query": "suceur sols karcher wd3 2.863-000.0",
+          "affiliate_url": "https://www.amazon.fr/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+          "store_urls": {
+            "affiliate_url": "https://www.amazon.fr/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Roulettes pivotantes (lot de 4)",
+          "tag": "Châssis",
+          "oem_or_dimension": "Standard Kärcher WD3 / WD3 S",
+          "wear_symptom": "Blocage des roues, usure de l'axe, difficulté à déplacer l'aspirateur",
+          "replacement_interval": "En cas de casse ou grippage irrémédiable",
+          "technical_detail": "Roulettes multidirectionnelles clipsées sous la cuve plastique ou inox.",
+          "search_query": "roulettes pivotantes karcher wd3",
+          "affiliate_url": "https://www.amazon.fr/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+          "store_urls": {
+            "affiliate_url": "https://www.amazon.fr/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21"
           }
         }
       ],
       "procedure_steps": [
         {
-          "title": "Débranchement secteur de l'aspirateur",
-          "description": "Débranchez la fiche électrique 230V avant de déverrouiller les clips latéraux de la tête moteur."
+          "title": "Étape 1 : Sécurisation et débranchement",
+          "description": "Débranchez impérativement la prise secteur de l'aspirateur avant toute manipulation d'entretien, de vidange ou de changement de filtre."
         },
         {
-          "title": "Verrouillage quart de tour du filtre",
-          "description": "Tournez le bouchon de fixation plastique d'un quart de tour vers la gauche pour libérer le filtre cartouche sans forcer sur la cage moteur."
+          "title": "Étape 2 : Vidange et nettoyage de la cuve",
+          "description": "Déclipsez la tête moteur, retirez-la délicatement et videz les déchets ou l'eau de la cuve (plastique ou inox WD3 S). Nettoyez l'intérieur à l'eau claire et séchez."
+        },
+        {
+          "title": "Étape 3 : Remplacement du filtre cartouche",
+          "description": "Dévissez l'écrou de fixation situé sur le dessus du filtre cartouche. Retirez le filtre usagé, brossez délicatement la grille de protection si nécessaire et positionnez le nouveau filtre en le verrouillant."
+        },
+        {
+          "title": "Étape 4 : Vérification du système d'étanchéité et des flexibles",
+          "description": "Inspectez l'état du flexible d'aspiration, des tubes et des joints d'étanchéité de la tête moteur. Remplacez toute pièce fendue pour garantir une aspiration maximale."
         }
       ],
       "faqs": [
         {
-          "question": "Peut-on aspirer de l'eau avec le filtre cartouche monté sur Kärcher WD3 ?",
-          "answer": "Oui, le matériau filtrant spécifique est imputrescible. Veillez simplement à retirer le sac en papier ou microfibre lors de l'aspiration de liquides."
+          "question": "Puis-je aspirer de l'eau sans le sac filtrant sur le Kärcher WD3 ?",
+          "answer": "Oui, pour l'aspiration de liquides, il est impératif de retirer le sac filtrant et d'utiliser uniquement le filtre cartouche (en veillant à ce qu'il soit bien sec ou prévu pour l'humide selon les versions)."
+        },
+        {
+          "question": "Mon aspirateur perd de l'aspiration subitement, que vérifier en priorité ?",
+          "answer": "Vérifiez d'abord si le sac filtrant n'est pas plein ou colmaté par de la poussière fine (plâtre, cendre). Ensuite, inspectez le filtre cartouche et assurez-vous qu'aucun débris ne bloque le flexible ou le suceur."
+        },
+        {
+          "question": "Quelle est la différence entre le WD3 standard et le WD3 S V-17/4/20 ?",
+          "answer": "Le WD3 S dispose d'une cuve robuste en acier inoxydable (S) d'une capacité de 17 litres, avec un câble de 4 mètres et un flexible de 2 mètres. Les consommables (filtres, sacs) restent rigoureusement identiques à la gamme WD3."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "stihl-ms-170-tronconneuse-thermique",
@@ -1200,9 +1335,9 @@
           "answer": "La Stihl MS 170 d'origine utilise exclusivement la jauge ultra-fine 1.1mm (Picco Micro Mini 3). Monter une chaîne 1.3mm bloque dans le guide d'origine et endommage la machine."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "husqvarna-automower-310-robot-tondeuse",
@@ -1343,9 +1478,9 @@
           "answer": "La rotation libre permet à la lame de s'escamoter en cas de contact avec une pomme de pin ou un caillou, évitant de tordre le plateau ou d'éjecter un éclat métallique."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "somfy-keypop-keytis-rts-io-telecommande",
@@ -1486,9 +1621,9 @@
           "answer": "Oui, la fonction 'Prog' radio permet de cloner l'autorisation depuis une télécommande en fonctionnement en moins de 10 secondes."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "came-top-432ee-telecommande-portail",
@@ -1592,9 +1727,9 @@
           "answer": "Oui, la TOP 432EE remplace directement la TOP 432NA et la TOP 432EV grâce à son protocole bicanal 433.92 MHz rétrocompatible."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "apc-back-ups-batterie-plomb-etanche-12v",
@@ -1698,9 +1833,9 @@
           "answer": "La borne F1 mesure 4.75mm de large, tandis que la borne F2 mesure 6.35mm. Les onduleurs APC et Eaton utilisent quasi-exclusivement des bornes larges F2."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "makita-dbo180z-ponceuse-excentrique-18v",
@@ -1841,9 +1976,9 @@
           "answer": "Une pression excessive ou un ponçage à sec prolongé fait fondre les micro-crochets en nylon du plateau velcro. Remplacer le plateau 743081-8 résout instantanément le problème."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "bosch-professional-gex-125-1-ae-ponceuse",
@@ -1947,9 +2082,9 @@
           "answer": "Oui, Bosch propose des plateaux souples (courbes et finitions fines) et des plateaux mi-durs (standards universels 2608000349)."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "stihl-gta-26-scie-elagueuse-batterie",
@@ -2090,9 +2225,9 @@
           "answer": "La GTA 26 ne possède pas de pompe à huile automatique pour rester ultra-légère. Déposez quelques gouttes de Multioil Bio directement sur la rainure du guide avant chaque utilisation."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "karcher-k4-power-control-nettoyeur-hp",
@@ -2229,9 +2364,9 @@
           "answer": "Les deux utilisent le raccord Quick Connect jaune. Le flexible du K4 mesure 8m (130 bar) alors que celui du K5 mesure 10m (180 bar). Les deux sont interchangeables."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "nice-flo2re-era-flor-telecommande",
@@ -2241,99 +2376,152 @@
       "model_name": "Nice Era Flor FLO2RE / ON2E / Flo2R-S",
       "years_range": "2020-2026",
       "title": "Télécommande Nice FLO2RE : Fréquence 433.92 MHz Rolling Code & Piles CR2032",
-      "summary": "Correspondances officielles télécommandes de portail Nice Era Flor FLO2RE : rolling code sécurisé 433.92 MHz, piles bouton CR2032 et programmation radio.",
-      "meta_description": "Télécommandes Nice FLO2RE Era Flor 433.92 MHz Rolling Code, piles CR2032. Procédure d'enregistrement par voie radio sans ouvrir le coffret moteur.",
+      "summary": "Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure et consommables des émetteurs et récepteurs de portail Nice Era Flor (FLO2RE, ON2E, Flo2R-S), assurant fiabilité et longévité sans intervention sur le secteur 230V.",
+      "meta_description": "Guide maintenance Nice Era Flor FLO2RE/ON2E/Flo2R-S. Remplacement pile CR2032, coque, télécommande compatible et diagnostic radio sécurisé.",
       "parts": [
         {
-          "name": "Télécommande 2 Canaux Nice Era Flor FLO2RE (433.92 MHz)",
-          "tag": "Émetteur Rolling Code",
-          "oem_or_dimension": "Nice FLO2RE / 433.92 MHz Rolling Code / Boîtier noir touches rondes",
-          "wear_symptom": "Portée réduite à moins de 3 mètres, bouton poussoir fendu",
-          "replacement_interval": "En cas de défaillance mécanique ou perte",
-          "technical_detail": "Cryptage 52 bits rolling code inviolable, compatible récepteurs OXI, OX2, SMXI, FLOX2R.",
-          "search_query": "telecommande nice era flor flo2re 433.92 mhz",
-          "affiliate_url": "https://www.amazon.fr/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
+          "name": "Pile bouton Lithium CR2032",
+          "tag": "Consommable",
+          "oem_or_dimension": "CR2032 3V Lithium",
+          "wear_symptom": "Portée radio fortement réduite, LED rouge de la télécommande qui clignote faiblement ou ne s'allume plus lors de l'appui.",
+          "replacement_interval": "Tous les 2 à 3 ans selon l'utilisation",
+          "technical_detail": "Alimentation principale de l'émetteur radio 433.92 MHz Rolling Code.",
+          "search_query": "pile bouton CR2032 lot de 2",
+          "affiliate_url": "https://www.amazon.fr/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21"
           }
         },
         {
-          "name": "Pile Bouton Lithium CR2032 3V Longue Durée",
-          "tag": "Alimentation Émetteur",
-          "oem_or_dimension": "CR2032 / Tension 3V / Diamètre 20mm",
-          "wear_symptom": "Clignotement hésitant de la diode LED à l'appui",
-          "replacement_interval": "Tous les 2 ans",
-          "technical_detail": "Technologie lithium haute pureté pour fonctionnement par températures négatives.",
-          "search_query": "pile cr2032 energizer 3v lot",
-          "affiliate_url": "https://www.amazon.fr/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
+          "name": "Boîtier de télécommande de remplacement",
+          "tag": "Pièce d'usure externe",
+          "oem_or_dimension": "Coque compatible Nice Era Flor / FLO2RE",
+          "wear_symptom": "Boîtier cassé, clips de fermeture usés, boutons en caoutchouc déchirés ou enfoncés.",
+          "replacement_interval": "En cas de dommage physique ou d'infiltration d'humidité",
+          "technical_detail": "Boîtier plastique ABS avec clavier souple 2 touches, logement pour circuit imprimé d'origine.",
+          "search_query": "coque boitier telecommande Nice Era Flor FLO2RE",
+          "affiliate_url": "https://www.amazon.fr/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21"
+          }
+        },
+        {
+          "name": "Télécommande de portail de remplacement",
+          "tag": "Accessoire radio",
+          "oem_or_dimension": "Nice ON2E / FLO2RE (433.92 MHz Rolling Code)",
+          "wear_symptom": "Perte, vol ou panne définitive du circuit imprimé de l'émetteur d'origine.",
+          "replacement_interval": "Selon besoin ou usure avancée",
+          "technical_detail": "Émetteur radio bidirectionnel compatible avec le protocole O-Code et Flor, rolling code 52 bits.",
+          "search_query": "telecommande portail Nice ON2E FLO2RE",
+          "affiliate_url": "https://www.amazon.fr/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+          "store_urls": {
+            "affiliate_url": "https://www.amazon.fr/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21"
           }
         }
       ],
       "procedure_steps": [
         {
-          "title": "Programmation par voie radio (Sans toucher au moteur)",
-          "description": "Placez-vous à 2 mètres du portail. Appuyez 5 secondes sur la touche de la NOUVELLE télécommande. Puis appuyez 3 fois brièvement sur l'ANCIENNE télécommande (en attendant 1 seconde entre chaque appui). Enfin, appuyez une dernière fois sur la nouvelle télécommande pour enregistrer le code."
+          "title": "Sécurité et préparation",
+          "description": "Travaillez sur une surface propre et sèche. Aucune manipulation électrique sur le moteur ou l'armoire de commande n'est requise pour le remplacement des consommables de la télécommande."
+        },
+        {
+          "title": "Ouverture du boîtier de la télécommande",
+          "description": "Insérez un petit tournevis plat dans la encoche prévue à cet effet sur la tranche de la télécommande Nice Era Flor (FLO2RE / ON2E) pour séparer délicatement les deux coques en plastique."
+        },
+        {
+          "title": "Remplacement de la pile CR2032",
+          "description": "Retirez délicatement la pile usagée de son logement. Insérez la nouvelle pile CR2032 3V en respectant la polarité (le pôle positif '+' orienté vers le haut/visible)."
+        },
+        {
+          "title": "Refermeture et test de fonctionnement",
+          "description": "Emboîtez les deux coques du boîtier jusqu'au déclic complet. Testez l'émetteur à proximité du portail pour vérifier l'allumage de la LED et la bonne transmission du signal radio."
         }
       ],
       "faqs": [
         {
-          "question": "Quelle est la différence entre Nice Flo (touches bleues) et Nice Flor-S (touches noires) ?",
-          "answer": "La série Flo utilise des micro-interrupteurs (DIP switchs) à code fixe. La série Flor (FLO2RE) utilise le rolling code sécurisé. Elles ne sont pas compatibles entre elles."
+          "question": "Comment programmer une nouvelle télécommande Nice FLO2RE ou ON2E ?",
+          "answer": "La programmation peut se faire directement à proximité du récepteur radio (dans l'armoire du moteur) ou à distance depuis une télécommande déjà enregistrée, en suivant la procédure spécifique du manuel Nice (maintien de touches selon le protocole Flor ou O-Code)."
+        },
+        {
+          "question": "Puis-je remplacer ma vieille télécommande Flo2R-S par une ON2E ?",
+          "answer": "Oui, les modèles Nice Era Flor (FLO2RE, ON2E) sont rétrocompatibles avec les anciennes générations utilisant le codage Flor (Flo2R-S), à condition qu'elles utilisent la même fréquence 433.92 MHz et le même système de codage rolling code."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "bft-mitto-b-rcb02-telecommande-portail",
@@ -2433,9 +2621,9 @@
           "answer": "Les modèles BFT Mitto 2M utilisent une petite pile cylindrique 12V (23A). Les modèles récents extra-plats Mitto B RCB utilisent une pile bouton CR2032. Vérifiez le compartiment arrière."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "dewalt-dcw210n-ponceuse-excentrique-18v",
@@ -2576,9 +2764,9 @@
           "answer": "Oui, la sortie arrière intègre le système standard DeWalt AirLock qui permet de brancher directement les tuyaux d'aspirateur sans adaptateur supplémentaire."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "einhell-power-x-change-18v-batteries",
@@ -2715,9 +2903,9 @@
           "answer": "Oui, 100% des outils Einhell portant le logo Power X-Change (jardin, bricolage, nettoyage) partagent exactement les mêmes batteries et chargeurs."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "chamberlain-liftmaster-893max-remote",
@@ -2903,9 +3091,9 @@
           "answer": "Insérez une lame fine de tournevis plat ou une pièce de monnaie dans la fente située sur le côté inférieur droit du boîtier et faites levier avec douceur pour déclipser les deux coques."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "polaris-280-pressure-pool-cleaner",
@@ -3091,9 +3279,9 @@
           "answer": "Vérifiez le flotteur de tête (OEM A40) situé sur le tuyau d'arrivée d'eau : s'il est gorgé d'eau, le robot perd son équilibre vertical. Remplacez le flotteur s'il n'est plus étanche."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "milwaukee-m18-redlithium-battery-pack",
@@ -3279,9 +3467,9 @@
           "answer": "Cela indique un accu endommagé ou trop chaud/froid. Laissez la batterie revenir à température ambiante (15°C à 25°C) pendant 20 minutes avant de réinsérer."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     },
     {
       "slug": "hayward-poolvac-xl-navigator-cleaner",
@@ -3467,9 +3655,9 @@
           "answer": "Vérifiez que le panier de préfiltre de pompe et le filtre à sable/cartouche sont propres. Nettoyez également le cône d'aspiration pour éliminer les feuilles qui réduiraient le débit."
         }
       ],
-      "date_published": "2026-12-17",
-      "date_modified": "2026-12-17",
-      "date_modified_fr": "17/12/2026"
+      "date_published": "2026-12-18",
+      "date_modified": "2026-12-18",
+      "date_modified_fr": "18/12/2026"
     }
   ]
 }

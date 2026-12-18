@@ -1,5 +1,5 @@
 # OutdoorParts Guide (English) - Full Knowledge Base
-Version: 1.0.0 | Updated: 2026-12-17
+Version: 1.0.0 | Updated: 2026-12-18
 Base URL: https://Thorlan04.github.io/auto-outdoor-parts-agent/en/
 
 
@@ -95,36 +95,45 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Zodiac - TornaX RT 3200 / OT 3200 / RT 2100 (Piscine, Spa & Robots Nettoyeurs)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/zodiac-tornax-rt3200-robot-piscine.html
 YEARS : 2020-2026
-SUMMARY : Correspondances officielles Zodiac TornaX : bacs filtrants 100µ/200µ, chenilles d'entraînement et brosses à lamelles.
+SUMMARY : Guide complet d'entretien et de remplacement des pièces d'usure et consommables pour les robots de piscine Zodiac TornaX RT 3200, OT 3200 et RT 2100 (2020-2026).
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Bac Filtrant Débris Fins 100 microns
-  OEM REF / SPECS : OEM R0762900 / 100 microns rigide
-  WEAR & INTERVAL : Perte d'aspiration, tamis fendu, particules rejetées dans l'eau (Tous les 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=filtre+bac+zodiac+tornax+rt3200+r0762900&tag=autoconsom-21
-- PART : Chenille de Traction Crantée (Unité)
-  OEM REF / SPECS : OEM R0763000 / Profil cranté Zodiac
-  WEAR & INTERVAL : Robot qui ne monte plus aux parois ou qui dérive sur le fond (Tous les 2 à 3 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=chenille+zodiac+tornax+rt3200+r0763000&tag=autoconsom-21
-- PART : Brosse Avant à Lamelles Spéciale Liner / Carrelage
-  OEM REF / SPECS : OEM R0762800 / Largeur utile 25cm
-  WEAR & INTERVAL : Lamelles arasées, algues non décollées sur les angles (Tous les 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=brosse+zodiac+tornax+rt3200+r0762800&tag=autoconsom-21
+- PART : Bac filtrant 100 microns
+  OEM REF / SPECS : R0633100
+  WEAR & INTERVAL : Colmatage persistant, déchirure du maillage nylon, perte d'aspiration du robot. (Tous les 2 à 3 ans selon l'usage)
+  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+R0633100+bac+filtrant+100u+TornaX&tag=autoconsom-21
+- PART : Bac filtrant 60 microns (Fines)
+  OEM REF / SPECS : R0633200
+  WEAR & INTERVAL : Passage des poussières et algues mortes, usure des soudures plastiques. (Tous les 2 à 3 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+R0633200+filtre+fin+60u+TornaX&tag=autoconsom-21
+- PART : Chenilles crantées (Jeu de 2)
+  OEM REF / SPECS : R0633400
+  WEAR & INTERVAL : Patinage sur les parois, blocage du robot sur le fond, usure des crampons. (Tous les 2 ans)
+  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+R0633400+chenilles+TornaX&tag=autoconsom-21
+- PART : Brosse lamellaire avant
+  OEM REF / SPECS : R0633300
+  WEAR & INTERVAL : Effacement des lamelles souples, perte d'adhérence et de frottement sur le revêtement. (Chaque saison (1 à 2 ans))
+  AMAZON (US) : https://www.amazon.com/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Zodiac+R0633300+brosse+lamelles+TornaX&tag=autoconsom-21
 
 ================================================================================
 MODEL : Bestway - Lay-Z-Spa Miami / Paris / Hawaii AirJet (Piscine, Spa & Robots Nettoyeurs)
@@ -209,36 +218,54 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Kärcher - Kärcher WD3 / WD3 S V-17/4/20 / Premium (Jardin Motorisé & Nettoyeurs Haute Pression)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/karcher-wd3-aspirateur-eau-poussiere.html
 YEARS : 2020-2026
-SUMMARY : Consommables certifiés pour aspirateur Kärcher WD3 : cartouche filtrante 6.414-552.0, sacs intissés 3 couches et brosses combinées.
+SUMMARY : Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure et consommables du Kärcher WD3, WD3 S V-17/4/20 et versions Premium (2020-2026).
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Filtre Cartouche Cylindrique Lavable Eau & Poussière
-  OEM REF / SPECS : OEM 6.414-552.0 / Avec vis de verrouillage
-  WEAR & INTERVAL : Colmatage, odeur de poussière, surchauffe moteur, débit d'aspiration faible (Nettoyage régulier, remplacement tous les 12 mois)
-  AMAZON (US) : https://www.amazon.com/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=filtre+cartouche+karcher+wd3+6.414-552.0&tag=autoconsom-21
-- PART : Sacs Filtrants Intissés Microfibres 3 Couches (Lot de 5)
-  OEM REF / SPECS : OEM 2.863-314.0 / Résistance au déchirement
-  WEAR & INTERVAL : Sac plein, perte de force d'aspiration (À saturation)
-  AMAZON (US) : https://www.amazon.com/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=sac+intisse+karcher+wd3+2.863-314.0&tag=autoconsom-21
-- PART : Buse Combinée Sol Eau et Poussière avec Clips Caoutchouc
-  OEM REF / SPECS : OEM 2.863-000.0 / Diamètre 35mm
-  WEAR & INTERVAL : Bandes caoutchouc usées, roulettes bloquées (Tous les 3 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=buse+sol+karcher+wd3+eau+poussiere+35mm&tag=autoconsom-21
+- PART : Filtre cartouche standard / HEPA
+  OEM REF / SPECS : 2.863-003.0
+  WEAR & INTERVAL : Perte d'aspiration, odeur de poussière en sortie, colmatage visuel important (Toutes les 50 à 100 heures d'utilisation ou une fois par an)
+  AMAZON (US) : https://www.amazon.com/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=filtre+cartouche+karcher+wd3+2.863-003.0&tag=autoconsom-21
+- PART : Sacs filtrants ouate (ou papier)
+  OEM REF / SPECS : 2.863-314.0
+  WEAR & INTERVAL : Sac déchiré, poussière dans la cuve, baisse de débit d'air (Dès que le sac atteint 80% de sa capacité)
+  AMAZON (US) : https://www.amazon.com/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=sacs+karcher+wd3+ouate+2.863-314.0&tag=autoconsom-21
+- PART : Flexible d'aspiration clipsable 2m
+  OEM REF / SPECS : DN 35 - Longueur 2m
+  WEAR & INTERVAL : Perte de compression, fissure sur le corps du tuyau, décrochage du raccord (En cas de dommage mécanique ou pincement)
+  AMAZON (US) : https://www.amazon.com/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=flexible+aspiration+karcher+wd3+2m&tag=autoconsom-21
+- PART : Suceur sols combiné (eau et poussière)
+  OEM REF / SPECS : 2.863-000.0
+  WEAR & INTERVAL : Usure des battes en caoutchouc ou des bandes brosses, efficacité réduite sur sol dur ou tapis (Tous les 2 à 3 ans selon l'abrasivité des sols)
+  AMAZON (US) : https://www.amazon.com/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=suceur+sols+karcher+wd3+2.863-000.0&tag=autoconsom-21
+- PART : Roulettes pivotantes (lot de 4)
+  OEM REF / SPECS : Standard Kärcher WD3 / WD3 S
+  WEAR & INTERVAL : Blocage des roues, usure de l'axe, difficulté à déplacer l'aspirateur (En cas de casse ou grippage irrémédiable)
+  AMAZON (US) : https://www.amazon.com/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=roulettes+pivotantes+karcher+wd3&tag=autoconsom-21
 
 ================================================================================
 MODEL : Stihl - Stihl MS 170 / MS 180 / MS 171 (Jardin Motorisé & Nettoyeurs Haute Pression)
@@ -541,27 +568,36 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Nice - Nice Era Flor FLO2RE / ON2E / Flo2R-S (Domotique Portail, Garage & Énergie de Secours)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/en/guides/nice-flo2re-era-flor-telecommande.html
 YEARS : 2020-2026
-SUMMARY : Correspondances officielles télécommandes de portail Nice Era Flor FLO2RE : rolling code sécurisé 433.92 MHz, piles bouton CR2032 et programmation radio.
+SUMMARY : Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure et consommables des émetteurs et récepteurs de portail Nice Era Flor (FLO2RE, ON2E, Flo2R-S), assurant fiabilité et longévité sans intervention sur le secteur 230V.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Télécommande 2 Canaux Nice Era Flor FLO2RE (433.92 MHz)
-  OEM REF / SPECS : Nice FLO2RE / 433.92 MHz Rolling Code / Boîtier noir touches rondes
-  WEAR & INTERVAL : Portée réduite à moins de 3 mètres, bouton poussoir fendu (En cas de défaillance mécanique ou perte)
-  AMAZON (US) : https://www.amazon.com/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=telecommande+nice+era+flor+flo2re+433.92+mhz&tag=autoconsom-21
-- PART : Pile Bouton Lithium CR2032 3V Longue Durée
-  OEM REF / SPECS : CR2032 / Tension 3V / Diamètre 20mm
-  WEAR & INTERVAL : Clignotement hésitant de la diode LED à l'appui (Tous les 2 ans)
-  AMAZON (US) : https://www.amazon.com/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=pile+cr2032+energizer+3v+lot&tag=autoconsom-21
+- PART : Pile bouton Lithium CR2032
+  OEM REF / SPECS : CR2032 3V Lithium
+  WEAR & INTERVAL : Portée radio fortement réduite, LED rouge de la télécommande qui clignote faiblement ou ne s'allume plus lors de l'appui. (Tous les 2 à 3 ans selon l'utilisation)
+  AMAZON (US) : https://www.amazon.com/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=pile+bouton+CR2032+lot+de+2&tag=autoconsom-21
+- PART : Boîtier de télécommande de remplacement
+  OEM REF / SPECS : Coque compatible Nice Era Flor / FLO2RE
+  WEAR & INTERVAL : Boîtier cassé, clips de fermeture usés, boutons en caoutchouc déchirés ou enfoncés. (En cas de dommage physique ou d'infiltration d'humidité)
+  AMAZON (US) : https://www.amazon.com/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=coque+boitier+telecommande+Nice+Era+Flor+FLO2RE&tag=autoconsom-21
+- PART : Télécommande de portail de remplacement
+  OEM REF / SPECS : Nice ON2E / FLO2RE (433.92 MHz Rolling Code)
+  WEAR & INTERVAL : Perte, vol ou panne définitive du circuit imprimé de l'émetteur d'origine. (Selon besoin ou usure avancée)
+  AMAZON (US) : https://www.amazon.com/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=telecommande+portail+Nice+ON2E+FLO2RE&tag=autoconsom-21
 
 ================================================================================
 MODEL : BFT - BFT Mitto B RCB02 / Mitto 2M / 4M (Domotique Portail, Garage & Énergie de Secours)
