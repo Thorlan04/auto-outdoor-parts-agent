@@ -7,45 +7,54 @@ Base URL: https://Thorlan04.github.io/auto-outdoor-parts-agent/zh/
 MODEL : Maytronics (Dolphin) - Dolphin E20 / E10 / S200 (Piscine, Spa & Robots Nettoyeurs)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/zh/guides/dolphin-e20-maytronics-robot-piscine.html
 YEARS : 2020-2026
-SUMMARY : Guide technique des pièces d'usure externes : paniers filtrants 100µ/50µ, brosses actives PVC et chenilles crantées.
+SUMMARY : Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure des robots nettoyeurs Dolphin E10, E20 et S200 (Maytronics).
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Panier Filtrant Ultra-Fin 50 microns (Panneaux Printemps)
-  OEM REF / SPECS : OEM 9991467-ASSY / 50 microns
-  WEAR & INTERVAL : Déchirure du maillage, colmatage persistant, eau trouble (1 à 2 saisons selon turbidité de l'eau)
-  AMAZON (SG) : https://www.amazon.sg/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
-- PART : Chenille d'Entraînement Crantée Haute Adhérence
-  OEM REF / SPECS : OEM 9985006 / Longueur 370mm crantée
-  WEAR & INTERVAL : Patinage sur liner, détricotage des crans, robot qui bloque (Tous les 2 à 3 ans)
-  AMAZON (SG) : https://www.amazon.sg/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
-- PART : Brosse Active PVC Lamelles Grise
-  OEM REF / SPECS : OEM 9995546-ASSY / Double vitesse
-  WEAR & INTERVAL : Lamelles usées à plat, perte d'efficacité brossage ligne d'eau (Tous les 2 ans)
-  AMAZON (SG) : https://www.amazon.sg/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
-- PART : Clapet Anti-Retour Évacuation Panier
-  OEM REF / SPECS : OEM 9995541 / Membrane silicone souple
-  WEAR & INTERVAL : Saletés qui retombent dans le bassin à la sortie de l'eau (Contrôle annuel)
-  AMAZON (SG) : https://www.amazon.sg/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+- PART : Panier filtrant fin / ultra-fin
+  OEM REF / SPECS : 9991460-R1 / 9991458-R1
+  WEAR & INTERVAL : Colmatage rapide, perte d'aspiration, laisse passer les fines particules. (Tous les 2 à 3 ans)
+  AMAZON (SG) : https://www.amazon.sg/s?k=panier+filtrant+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=panier+filtrant+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=panier+filtrant+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=panier+filtrant+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=panier+filtrant+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=panier+filtrant+dolphin+e20+s200&tag=autoconsom-21
+- PART : Chenilles de traction crantées
+  OEM REF / SPECS : 9983165-R
+  WEAR & INTERVAL : Patinage sur les parois, blocage du robot, usure des crampons en caoutchouc. (Tous les 2 ans)
+  AMAZON (SG) : https://www.amazon.sg/s?k=chenilles+caoutchouc+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=chenilles+caoutchouc+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=chenilles+caoutchouc+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=chenilles+caoutchouc+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=chenilles+caoutchouc+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=chenilles+caoutchouc+dolphin+e20+s200&tag=autoconsom-21
+- PART : Brosse picots PVC / Brosse mousse
+  OEM REF / SPECS : 9983131-R (PVC) / 9985006-R (Mousse PVA)
+  WEAR & INTERVAL : Perte d'adhérence sur parois glissantes (coque polyester, carrelage), picots usés. (Tous les 1 à 2 ans)
+  AMAZON (SG) : https://www.amazon.sg/s?k=brosse+picots+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=brosse+picots+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=brosse+picots+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=brosse+picots+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=brosse+picots+dolphin+e20+s200&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=brosse+picots+dolphin+e20+s200&tag=autoconsom-21
+- PART : Clapets anti-retour (souapes)
+  OEM REF / SPECS : 9981431-R
+  WEAR & INTERVAL : Fuite des débris par le bas lors de l'arrêt du robot ou de la remontée en surface. (Tous les 2 ans)
+  AMAZON (SG) : https://www.amazon.sg/s?k=clapets+anti+retour+aspiration+dolphin&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=clapets+anti+retour+aspiration+dolphin&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=clapets+anti+retour+aspiration+dolphin&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=clapets+anti+retour+aspiration+dolphin&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=clapets+anti+retour+aspiration+dolphin&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=clapets+anti+retour+aspiration+dolphin&tag=autoconsom-21
+- PART : Alimentation électrique BT étanche (Bloc d'alimentation)
+  OEM REF / SPECS : 9995670-EU / 99956036-EU
+  WEAR & INTERVAL : Absence de mise sous tension, voyant clignotant, pas de démarrage du cycle. (En cas de panne (durée de vie 5+ ans))
+  AMAZON (SG) : https://www.amazon.sg/s?k=boitier+alimentation+transformateur+dolphin+24v&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=boitier+alimentation+transformateur+dolphin+24v&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=boitier+alimentation+transformateur+dolphin+24v&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=boitier+alimentation+transformateur+dolphin+24v&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=boitier+alimentation+transformateur+dolphin+24v&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=boitier+alimentation+transformateur+dolphin+24v&tag=autoconsom-21
 
 ================================================================================
 MODEL : Intex - PureSpa Bulles & Jets (28426 / 28428 / 28440) (Piscine, Spa & Robots Nettoyeurs)
@@ -244,45 +253,63 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Stihl - Stihl MS 170 / MS 180 / MS 171 (Jardin Motorisé & Nettoyeurs Haute Pression)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/zh/guides/stihl-ms-170-tronconneuse-thermique.html
 YEARS : 2020-2026
-SUMMARY : Correspondances exactes consommables Stihl MS 170 : chaîne Picco Micro 3 (44 maillons), guide Rollomatic E 30cm et bougie d'allumage.
+SUMMARY : Guide technique expert de maintenance des pièces d'usure externes et consommables pour les tronçonneuses Stihl MS 170, MS 180 et MS 171 (2020-2026), garantissant performance de coupe et sécurité.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Chaîne de Tronçonneuse 3/8" P - Jauge 1.1mm (44 Maillons)
-  OEM REF / SPECS : Stihl 3610-000-0044 / Picco Micro Mini 3 (PMM3)
-  WEAR & INTERVAL : Sciure en poussière fine, chaîne qui fume, déviation de coupe (Affûtage régulier, remplacement après 4 à 5 affûtages)
-  AMAZON (SG) : https://www.amazon.sg/s?k=chaine+stihl+ms+170+3%2F8+1.1+44+maillons+3610-000-0044&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=chaine+stihl+ms+170+3%2F8+1.1+44+maillons+3610-000-0044&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=chaine+stihl+ms+170+3%2F8+1.1+44+maillons+3610-000-0044&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=chaine+stihl+ms+170+3%2F8+1.1+44+maillons+3610-000-0044&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=chaine+stihl+ms+170+3%2F8+1.1+44+maillons+3610-000-0044&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=chaine+stihl+ms+170+3%2F8+1.1+44+maillons+3610-000-0044&tag=autoconsom-21
-- PART : Guide-Chaîne Rollomatic E Mini 30cm (12 pouces)
-  OEM REF / SPECS : Stihl 3005-000-3905 / Longueur 30cm
-  WEAR & INTERVAL : Bavures sur les rails, gorge élargie, chaîne qui flotte (Tous les 2 à 3 ans (retourner le guide à chaque changement de chaîne))
-  AMAZON (SG) : https://www.amazon.sg/s?k=guide+stihl+30cm+3005-000-3905+ms170&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=guide+stihl+30cm+3005-000-3905+ms170&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=guide+stihl+30cm+3005-000-3905+ms170&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=guide+stihl+30cm+3005-000-3905+ms170&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=guide+stihl+30cm+3005-000-3905+ms170&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=guide+stihl+30cm+3005-000-3905+ms170&tag=autoconsom-21
-- PART : Bougie d'Allumage NGK BPMR7A / Bosch WSR6F
-  OEM REF / SPECS : NGK BPMR7A / Écartement 0.5mm / Filetage M14
-  WEAR & INTERVAL : Démarrage difficile à chaud, ratés d'allumage au ralenti (Remplacement annuel ou toutes les 100 heures)
-  AMAZON (SG) : https://www.amazon.sg/s?k=bougie+ngk+bpmr7a+stihl+ms+170&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=bougie+ngk+bpmr7a+stihl+ms+170&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=bougie+ngk+bpmr7a+stihl+ms+170&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=bougie+ngk+bpmr7a+stihl+ms+170&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=bougie+ngk+bpmr7a+stihl+ms+170&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=bougie+ngk+bpmr7a+stihl+ms+170&tag=autoconsom-21
-- PART : Filtre à Air en Feutre Synthétique Rechange
-  OEM REF / SPECS : Stihl OEM 1130-124-0800
-  WEAR & INTERVAL : Perte de puissance à l'accélération, colmatage par la sciure (Nettoyage hebdomadaire, changement chaque saison)
-  AMAZON (SG) : https://www.amazon.sg/s?k=filtre+a+air+stihl+ms+170+1130-124-0800&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=filtre+a+air+stihl+ms+170+1130-124-0800&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=filtre+a+air+stihl+ms+170+1130-124-0800&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=filtre+a+air+stihl+ms+170+1130-124-0800&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=filtre+a+air+stihl+ms+170+1130-124-0800&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=filtre+a+air+stihl+ms+170+1130-124-0800&tag=autoconsom-21
+- PART : Chaîne de tronçonneuse
+  OEM REF / SPECS : 3/8" P - 1.1 mm (.043") - 50 maillons (pour guide 35cm)
+  WEAR & INTERVAL : Coupe déviée, sciure fine semblable à de la poussière, besoin de forcer sur la machine. (Tous les 3 à 5 affûtages complets ou usure des gouges sous les repères.)
+  AMAZON (SG) : https://www.amazon.sg/s?k=chaine+stihl+3%2F8+p+1.1mm+50+maillons+ms+170+180&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=chaine+stihl+3%2F8+p+1.1mm+50+maillons+ms+170+180&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=chaine+stihl+3%2F8+p+1.1mm+50+maillons+ms+170+180&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=chaine+stihl+3%2F8+p+1.1mm+50+maillons+ms+170+180&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=chaine+stihl+3%2F8+p+1.1mm+50+maillons+ms+170+180&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=chaine+stihl+3%2F8+p+1.1mm+50+maillons+ms+170+180&tag=autoconsom-21
+- PART : Guide-chaine
+  OEM REF / SPECS : 35 cm (14") - 3/8" P - 1.1 mm Stihl Rollomatic E Mini
+  WEAR & INTERVAL : Jeu latéral excessif de la chaîne, rainure pincée ou usure asymétrique des bords du guide. (Tous les 2 changements de chaîne ou en cas de bourrage du pignon de nez.)
+  AMAZON (SG) : https://www.amazon.sg/s?k=guide+chane+stihl+35cm+3%2F8+1.1mm+ms170+ms180&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=guide+chane+stihl+35cm+3%2F8+1.1mm+ms170+ms180&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=guide+chane+stihl+35cm+3%2F8+1.1mm+ms170+ms180&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=guide+chane+stihl+35cm+3%2F8+1.1mm+ms170+ms180&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=guide+chane+stihl+35cm+3%2F8+1.1mm+ms170+ms180&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=guide+chane+stihl+35cm+3%2F8+1.1mm+ms170+ms180&tag=autoconsom-21
+- PART : Filtre à air (version MS 170 / 180)
+  OEM REF / SPECS : OEM 1130 124 0800
+  WEAR & INTERVAL : Perte de puissance, calage au ralenti, fumée noire à l'échappement. (Nettoyage toutes les 10h, remplacement toutes les 50h d'utilisation.)
+  AMAZON (SG) : https://www.amazon.sg/s?k=filtre+a+air+stihl+ms170+ms180+1130+124+0800&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=filtre+a+air+stihl+ms170+ms180+1130+124+0800&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=filtre+a+air+stihl+ms170+ms180+1130+124+0800&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=filtre+a+air+stihl+ms170+ms180+1130+124+0800&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=filtre+a+air+stihl+ms170+ms180+1130+124+0800&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=filtre+a+air+stihl+ms170+ms180+1130+124+0800&tag=autoconsom-21
+- PART : Bougie d'allumage
+  OEM REF / SPECS : NGK BPMR7A ou Bosch WSR 6 F
+  WEAR & INTERVAL : Difficultés de démarrage à chaud, ratés d'allumage, électrodes érodées. (Une fois par saison (environ 100 heures d'utilisation).)
+  AMAZON (SG) : https://www.amazon.sg/s?k=bougie+ngk+bpmr7a+stihl+ms+170+180+171&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=bougie+ngk+bpmr7a+stihl+ms+170+180+171&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=bougie+ngk+bpmr7a+stihl+ms+170+180+171&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=bougie+ngk+bpmr7a+stihl+ms+170+180+171&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=bougie+ngk+bpmr7a+stihl+ms+170+180+171&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=bougie+ngk+bpmr7a+stihl+ms+170+180+171&tag=autoconsom-21
+- PART : Pignon de chaîne (Cloche d'embrayage)
+  OEM REF / SPECS : 3/8" P - 6 dents
+  WEAR & INTERVAL : Marques d'usure profondes (>0.5 mm) sur les dents du pignon, saut de chaîne. (Tous les 2 changements de chaîne.)
+  AMAZON (SG) : https://www.amazon.sg/s?k=pignon+entrainement+stihl+ms170+ms180+3%2F8+p+6d&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=pignon+entrainement+stihl+ms170+ms180+3%2F8+p+6d&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=pignon+entrainement+stihl+ms170+ms180+3%2F8+p+6d&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=pignon+entrainement+stihl+ms170+ms180+3%2F8+p+6d&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=pignon+entrainement+stihl+ms170+ms180+3%2F8+p+6d&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=pignon+entrainement+stihl+ms170+ms180+3%2F8+p+6d&tag=autoconsom-21
+- PART : Filtre à carburant (Crépine)
+  OEM REF / SPECS : OEM 0000 350 3506
+  WEAR & INTERVAL : Calage lors des accélérations franches, alimentation en carburant irrégulière. (Toutes les 50 heures d'utilisation.)
+  AMAZON (SG) : https://www.amazon.sg/s?k=crepine+filtre+essence+stihl+0000+350+3506&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=crepine+filtre+essence+stihl+0000+350+3506&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=crepine+filtre+essence+stihl+0000+350+3506&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=crepine+filtre+essence+stihl+0000+350+3506&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=crepine+filtre+essence+stihl+0000+350+3506&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=crepine+filtre+essence+stihl+0000+350+3506&tag=autoconsom-21
 
 ================================================================================
 MODEL : Husqvarna / Gardena - Automower 305 / 310 / 405X / Gardena Sileno (Jardin Motorisé & Nettoyeurs Haute Pression)
