@@ -1,5 +1,5 @@
 # OutdoorParts Guide (Deutsch) - Full Knowledge Base
-Version: 1.0.0 | Updated: 2026-12-20
+Version: 1.0.0 | Updated: 2026-12-21
 Base URL: https://Thorlan04.github.io/auto-outdoor-parts-agent/de/
 
 
@@ -7,107 +7,89 @@ Base URL: https://Thorlan04.github.io/auto-outdoor-parts-agent/de/
 MODEL : Maytronics (Dolphin) - Dolphin E20 / E10 / S200 (Piscine, Spa & Robots Nettoyeurs)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/de/guides/dolphin-e20-maytronics-robot-piscine.html
 YEARS : 2020-2026
-SUMMARY : Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure des robots nettoyeurs de piscine Dolphin E20, E10 et S200 (Maytronics). Optimisez la durée de vie de votre robot grâce à des consignes préventives ciblées.
+SUMMARY : Guide technique des pièces d'usure externes : paniers filtrants 100µ/50µ, brosses actives PVC et chenilles crantées.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Panneau filtrant 100 microns (Finesse standard)
-  OEM REF / SPECS : 9991467-R1
-  WEAR & INTERVAL : Colmatage rapide, perte d'aspiration, le robot laisse des débris fins au fond. (Tous les 2 ans selon la charge en débris)
-  AMAZON (DE) : https://www.amazon.de/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21
-- PART : Panneau filtrant ultra-fin 20 microns (Cartouche)
-  OEM REF / SPECS : 9991463-R1
-  WEAR & INTERVAL : Déchirure du textile plissé, passage des poussières et algues mortes dans le bassin. (Tous les 2 à 3 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21
-- PART : Chenilles de traction crantées (Paire)
-  OEM REF / SPECS : 9983165-R (ou équivalent dimensions spécifiques Dolphin)
-  WEAR & INTERVAL : Patinage sur les parois, le robot n'escalade plus la ligne d'eau, déviation de trajectoire. (Tous les 2 à 3 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21
-- PART : Brosse lamelle PVC / Brosse mousse PVA
-  OEM REF / SPECS : 9985006-R (PVC standard) / 9985010-R (PVA Coque polyester)
-  WEAR & INTERVAL : Picots usés, perte d'adhérence et de frottement mécanique sur le revêtement (liner, carrelage, coque). (Tous les 2 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21
-- PART : Goupille d'entraînement de brosse
-  OEM REF / SPECS : 99823250
-  WEAR & INTERVAL : La brosse ne tourne plus malgré la rotation du moteur, bruit de craquement. (En cas de casse ou tous les 3 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21
+- PART : Panier Filtrant Ultra-Fin 50 microns (Panneaux Printemps)
+  OEM REF / SPECS : OEM 9991467-ASSY / 50 microns
+  WEAR & INTERVAL : Déchirure du maillage, colmatage persistant, eau trouble (1 à 2 saisons selon turbidité de l'eau)
+  AMAZON (DE) : https://www.amazon.de/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+- PART : Chenille d'Entraînement Crantée Haute Adhérence
+  OEM REF / SPECS : OEM 9985006 / Longueur 370mm crantée
+  WEAR & INTERVAL : Patinage sur liner, détricotage des crans, robot qui bloque (Tous les 2 à 3 ans)
+  AMAZON (DE) : https://www.amazon.de/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+- PART : Brosse Active PVC Lamelles Grise
+  OEM REF / SPECS : OEM 9995546-ASSY / Double vitesse
+  WEAR & INTERVAL : Lamelles usées à plat, perte d'efficacité brossage ligne d'eau (Tous les 2 ans)
+  AMAZON (DE) : https://www.amazon.de/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+- PART : Clapet Anti-Retour Évacuation Panier
+  OEM REF / SPECS : OEM 9995541 / Membrane silicone souple
+  WEAR & INTERVAL : Saletés qui retombent dans le bassin à la sortie de l'eau (Contrôle annuel)
+  AMAZON (DE) : https://www.amazon.de/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
 
 ================================================================================
 MODEL : Intex - PureSpa Bulles & Jets (28426 / 28428 / 28440) (Piscine, Spa & Robots Nettoyeurs)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/de/guides/intex-purespa-bulles-spa-gonflable.html
 YEARS : 2020-2026
-SUMMARY : Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure et consommables du spa Intex PureSpa Bulles & Jets (28426, 28428, 28440) de 2020 à 2026.
+SUMMARY : Correspondances certifiées pour spas Intex : cartouches Type S1, joints d'étanchéité raccords 11004 et adaptateurs 32/38mm.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Cartouche de filtration S1
-  OEM REF / SPECS : Intex 29001E (Type S1) - Diamètre 108 mm, Hauteur 73 mm
-  WEAR & INTERVAL : Débit de la pompe affaibli, code erreur E90 ou chauffe lente (Toutes les 1 à 2 semaines (nettoyage) / Remplacement toutes les 4 à 6 semaines)
-  AMAZON (DE) : https://www.amazon.de/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21
-- PART : Diffuseur de produit flottant
-  OEM REF / SPECS : Intex 29040 / Universel
-  WEAR & INTERVAL : Fissuration du plastique due aux UV et au chlore, blocage de la molette de dosage (Tous les 1 à 2 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21
-- PART : Bouchon de vidange et bouchons d'obturation
-  OEM REF / SPECS : Kit bouchons et valves Intex (référence OEM spécifique bloc technique)
-  WEAR & INTERVAL : Fuite d'eau lente au niveau des connexions de la cuve ou du bloc moteur (En cas de perte ou de craquelure du caoutchouc)
-  AMAZON (DE) : https://www.amazon.de/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21
-- PART : Joints toriques de raccordement du bloc technique
-  OEM REF / SPECS : Joints toriques pour tuyaux annelés Intex PureSpa
-  WEAR & INTERVAL : Suintement ou fuite d'eau au niveau des 3 tuyaux reliant le bloc moteur au bassin (Annuel ou dès le premier démontage si écrasés)
-  AMAZON (DE) : https://www.amazon.de/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21
-- PART : Couverture gonflable isolante
-  OEM REF / SPECS : Pièce OEM Intex pour modèles 4 ou 6 places (Bulles & Jets)
-  WEAR & INTERVAL : Perte de pression d'air quotidienne, eau qui refroidit rapidement (Dès apparition d'une fuite irréparable ou affaissement majeur)
-  AMAZON (DE) : https://www.amazon.de/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21
+- PART : Cartouches de Filtration Type S1 (Lot Haute Densité)
+  OEM REF / SPECS : Intex 29001E / H 7.3cm x D 10.8cm
+  WEAR & INTERVAL : Débit d'eau réduit, code erreur E90, cartouche saturée (Toutes les 2 à 3 semaines en saison)
+  AMAZON (DE) : https://www.amazon.de/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21
+- PART : Kit Joints Toriques Raccords Bloc Moteur
+  OEM REF / SPECS : Intex OEM 11004 / 11005 / Diamètre 38mm
+  WEAR & INTERVAL : Goutte à goutte entre le spa et le bloc technique, perte de pression (Remplacement annuel ou à chaque remise en eau)
+  AMAZON (DE) : https://www.amazon.de/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21
+- PART : Bouchon de Vidange avec Raccord Tuyau Arrosage
+  OEM REF / SPECS : Intex 10201 / Filetage standard 3/4"
+  WEAR & INTERVAL : Fuite par la vanne de vidange inférieure ou filetage foiré (En cas de casse ou fissure)
+  AMAZON (DE) : https://www.amazon.de/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21
+- PART : Diffuseur Flottant de Chlore / Brome Régulé
+  OEM REF / SPECS : Intex 29044 / Galets 20g (1 pouce)
+  WEAR & INTERVAL : Pastilles dissoutes trop vite ou blocage de la bague de dosage (Tous les 2 ans)
+  AMAZON (DE) : https://www.amazon.de/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21
 
 ================================================================================
 MODEL : Zodiac - TornaX RT 3200 / OT 3200 / RT 2100 (Piscine, Spa & Robots Nettoyeurs)
@@ -376,36 +358,27 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Came - TOP 432EE / TOP 432NA / TOP 432EV (Domotique Portail, Garage & Énergie de Secours)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/de/guides/came-top-432ee-telecommande-portail.html
 YEARS : 2020-2026
-SUMMARY : Guide technique de maintenance et consommables pour les télécommandes de portail Came TOP 432EE, TOP 432NA et TOP 432EV (millésimes 2020-2026), axé sur le remplacement des pièces d'usure externes et des batteries.
+SUMMARY : Correspondances officielles télécommandes Came TOP 432EE / 432NA : fréquence 433.92 MHz code fixe, piles CR2016 et méthode d'auto-apprentissage.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Pile bouton CR2016 (x2)
-  OEM REF / SPECS : Lithium 3V CR2016
-  WEAR & INTERVAL : Portée radio réduite, LED rouge faible ou clignotante lors de l'appui, absence de déclenchement du portail (Tous les 12 à 24 mois selon l'utilisation)
-  AMAZON (DE) : https://www.amazon.de/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21
-- PART : Boîtier de coque de rechange
-  OEM REF / SPECS : Compatible Came TOP 432 (2 boutons)
-  WEAR & INTERVAL : Boîtier fissuré, clips de fermeture cassés, infiltration d'humidité, touches en caoutchouc déchirées (En cas de dommage physique ou d'usure des touches)
-  AMAZON (DE) : https://www.amazon.de/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21
-- PART : Clip de fixation pare-soleil
-  OEM REF / SPECS : Support pare-soleil pour boîtier Came TOP
-  WEAR & INTERVAL : Clip détendu, cassé ou ne tenant plus sur le pare-soleil du véhicule (Selon usure mécanique / casse)
-  AMAZON (DE) : https://www.amazon.de/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21
+- PART : Télécommande 2 Canaux 433.92 MHz Came TOP 432EE
+  OEM REF / SPECS : OEM 001TOP-432EE / 433.92 MHz Code Fixe
+  WEAR & INTERVAL : Boîtier fissuré, touches usées, perte de portée (En cas de perte ou défaillance mécanique)
+  AMAZON (DE) : https://www.amazon.de/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+- PART : Lot de Piles Bouton CR2016 3V (Alimentation 6V Came)
+  OEM REF / SPECS : CR2016 / 3V x 2 piles superposées = 6 Volts
+  WEAR & INTERVAL : LED rouge qui faiblit à l'appui (Tous les 2 ans)
+  AMAZON (DE) : https://www.amazon.de/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
 
 ================================================================================
 MODEL : APC (Schneider) / Eaton - Back-UPS ES / Pro / BX1400U / Ellipse ECO (Domotique Portail, Garage & Énergie de Secours)

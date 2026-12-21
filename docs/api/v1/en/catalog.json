@@ -1,10 +1,10 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-20T20:58:15.626645+00:00",
+  "updated_at": "2026-12-21T03:25:36.873448+00:00",
   "site_base_url": "https://Thorlan04.github.io/auto-outdoor-parts-agent",
   "partner_tag": "autoconsom-21",
   "total_models": 23,
-  "total_parts": 75,
+  "total_parts": 72,
   "supported_languages": [
     "fr",
     "en",
@@ -39,230 +39,185 @@
       "model_name": "Dolphin E20 / E10 / S200",
       "years_range": "2020-2026",
       "title": "Dolphin E20 & S200 : Correspondances Filtres, Chenilles & Brosses",
-      "summary": "Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure des robots nettoyeurs de piscine Dolphin E20, E10 et S200 (Maytronics). Optimisez la durée de vie de votre robot grâce à des consignes préventives ciblées.",
-      "meta_description": "Guide pièces d'usure Dolphin E10, E20, S200. Filtres, chenilles, brosses, procédures de maintenance et FAQs techniques.",
+      "summary": "Guide technique des pièces d'usure externes : paniers filtrants 100µ/50µ, brosses actives PVC et chenilles crantées.",
+      "meta_description": "Pièces d'usure et consommables pour robot piscine Dolphin E20, E10, S200. Filtres ultra-fins, brosses et chenilles certifiées.",
       "parts": [
         {
-          "name": "Panneau filtrant 100 microns (Finesse standard)",
-          "tag": "Filtration",
-          "oem_or_dimension": "9991467-R1",
-          "wear_symptom": "Colmatage rapide, perte d'aspiration, le robot laisse des débris fins au fond.",
-          "replacement_interval": "Tous les 2 ans selon la charge en débris",
-          "technical_detail": "Maillage plastique structuré rigide assemblé sur cadre ABS clipsable.",
-          "search_query": "Maytronics Dolphin panneau filtrant 100 microns 9991467",
-          "affiliate_url": "https://www.amazon.fr/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
+          "name": "Panier Filtrant Ultra-Fin 50 microns (Panneaux Printemps)",
+          "tag": "Filtration Fine Rechange",
+          "oem_or_dimension": "OEM 9991467-ASSY / 50 microns",
+          "wear_symptom": "Déchirure du maillage, colmatage persistant, eau trouble",
+          "replacement_interval": "1 à 2 saisons selon turbidité de l'eau",
+          "technical_detail": "Cadre rigide à 4 panneaux démontables sans outil, compatible panier standard Dolphin série E.",
+          "search_query": "filtre ultra fin dolphin e20 50 microns",
+          "affiliate_url": "https://www.amazon.fr/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Maytronics+Dolphin+panneau+filtrant+100+microns+9991467&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21"
           }
         },
         {
-          "name": "Panneau filtrant ultra-fin 20 microns (Cartouche)",
-          "tag": "Filtration",
-          "oem_or_dimension": "9991463-R1",
-          "wear_symptom": "Déchirure du textile plissé, passage des poussières et algues mortes dans le bassin.",
+          "name": "Chenille d'Entraînement Crantée Haute Adhérence",
+          "tag": "Traction & Motricité",
+          "oem_or_dimension": "OEM 9985006 / Longueur 370mm crantée",
+          "wear_symptom": "Patinage sur liner, détricotage des crans, robot qui bloque",
           "replacement_interval": "Tous les 2 à 3 ans",
-          "technical_detail": "Filtre multicouche plissé pour particules fines et pollen.",
-          "search_query": "Maytronics Dolphin filtre ultra fin 20 microns S200 E20",
-          "affiliate_url": "https://www.amazon.fr/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
+          "technical_detail": "Élastomère résistant au chlore et sel, clipsable directement sur les roues dentées sans vis.",
+          "search_query": "chenille dolphin e20 9985006",
+          "affiliate_url": "https://www.amazon.fr/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Maytronics+Dolphin+filtre+ultra+fin+20+microns+S200+E20&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21"
           }
         },
         {
-          "name": "Chenilles de traction crantées (Paire)",
-          "tag": "Mobilité",
-          "oem_or_dimension": "9983165-R (ou équivalent dimensions spécifiques Dolphin)",
-          "wear_symptom": "Patinage sur les parois, le robot n'escalade plus la ligne d'eau, déviation de trajectoire.",
-          "replacement_interval": "Tous les 2 à 3 ans",
-          "technical_detail": "Élastomère thermoplastique (TPE) cranté résistant aux UV et au chlore.",
-          "search_query": "Chenilles de traction Dolphin E20 S200 9983165",
-          "affiliate_url": "https://www.amazon.fr/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-          "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Chenilles+de+traction+Dolphin+E20+S200+9983165&tag=autoconsom-21"
-          }
-        },
-        {
-          "name": "Brosse lamelle PVC / Brosse mousse PVA",
-          "tag": "Nettoyage",
-          "oem_or_dimension": "9985006-R (PVC standard) / 9985010-R (PVA Coque polyester)",
-          "wear_symptom": "Picots usés, perte d'adhérence et de frottement mécanique sur le revêtement (liner, carrelage, coque).",
+          "name": "Brosse Active PVC Lamelles Grise",
+          "tag": "Nettoyage Fond & Parois",
+          "oem_or_dimension": "OEM 9995546-ASSY / Double vitesse",
+          "wear_symptom": "Lamelles usées à plat, perte d'efficacité brossage ligne d'eau",
           "replacement_interval": "Tous les 2 ans",
-          "technical_detail": "Rouleau rotatif équipé de lamelles ou de mousse haute densité absorbante.",
-          "search_query": "Brosse picots PVC Dolphin E20 S200",
-          "affiliate_url": "https://www.amazon.fr/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
+          "technical_detail": "PVC souple spécial liners et coques polyester, montage clipsable sur axe central.",
+          "search_query": "brosse pvc active dolphin e20",
+          "affiliate_url": "https://www.amazon.fr/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Brosse+picots+PVC+Dolphin+E20+S200&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21"
           }
         },
         {
-          "name": "Goupille d'entraînement de brosse",
-          "tag": "Transmission",
-          "oem_or_dimension": "99823250",
-          "wear_symptom": "La brosse ne tourne plus malgré la rotation du moteur, bruit de craquement.",
-          "replacement_interval": "En cas de casse ou tous les 3 ans",
-          "technical_detail": "Pièce fusible en plastique technique assurant la liaison entre le pignon et le rouleau brosse.",
-          "search_query": "Pignon brosse goupille Dolphin Maytronics",
-          "affiliate_url": "https://www.amazon.fr/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
+          "name": "Clapet Anti-Retour Évacuation Panier",
+          "tag": "Étanchéité Panier",
+          "oem_or_dimension": "OEM 9995541 / Membrane silicone souple",
+          "wear_symptom": "Saletés qui retombent dans le bassin à la sortie de l'eau",
+          "replacement_interval": "Contrôle annuel",
+          "technical_detail": "Volet souple en élastomère transparent évitant le refoulement des débris.",
+          "search_query": "clapet anti retour dolphin e20",
+          "affiliate_url": "https://www.amazon.fr/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Pignon+brosse+goupille+Dolphin+Maytronics&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21"
           }
         }
       ],
       "procedure_steps": [
         {
-          "title": "Sécurisation et débranchement",
-          "description": "Débranchez impérativement le boîtier d'alimentation de la prise secteur 230V avant toute manipulation sur le robot ou son câble."
+          "title": "Mise hors tension du boîtier d'alimentation",
+          "description": "Débranchez toujours le bloc transformateur 230V de la prise secteur murale avant toute manipulation du robot."
         },
         {
-          "title": "Rinçage et démontage des filtres",
-          "description": "Ouvrez le capot supérieur du robot, retirez les panneaux filtrants et rincez-les abondamment à l'eau claire pour éliminer les résidus chimiques et organiques."
+          "title": "Retrait et nettoyage du panier supérieur",
+          "description": "Pressez le loquet supérieur du capot, extrayez le panier verticalement et rincez les 4 panneaux sous un jet d'eau claire sans brosse métallique."
         },
         {
-          "title": "Remplacement des chenilles de traction",
-          "description": "Étirez délicatement la vieille chenille usée pour la sortir des poulies. Positionnez la nouvelle chenille en caoutchouc TPE autour des roues motrices et folles en vous assurant du bon engagement des crans."
-        },
-        {
-          "title": "Changement des brosses",
-          "description": "Désengagez les clips de fixation situés aux extrémités du rouleau brosse, retirez l'ancienne brosse de son axe, puis glissez la nouvelle en veillant à clipper fermement les fixations."
+          "title": "Remplacement sans outil de la chenille",
+          "description": "Placez le robot sur la tranche. Faites glisser l'ancienne chenille hors de la gorge des galets de guidage, puis emboîtez la nouvelle chenille en tournant la roue à la main."
         }
       ],
       "faqs": [
         {
-          "question": "Mon robot Dolphin S200 ne monte plus aux parois, quelle pièce changer en priorité ?",
-          "answer": "Vérifiez l'état des chenilles de traction : si les crans sont usés ou détendus, remplacez-les. Vérifiez également l'absence de débris bloquant la turbine ou le panier filtre saturé qui alourdit le robot."
+          "question": "Quelle est la différence entre les filtres 100 microns et 50 microns sur Dolphin ?",
+          "answer": "Le filtre 100µ (fourni d'origine) est idéal pour l'ouverture de bassin au printemps contre les feuilles et gros débris. Les panneaux 50µ ultra-fins retiennent les poussières fines, algues mortes et pollens en pleine saison."
         },
         {
-          "question": "Puis-je remplacer le câble flottant moi-même ?",
-          "answer": "Pour des raisons de sécurité électrique et d'étanchéité (indice IPX8), le remplacement du câble étanche relié au bloc moteur nécessite l'intervention d'un centre technique agrée Maytronics afin de garantir l'intégrité de la basse tension et du joint d'étanchéité."
-        },
-        {
-          "question": "Quelle est la différence entre les filtres 100 microns et 20 microns ?",
-          "answer": "Le filtre 100 microns (standard) retient les gros débris (feuilles, graviers) et s'utilise en saison courante. Le filtre 20 microns (ultra-fin) retient les fines particules (poussières, pollen, micro-algues) et s'utilise lors de la remise en route ou après un traitement choc."
+          "question": "Faut-il démonter le moteur pour changer les chenilles du Dolphin E20 ?",
+          "answer": "Absolument pas. Les chenilles et brosses sont 100% externes et se remplacent à la main sans dévisser le bloc moteur étanche."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "intex-purespa-bulles-spa-gonflable",
@@ -272,230 +227,185 @@
       "model_name": "PureSpa Bulles & Jets (28426 / 28428 / 28440)",
       "years_range": "2020-2026",
       "title": "Intex PureSpa : Cartouches S1, Joints Toriques & Crépines Exactes",
-      "summary": "Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure et consommables du spa Intex PureSpa Bulles & Jets (28426, 28428, 28440) de 2020 à 2026.",
-      "meta_description": "Guide d'entretien Intex PureSpa Bulles & Jets 28426/28428/28440 : pièces d'usure, filtres, joints et procédures de maintenance simples et sécurisées.",
+      "summary": "Correspondances certifiées pour spas Intex : cartouches Type S1, joints d'étanchéité raccords 11004 et adaptateurs 32/38mm.",
+      "meta_description": "Filtres Type S1, joints toriques 11004 et bouchons pour spa gonflable Intex PureSpa. Correspondances exactes sans erreur 404.",
       "parts": [
         {
-          "name": "Cartouche de filtration S1",
-          "tag": "Filtration",
-          "oem_or_dimension": "Intex 29001E (Type S1) - Diamètre 108 mm, Hauteur 73 mm",
-          "wear_symptom": "Débit de la pompe affaibli, code erreur E90 ou chauffe lente",
-          "replacement_interval": "Toutes les 1 à 2 semaines (nettoyage) / Remplacement toutes les 4 à 6 semaines",
-          "technical_detail": "Cartouche en papier Dacron plissé à haut rendement avec structure rigide",
-          "search_query": "cartouche filtration Intex S1 29001",
-          "affiliate_url": "https://www.amazon.fr/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
+          "name": "Cartouches de Filtration Type S1 (Lot Haute Densité)",
+          "tag": "Filtration Eau Pure",
+          "oem_or_dimension": "Intex 29001E / H 7.3cm x D 10.8cm",
+          "wear_symptom": "Débit d'eau réduit, code erreur E90, cartouche saturée",
+          "replacement_interval": "Toutes les 2 à 3 semaines en saison",
+          "technical_detail": "Papier dacron plissé haute rétention, diamètre intérieur 4.3cm, rinçage bi-hebdomadaire.",
+          "search_query": "cartouche type s1 intex purespa",
+          "affiliate_url": "https://www.amazon.fr/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=cartouche+filtration+Intex+S1+29001&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21"
           }
         },
         {
-          "name": "Diffuseur de produit flottant",
-          "tag": "Traitement eau",
-          "oem_or_dimension": "Intex 29040 / Universel",
-          "wear_symptom": "Fissuration du plastique due aux UV et au chlore, blocage de la molette de dosage",
-          "replacement_interval": "Tous les 1 à 2 ans",
-          "technical_detail": "Diffuseur réglable pour galets de brome ou chlore de 20g",
-          "search_query": "diffuseur chlore spa Intex 29040",
-          "affiliate_url": "https://www.amazon.fr/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
+          "name": "Kit Joints Toriques Raccords Bloc Moteur",
+          "tag": "Étanchéité Raccords",
+          "oem_or_dimension": "Intex OEM 11004 / 11005 / Diamètre 38mm",
+          "wear_symptom": "Goutte à goutte entre le spa et le bloc technique, perte de pression",
+          "replacement_interval": "Remplacement annuel ou à chaque remise en eau",
+          "technical_detail": "EPDM de grade sanitaire traité anti-chlore et anti-brome, tolérance 45°C.",
+          "search_query": "joint torique intex 11004 purespa",
+          "affiliate_url": "https://www.amazon.fr/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=diffuseur+chlore+spa+Intex+29040&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21"
           }
         },
         {
-          "name": "Bouchon de vidange et bouchons d'obturation",
-          "tag": "Étanchéité",
-          "oem_or_dimension": "Kit bouchons et valves Intex (référence OEM spécifique bloc technique)",
-          "wear_symptom": "Fuite d'eau lente au niveau des connexions de la cuve ou du bloc moteur",
-          "replacement_interval": "En cas de perte ou de craquelure du caoutchouc",
-          "technical_detail": "Bouchons en caoutchouc nitrile avec filetage plastique et joints toriques",
-          "search_query": "bouchons d'obturation spa Intex",
-          "affiliate_url": "https://www.amazon.fr/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
+          "name": "Bouchon de Vidange avec Raccord Tuyau Arrosage",
+          "tag": "Accessoire Vidange",
+          "oem_or_dimension": "Intex 10201 / Filetage standard 3/4\"",
+          "wear_symptom": "Fuite par la vanne de vidange inférieure ou filetage foiré",
+          "replacement_interval": "En cas de casse ou fissure",
+          "technical_detail": "Permet d'évacuer l'eau du spa directement vers les égouts via un tuyau d'arrosage.",
+          "search_query": "bouchon vidange intex purespa adaptateur",
+          "affiliate_url": "https://www.amazon.fr/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=bouchons+d%27obturation+spa+Intex&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21"
           }
         },
         {
-          "name": "Joints toriques de raccordement du bloc technique",
-          "tag": "Étanchéité",
-          "oem_or_dimension": "Joints toriques pour tuyaux annelés Intex PureSpa",
-          "wear_symptom": "Suintement ou fuite d'eau au niveau des 3 tuyaux reliant le bloc moteur au bassin",
-          "replacement_interval": "Annuel ou dès le premier démontage si écrasés",
-          "technical_detail": "Joints en EPDM haute résistance aux produits de traitement",
-          "search_query": "joints toriques tuyau spa Intex",
-          "affiliate_url": "https://www.amazon.fr/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
+          "name": "Diffuseur Flottant de Chlore / Brome Régulé",
+          "tag": "Traitement Chimique",
+          "oem_or_dimension": "Intex 29044 / Galets 20g (1 pouce)",
+          "wear_symptom": "Pastilles dissoutes trop vite ou blocage de la bague de dosage",
+          "replacement_interval": "Tous les 2 ans",
+          "technical_detail": "Évite le contact direct des pastilles oxydantes avec le PVC du fond du spa.",
+          "search_query": "diffuseur flottant brome spa intex 20g",
+          "affiliate_url": "https://www.amazon.fr/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=joints+toriques+tuyau+spa+Intex&tag=autoconsom-21"
-          }
-        },
-        {
-          "name": "Couverture gonflable isolante",
-          "tag": "Isolation",
-          "oem_or_dimension": "Pièce OEM Intex pour modèles 4 ou 6 places (Bulles & Jets)",
-          "wear_symptom": "Perte de pression d'air quotidienne, eau qui refroidit rapidement",
-          "replacement_interval": "Dès apparition d'une fuite irréparable ou affaissement majeur",
-          "technical_detail": "Vessie gonflable en PVC laminé multicouche avec valve anti-retour",
-          "search_query": "couvercle gonflable spa Intex PureSpa",
-          "affiliate_url": "https://www.amazon.fr/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-          "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=couvercle+gonflable+spa+Intex+PureSpa&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21"
           }
         }
       ],
       "procedure_steps": [
         {
-          "title": "Préparation et mise en sécurité",
-          "description": "Débranchez impérativement la prise secteur du spa avant toute manipulation sur le circuit d'eau ou les filtres. Ne touchez jamais aux composants électriques internes."
+          "title": "Mise en pause de la filtration",
+          "description": "Appuyez sur la touche 'Filter' du panneau tactile pour couper la pompe avant d'ouvrir le boîtier de cartouche."
         },
         {
-          "title": "Remplacement de la cartouche filtrante",
-          "description": "Vissez les bouchons d'obturation noirs à l'intérieur du bassin sur les buses d'aspiration et de refoulement. Retirez la grille de protection, ôtez la cartouche usagée et insérez la cartouche neuve de type S1."
+          "title": "Insertion des bouchons obturateurs intérieurs",
+          "description": "Placez les capuchons noirs sur les buses intérieures pour éviter l'écoulement d'eau lors du dévissage des raccords externes."
         },
         {
-          "title": "Vérification et changement des joints toriques",
-          "description": "Dévissez les colliers de raccordement entre le bloc technique et le bassin. Retirez les anciens joints toriques logés dans les gorges, nettoyez les résidus et posez les joints neufs légèrement lubrifiés au silicone."
-        },
-        {
-          "title": "Test d'étanchéité et remise en route",
-          "description": "Retirez les bouchons d'obturation intérieurs, vérifiez l'absence de fuites au niveau des raccords, puis rebranchez le spa sur une prise protégée par un disjoncteur différentiel 30mA."
+          "title": "Remplacement de la cartouche S1",
+          "description": "Dévissez le réceptacle de cartouche dans le bassin, insérez la cartouche neuve et revissez fermement à la main (sans outil)."
         }
       ],
       "faqs": [
         {
-          "question": "À quelle fréquence dois-je nettoyer ou changer la cartouche S1 ?",
-          "answer": "Nettoyez la cartouche toutes les semaines au jet d'eau pour éliminer les débris. Remplacez-la entièrement toutes les 4 à 6 semaines selon la fréquentation du spa et l'utilisation de produits chimiques."
+          "question": "Que signifie le code erreur E90 sur Intex PureSpa ?",
+          "answer": "Le code E90 indique un défaut de débit d'eau. Dans 95% des cas, il s'agit d'une cartouche S1 encrassée ou d'une crépine obstruée par des cheveux ou résidus."
         },
         {
-          "question": "Que faire en cas de code erreur E90 sur le PureSpa ?",
-          "answer": "L'erreur E90 indique généralement un problème de débit d'eau. Commencez par retirer ou remplacer la cartouche filtrante encrassée, purgez l'air du système et vérifiez que les vannes sont bien ouvertes."
-        },
-        {
-          "question": "Puis-je réparer une fuite sur la couverture gonflable ?",
-          "answer": "Oui, utilisez le kit de rustines fourni avec votre spa Intex en suivant scrupuleusement les instructions de collage sur surface sèche et dégraissée."
+          "question": "Peut-on laver une cartouche S1 au lave-linge ?",
+          "answer": "Non, la pression et les lessives détruisent la trame en dacron. Rincez-la au jet d'eau sous pression ou remplacez-la."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "zodiac-tornax-rt3200-robot-piscine",
@@ -636,9 +546,9 @@
           "answer": "Lorsque la chenille commence à se détendre ou si les crans intérieurs sont lisses, le robot patine sur les pentes du bassin."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "bestway-lay-z-spa-miami-airjet",
@@ -779,9 +689,9 @@
           "answer": "L'axe en plastique d'origine a tendance à s'user et vibrer sous l'effet de la chaleur et du calcaire, déclenchant l'erreur E02. L'axe céramique est inusable."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "karcher-k5-power-control-nettoyeur-hp",
@@ -967,9 +877,9 @@
           "answer": "Un calcaire déposé dans la chambre de la bille rotative ou un grain de sable bloque le vortex. Un trempage dans du vinaigre blanc suffit souvent, sinon le remplacement de la rotabuse DB 145 est nécessaire."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "karcher-wd3-aspirateur-eau-poussiere",
@@ -1110,9 +1020,9 @@
           "answer": "Oui, le matériau filtrant spécifique est imputrescible. Veillez simplement à retirer le sac en papier ou microfibre lors de l'aspiration de liquides."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "stihl-ms-170-tronconneuse-thermique",
@@ -1290,9 +1200,9 @@
           "answer": "La Stihl MS 170 d'origine utilise exclusivement la jauge ultra-fine 1.1mm (Picco Micro Mini 3). Monter une chaîne 1.3mm bloque dans le guide d'origine et endommage la machine."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "husqvarna-automower-310-robot-tondeuse",
@@ -1433,9 +1343,9 @@
           "answer": "La rotation libre permet à la lame de s'escamoter en cas de contact avec une pomme de pin ou un caillou, évitant de tordre le plateau ou d'éjecter un éclat métallique."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "somfy-keypop-keytis-rts-io-telecommande",
@@ -1576,9 +1486,9 @@
           "answer": "Oui, la fonction 'Prog' radio permet de cloner l'autorisation depuis une télécommande en fonctionnement en moins de 10 secondes."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "came-top-432ee-telecommande-portail",
@@ -1588,152 +1498,103 @@
       "model_name": "TOP 432EE / TOP 432NA / TOP 432EV",
       "years_range": "2020-2026",
       "title": "Came TOP 432EE : Télécommandes 433.92 MHz, Piles CR2016 & Clonage",
-      "summary": "Guide technique de maintenance et consommables pour les télécommandes de portail Came TOP 432EE, TOP 432NA et TOP 432EV (millésimes 2020-2026), axé sur le remplacement des pièces d'usure externes et des batteries.",
-      "meta_description": "Guide pièces d'usure Came TOP 432EE NA EV : batteries CR2016, boîtiers et procédures de remplacement sans danger pour télécommandes de portail.",
+      "summary": "Correspondances officielles télécommandes Came TOP 432EE / 432NA : fréquence 433.92 MHz code fixe, piles CR2016 et méthode d'auto-apprentissage.",
+      "meta_description": "Télécommandes d'origine et compatibles Came TOP 432EE 433.92 MHz, piles CR2016. Procédure de clonage direct sans toucher au moteur.",
       "parts": [
         {
-          "name": "Pile bouton CR2016 (x2)",
-          "tag": "Énergie / Consommable",
-          "oem_or_dimension": "Lithium 3V CR2016",
-          "wear_symptom": "Portée radio réduite, LED rouge faible ou clignotante lors de l'appui, absence de déclenchement du portail",
-          "replacement_interval": "Tous les 12 à 24 mois selon l'utilisation",
-          "technical_detail": "Alimentation double pile 3V en série pour délivrer la tension nécessaire au circuit radio 433.92 MHz",
-          "search_query": "Lot piles CR2016 lithium 3V pour telecommande Came",
-          "affiliate_url": "https://www.amazon.fr/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
+          "name": "Télécommande 2 Canaux 433.92 MHz Came TOP 432EE",
+          "tag": "Émetteur Référence",
+          "oem_or_dimension": "OEM 001TOP-432EE / 433.92 MHz Code Fixe",
+          "wear_symptom": "Boîtier fissuré, touches usées, perte de portée",
+          "replacement_interval": "En cas de perte ou défaillance mécanique",
+          "technical_detail": "Compatible 100% avec les anciennes TOP-432NA et TOP-432EV, mémorisation code fixe inviolable.",
+          "search_query": "telecommande came top 432ee 433.92 mhz",
+          "affiliate_url": "https://www.amazon.fr/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Lot+piles+CR2016+lithium+3V+pour+telecommande+Came&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21"
           }
         },
         {
-          "name": "Boîtier de coque de rechange",
-          "tag": "Habillage / Protection",
-          "oem_or_dimension": "Compatible Came TOP 432 (2 boutons)",
-          "wear_symptom": "Boîtier fissuré, clips de fermeture cassés, infiltration d'humidité, touches en caoutchouc déchirées",
-          "replacement_interval": "En cas de dommage physique ou d'usure des touches",
-          "technical_detail": "Boîtier ABS étanche avec membranes souples pour contacts de touches",
-          "search_query": "Coque boitier de rechange telecommande Came TOP 432",
-          "affiliate_url": "https://www.amazon.fr/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
+          "name": "Lot de Piles Bouton CR2016 3V (Alimentation 6V Came)",
+          "tag": "Alimentation Double Pile",
+          "oem_or_dimension": "CR2016 / 3V x 2 piles superposées = 6 Volts",
+          "wear_symptom": "LED rouge qui faiblit à l'appui",
+          "replacement_interval": "Tous les 2 ans",
+          "technical_detail": "Attention : nécessite 2 piles CR2016 superposées dans le sens de polarité indiqué.",
+          "search_query": "pile cr2016 lot 3v energizer came",
+          "affiliate_url": "https://www.amazon.fr/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+          "affiliate_url_us": "https://www.amazon.com/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+          "affiliate_url_ca": "https://www.amazon.ca/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+          "affiliate_url_au": "https://www.amazon.com.au/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+          "affiliate_url_de": "https://www.amazon.de/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+          "affiliate_url_es": "https://www.amazon.es/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+          "affiliate_url_it": "https://www.amazon.it/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+          "affiliate_url_br": "https://www.amazon.com.br/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+          "affiliate_url_za": "https://www.amazon.co.za/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+          "affiliate_url_sg": "https://www.amazon.sg/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
           "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Coque+boitier+de+rechange+telecommande+Came+TOP+432&tag=autoconsom-21"
-          }
-        },
-        {
-          "name": "Clip de fixation pare-soleil",
-          "tag": "Accessoire",
-          "oem_or_dimension": "Support pare-soleil pour boîtier Came TOP",
-          "wear_symptom": "Clip détendu, cassé ou ne tenant plus sur le pare-soleil du véhicule",
-          "replacement_interval": "Selon usure mécanique / casse",
-          "technical_detail": "Pince plastique à ressort ou glissière pour maintien dans l'habitacle auto",
-          "search_query": "Support pince pare soleil telecommande Came TOP",
-          "affiliate_url": "https://www.amazon.fr/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "affiliate_url_us": "https://www.amazon.com/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "affiliate_url_ca": "https://www.amazon.ca/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "affiliate_url_au": "https://www.amazon.com.au/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "affiliate_url_de": "https://www.amazon.de/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "affiliate_url_es": "https://www.amazon.es/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "affiliate_url_it": "https://www.amazon.it/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "affiliate_url_br": "https://www.amazon.com.br/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "affiliate_url_za": "https://www.amazon.co.za/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "affiliate_url_sg": "https://www.amazon.sg/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-          "store_urls": {
-            "affiliate_url": "https://www.amazon.fr/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-            "affiliate_url_us": "https://www.amazon.com/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-            "affiliate_url_ca": "https://www.amazon.ca/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-            "affiliate_url_au": "https://www.amazon.com.au/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-            "affiliate_url_de": "https://www.amazon.de/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-            "affiliate_url_es": "https://www.amazon.es/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-            "affiliate_url_it": "https://www.amazon.it/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-            "affiliate_url_br": "https://www.amazon.com.br/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-            "affiliate_url_za": "https://www.amazon.co.za/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21",
-            "affiliate_url_sg": "https://www.amazon.sg/s?k=Support+pince+pare+soleil+telecommande+Came+TOP&tag=autoconsom-21"
+            "affiliate_url": "https://www.amazon.fr/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+            "affiliate_url_us": "https://www.amazon.com/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+            "affiliate_url_ca": "https://www.amazon.ca/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+            "affiliate_url_uk": "https://www.amazon.co.uk/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+            "affiliate_url_au": "https://www.amazon.com.au/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+            "affiliate_url_de": "https://www.amazon.de/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+            "affiliate_url_es": "https://www.amazon.es/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+            "affiliate_url_it": "https://www.amazon.it/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+            "affiliate_url_br": "https://www.amazon.com.br/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+            "affiliate_url_mx": "https://www.amazon.com.mx/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+            "affiliate_url_za": "https://www.amazon.co.za/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+            "affiliate_url_jp": "https://www.amazon.co.jp/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21",
+            "affiliate_url_sg": "https://www.amazon.sg/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21"
           }
         }
       ],
       "procedure_steps": [
         {
-          "title": "Ouverture du boîtier de la télécommande",
-          "description": "Insérez une petite pièce de monnaie ou un tournevis plat fin dans la fente située à l'arrière du boîtier Came TOP 432 pour déclipser délicatement les deux coques plastique sans forcer sur le circuit imprimé."
+          "title": "Mise en mode apprentissage de la nouvelle TOP 432EE",
+          "description": "Appuyez simultanément sur les deux boutons supérieurs de la nouvelle télécommande jusqu'à ce que la LED clignote plus rapidement."
         },
         {
-          "title": "Remplacement des piles usagées",
-          "description": "Retirez les deux piles CR2016 usagées de leur logement. Nettoyez si nécessaire les contacts métalliques avec un chiffon sec. Insérez les nouvelles piles neuves en respectant scrupuleusement la polarité (pôle positif (+) orienté vers le haut)."
-        },
-        {
-          "title": "Refermeture et test de bon fonctionnement",
-          "description": "Emboîtez de nouveau la coque supérieure et la coque inférieure en exerçant une pression uniforme jusqu'au déclic complet des clips. Appuyez sur un bouton pour vérifier l'allumage fixe de la LED témoin."
+          "title": "Sélection du canal et transmission du code",
+          "description": "Pressez le bouton à programmer (la LED devient fixe). Approchez immédiatement l'ancienne télécommande au dos et appuyez sur son bouton : la nouvelle LED clignote 3 fois pour confirmer le clonage réussi."
         }
       ],
       "faqs": [
         {
-          "question": "Quelle est la différence entre les modèles TOP 432EE, TOP 432NA et TOP 432EV ?",
-          "answer": "Ces trois modèles partagent le même format ergonomique et la même fréquence (433.92 MHz). Le modèle NA est l'historique, l'EE succède en gérant des codes fixes avancés et l'EV est rétrocompatible. Leurs piles (2x CR2016) et coques de remplacement sont strictement identiques."
-        },
-        {
-          "question": "Dois-je reprogrammer ma télécommande après un simple changement de piles ?",
-          "answer": "Non, le changement des piles CR2016 s'effectue sans coupure définitive de la mémoire du circuit intégré si l'opération est rapide. Vos codes mémorisés sur votre automatisme de portail restent enregistrés."
-        },
-        {
-          "question": "Que faire si la LED ne s'allume pas malgré des piles neuves ?",
-          "answer": "Vérifiez le sens d'insertion des piles (+ vers le haut). Inspectez l'absence d'oxydation sur les lamelles de contact. Si le problème persiste ou si le circuit a subi une oxydation par l'eau, le remplacement complet de la télécommande est requis."
+          "question": "La TOP 432EE est-elle compatible avec les anciennes télécommandes grises TOP 432NA ?",
+          "answer": "Oui, la TOP 432EE remplace directement la TOP 432NA et la TOP 432EV grâce à son protocole bicanal 433.92 MHz rétrocompatible."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "apc-back-ups-batterie-plomb-etanche-12v",
@@ -1837,9 +1698,9 @@
           "answer": "La borne F1 mesure 4.75mm de large, tandis que la borne F2 mesure 6.35mm. Les onduleurs APC et Eaton utilisent quasi-exclusivement des bornes larges F2."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "makita-dbo180z-ponceuse-excentrique-18v",
@@ -1980,9 +1841,9 @@
           "answer": "Une pression excessive ou un ponçage à sec prolongé fait fondre les micro-crochets en nylon du plateau velcro. Remplacer le plateau 743081-8 résout instantanément le problème."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "bosch-professional-gex-125-1-ae-ponceuse",
@@ -2086,9 +1947,9 @@
           "answer": "Oui, Bosch propose des plateaux souples (courbes et finitions fines) et des plateaux mi-durs (standards universels 2608000349)."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "stihl-gta-26-scie-elagueuse-batterie",
@@ -2229,9 +2090,9 @@
           "answer": "La GTA 26 ne possède pas de pompe à huile automatique pour rester ultra-légère. Déposez quelques gouttes de Multioil Bio directement sur la rainure du guide avant chaque utilisation."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "karcher-k4-power-control-nettoyeur-hp",
@@ -2368,9 +2229,9 @@
           "answer": "Les deux utilisent le raccord Quick Connect jaune. Le flexible du K4 mesure 8m (130 bar) alors que celui du K5 mesure 10m (180 bar). Les deux sont interchangeables."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "nice-flo2re-era-flor-telecommande",
@@ -2470,9 +2331,9 @@
           "answer": "La série Flo utilise des micro-interrupteurs (DIP switchs) à code fixe. La série Flor (FLO2RE) utilise le rolling code sécurisé. Elles ne sont pas compatibles entre elles."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "bft-mitto-b-rcb02-telecommande-portail",
@@ -2572,9 +2433,9 @@
           "answer": "Les modèles BFT Mitto 2M utilisent une petite pile cylindrique 12V (23A). Les modèles récents extra-plats Mitto B RCB utilisent une pile bouton CR2032. Vérifiez le compartiment arrière."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "dewalt-dcw210n-ponceuse-excentrique-18v",
@@ -2715,9 +2576,9 @@
           "answer": "Oui, la sortie arrière intègre le système standard DeWalt AirLock qui permet de brancher directement les tuyaux d'aspirateur sans adaptateur supplémentaire."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "einhell-power-x-change-18v-batteries",
@@ -2854,9 +2715,9 @@
           "answer": "Oui, 100% des outils Einhell portant le logo Power X-Change (jardin, bricolage, nettoyage) partagent exactement les mêmes batteries et chargeurs."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "chamberlain-liftmaster-893max-remote",
@@ -3042,9 +2903,9 @@
           "answer": "Insérez une lame fine de tournevis plat ou une pièce de monnaie dans la fente située sur le côté inférieur droit du boîtier et faites levier avec douceur pour déclipser les deux coques."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "polaris-280-pressure-pool-cleaner",
@@ -3230,9 +3091,9 @@
           "answer": "Vérifiez le flotteur de tête (OEM A40) situé sur le tuyau d'arrivée d'eau : s'il est gorgé d'eau, le robot perd son équilibre vertical. Remplacez le flotteur s'il n'est plus étanche."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "milwaukee-m18-redlithium-battery-pack",
@@ -3418,9 +3279,9 @@
           "answer": "Cela indique un accu endommagé ou trop chaud/froid. Laissez la batterie revenir à température ambiante (15°C à 25°C) pendant 20 minutes avant de réinsérer."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     },
     {
       "slug": "hayward-poolvac-xl-navigator-cleaner",
@@ -3606,9 +3467,9 @@
           "answer": "Vérifiez que le panier de préfiltre de pompe et le filtre à sable/cartouche sont propres. Nettoyez également le cône d'aspiration pour éliminer les feuilles qui réduiraient le débit."
         }
       ],
-      "date_published": "2026-12-20",
-      "date_modified": "2026-12-20",
-      "date_modified_fr": "20/12/2026"
+      "date_published": "2026-12-21",
+      "date_modified": "2026-12-21",
+      "date_modified_fr": "21/12/2026"
     }
   ]
 }
