@@ -7,125 +7,89 @@ Base URL: https://Thorlan04.github.io/auto-outdoor-parts-agent/de/
 MODEL : Maytronics (Dolphin) - Dolphin E20 / E10 / S200 (Piscine, Spa & Robots Nettoyeurs)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/de/guides/dolphin-e20-maytronics-robot-piscine.html
 YEARS : 2020-2026
-SUMMARY : Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure des robots nettoyeurs de piscine Maytronics Dolphin E10, E20 et S200 (millésimes 2020-2026).
+SUMMARY : Guide technique des pièces d'usure externes : paniers filtrants 100µ/50µ, brosses actives PVC et chenilles crantées.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Filtre panier complet (Finesse standard 100 microns)
-  OEM REF / SPECS : 9991467-R1
-  WEAR & INTERVAL : Colmatage persistant, déchirure de la résille plastique, le robot laisse un voile de poussière fine au fond. (Tous les 2 à 3 ans selon l'usage)
-  AMAZON (DE) : https://www.amazon.de/s?k=panier+filtre+9991467-R1+dolphin+e20+s200&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=panier+filtre+9991467-R1+dolphin+e20+s200&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=panier+filtre+9991467-R1+dolphin+e20+s200&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=panier+filtre+9991467-R1+dolphin+e20+s200&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=panier+filtre+9991467-R1+dolphin+e20+s200&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=panier+filtre+9991467-R1+dolphin+e20+s200&tag=autoconsom-21
-- PART : Panneaux filtrants ultra-fins (Set de 4)
-  OEM REF / SPECS : 9991458-R1
-  WEAR & INTERVAL : Mailles colmatées par les micro-algues ou les pollens, nettoyage inefficace malgré un lavage haute pression. (Tous les 2 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=panneaux+filtres+ultra+fins+dolphin+s200+e20&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=panneaux+filtres+ultra+fins+dolphin+s200+e20&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=panneaux+filtres+ultra+fins+dolphin+s200+e20&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=panneaux+filtres+ultra+fins+dolphin+s200+e20&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=panneaux+filtres+ultra+fins+dolphin+s200+e20&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=panneaux+filtres+ultra+fins+dolphin+s200+e20&tag=autoconsom-21
-- PART : Chenilles de traction (Paire)
-  OEM REF / SPECS : 9983165-R / 9983151-R
-  WEAR & INTERVAL : Patinage sur les parois, blocage du robot dans les angles, usure des crampons de traction. (Tous les 2 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=chenilles+caoutchouc+dolphin+e20+s200+9983165&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=chenilles+caoutchouc+dolphin+e20+s200+9983165&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=chenilles+caoutchouc+dolphin+e20+s200+9983165&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=chenilles+caoutchouc+dolphin+e20+s200+9983165&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=chenilles+caoutchouc+dolphin+e20+s200+9983165&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=chenilles+caoutchouc+dolphin+e20+s200+9983165&tag=autoconsom-21
-- PART : Brosse picots PVC standard
-  OEM REF / SPECS : 9983115-R
-  WEAR & INTERVAL : Picots usés, perte d'adhérence du robot sur les parois lisses (liner, polyester). (Tous les 2 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=brosse+picots+pvc+dolphin+e10+e20+s200&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=brosse+picots+pvc+dolphin+e10+e20+s200&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=brosse+picots+pvc+dolphin+e10+e20+s200&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=brosse+picots+pvc+dolphin+e10+e20+s200&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=brosse+picots+pvc+dolphin+e10+e20+s200&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=brosse+picots+pvc+dolphin+e10+e20+s200&tag=autoconsom-21
-- PART : Brosse mousse PVA haute adhérence (Option carrelage/coque)
-  OEM REF / SPECS : 9985006-R
-  WEAR & INTERVAL : Déchirure de la mousse, glissement sur les parois carrelées ou glissantes. (Tous les ans si exposition prolongée au chlore et UV)
-  AMAZON (DE) : https://www.amazon.de/s?k=brosse+mousse+pva+dolphin+9985006&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=brosse+mousse+pva+dolphin+9985006&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=brosse+mousse+pva+dolphin+9985006&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=brosse+mousse+pva+dolphin+9985006&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=brosse+mousse+pva+dolphin+9985006&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=brosse+mousse+pva+dolphin+9985006&tag=autoconsom-21
-- PART : Clapet anti-retour (Flap)
-  OEM REF / SPECS : 9981432-R
-  WEAR & INTERVAL : Les débris ressortent du robot lorsque celui-ci s'arrête ou change de direction. (Tous les 3 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=clapet+anti+retour+aspiration+dolphin+e20&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=clapet+anti+retour+aspiration+dolphin+e20&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=clapet+anti+retour+aspiration+dolphin+e20&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=clapet+anti+retour+aspiration+dolphin+e20&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=clapet+anti+retour+aspiration+dolphin+e20&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=clapet+anti+retour+aspiration+dolphin+e20&tag=autoconsom-21
+- PART : Panier Filtrant Ultra-Fin 50 microns (Panneaux Printemps)
+  OEM REF / SPECS : OEM 9991467-ASSY / 50 microns
+  WEAR & INTERVAL : Déchirure du maillage, colmatage persistant, eau trouble (1 à 2 saisons selon turbidité de l'eau)
+  AMAZON (DE) : https://www.amazon.de/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=filtre+ultra+fin+dolphin+e20+50+microns&tag=autoconsom-21
+- PART : Chenille d'Entraînement Crantée Haute Adhérence
+  OEM REF / SPECS : OEM 9985006 / Longueur 370mm crantée
+  WEAR & INTERVAL : Patinage sur liner, détricotage des crans, robot qui bloque (Tous les 2 à 3 ans)
+  AMAZON (DE) : https://www.amazon.de/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=chenille+dolphin+e20+9985006&tag=autoconsom-21
+- PART : Brosse Active PVC Lamelles Grise
+  OEM REF / SPECS : OEM 9995546-ASSY / Double vitesse
+  WEAR & INTERVAL : Lamelles usées à plat, perte d'efficacité brossage ligne d'eau (Tous les 2 ans)
+  AMAZON (DE) : https://www.amazon.de/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=brosse+pvc+active+dolphin+e20&tag=autoconsom-21
+- PART : Clapet Anti-Retour Évacuation Panier
+  OEM REF / SPECS : OEM 9995541 / Membrane silicone souple
+  WEAR & INTERVAL : Saletés qui retombent dans le bassin à la sortie de l'eau (Contrôle annuel)
+  AMAZON (DE) : https://www.amazon.de/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=clapet+anti+retour+dolphin+e20&tag=autoconsom-21
 
 ================================================================================
 MODEL : Intex - PureSpa Bulles & Jets (28426 / 28428 / 28440) (Piscine, Spa & Robots Nettoyeurs)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/de/guides/intex-purespa-bulles-spa-gonflable.html
 YEARS : 2020-2026
-SUMMARY : Guide technique expert pour la maintenance et le remplacement des pièces d'usure et consommables du spa Intex PureSpa Bulles & Jets (modèles 28426, 28428, 28440).
+SUMMARY : Correspondances certifiées pour spas Intex : cartouches Type S1, joints d'étanchéité raccords 11004 et adaptateurs 32/38mm.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Cartouche de filtration S1
-  OEM REF / SPECS : Référence OEM Intex : 29001E (Type S1)
-  WEAR & INTERVAL : Débit de filtration affaibli, code erreur E90 ou eau trouble malgré le traitement chimique. (Toutes les 2 à 3 semaines en saison (nettoyage hebdomadaire requis))
-  AMAZON (DE) : https://www.amazon.de/s?k=cartouche+filtration+intex+s1+29001&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=cartouche+filtration+intex+s1+29001&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=cartouche+filtration+intex+s1+29001&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=cartouche+filtration+intex+s1+29001&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=cartouche+filtration+intex+s1+29001&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=cartouche+filtration+intex+s1+29001&tag=autoconsom-21
-- PART : Diffuseur de produits / Distributeur flottant
-  OEM REF / SPECS : Référence OEM Intex : 29040 / Universel mini pastilles
-  WEAR & INTERVAL : Fissuration du plastique due aux UV et au chlore, blocage de la molette de régulation. (Tous les 1 à 2 ans selon exposition au soleil)
-  AMAZON (DE) : https://www.amazon.de/s?k=distributeur+chlore+brome+spa+intex&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=distributeur+chlore+brome+spa+intex&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=distributeur+chlore+brome+spa+intex&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=distributeur+chlore+brome+spa+intex&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=distributeur+chlore+brome+spa+intex&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=distributeur+chlore+brome+spa+intex&tag=autoconsom-21
-- PART : Bouchon de purge et bouchon de vidange
-  OEM REF / SPECS : OEM Intex : Pièces détachées bloc moteur et bassin (bouchons filetés avec joint torique)
-  WEAR & INTERVAL : Fuite d'eau lente au niveau du raccord de vidange ou des orifices de la pompe. (En cas de perte ou de craquelure du joint torique intégré)
-  AMAZON (DE) : https://www.amazon.de/s?k=bouchon+vidange+spa+intex&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=bouchon+vidange+spa+intex&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=bouchon+vidange+spa+intex&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=bouchon+vidange+spa+intex&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=bouchon+vidange+spa+intex&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=bouchon+vidange+spa+intex&tag=autoconsom-21
-- PART : Joints toriques de raccordement bloc technique
-  OEM REF / SPECS : Diamètre spécifique sorties de cuve PureSpa Intex
-  WEAR & INTERVAL : Suintement ou fuite franche aux raccords entre le bloc technique et la structure gonflable. (Tous les 2 ans ou à chaque hivernage en cas d'aplatissement)
-  AMAZON (DE) : https://www.amazon.de/s?k=joints+toriques+bloc+technique+spa+intex&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=joints+toriques+bloc+technique+spa+intex&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=joints+toriques+bloc+technique+spa+intex&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=joints+toriques+bloc+technique+spa+intex&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=joints+toriques+bloc+technique+spa+intex&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=joints+toriques+bloc+technique+spa+intex&tag=autoconsom-21
-- PART : Appui-tête en mousse / Coussin de spa
-  OEM REF / SPECS : Référence OEM Intex : 28501
-  WEAR & INTERVAL : Déchirure de la mousse polyuréthane, décoloration ou perte d'adhérence. (Selon usure esthétique (tous les 2 à 3 ans))
-  AMAZON (DE) : https://www.amazon.de/s?k=appui+tete+spa+intex+28501&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=appui+tete+spa+intex+28501&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=appui+tete+spa+intex+28501&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=appui+tete+spa+intex+28501&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=appui+tete+spa+intex+28501&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=appui+tete+spa+intex+28501&tag=autoconsom-21
-- PART : Couverture isolante gonflable et couvercle
-  OEM REF / SPECS : OEM Intex selon modèle 4 places (28426/28428) ou 6 places (28440)
-  WEAR & INTERVAL : Perte de chaleur rapide, boudin gonflable qui se dégonfle, coutures déchirées. (Tous les 3 à 5 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=couverture+isolante+couvercle+spa+intex&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=couverture+isolante+couvercle+spa+intex&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=couverture+isolante+couvercle+spa+intex&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=couverture+isolante+couvercle+spa+intex&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=couverture+isolante+couvercle+spa+intex&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=couverture+isolante+couvercle+spa+intex&tag=autoconsom-21
+- PART : Cartouches de Filtration Type S1 (Lot Haute Densité)
+  OEM REF / SPECS : Intex 29001E / H 7.3cm x D 10.8cm
+  WEAR & INTERVAL : Débit d'eau réduit, code erreur E90, cartouche saturée (Toutes les 2 à 3 semaines en saison)
+  AMAZON (DE) : https://www.amazon.de/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=cartouche+type+s1+intex+purespa&tag=autoconsom-21
+- PART : Kit Joints Toriques Raccords Bloc Moteur
+  OEM REF / SPECS : Intex OEM 11004 / 11005 / Diamètre 38mm
+  WEAR & INTERVAL : Goutte à goutte entre le spa et le bloc technique, perte de pression (Remplacement annuel ou à chaque remise en eau)
+  AMAZON (DE) : https://www.amazon.de/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=joint+torique+intex+11004+purespa&tag=autoconsom-21
+- PART : Bouchon de Vidange avec Raccord Tuyau Arrosage
+  OEM REF / SPECS : Intex 10201 / Filetage standard 3/4"
+  WEAR & INTERVAL : Fuite par la vanne de vidange inférieure ou filetage foiré (En cas de casse ou fissure)
+  AMAZON (DE) : https://www.amazon.de/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=bouchon+vidange+intex+purespa+adaptateur&tag=autoconsom-21
+- PART : Diffuseur Flottant de Chlore / Brome Régulé
+  OEM REF / SPECS : Intex 29044 / Galets 20g (1 pouce)
+  WEAR & INTERVAL : Pastilles dissoutes trop vite ou blocage de la bague de dosage (Tous les 2 ans)
+  AMAZON (DE) : https://www.amazon.de/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=diffuseur+flottant+brome+spa+intex+20g&tag=autoconsom-21
 
 ================================================================================
 MODEL : Zodiac - TornaX RT 3200 / OT 3200 / RT 2100 (Piscine, Spa & Robots Nettoyeurs)
@@ -166,54 +130,54 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Bestway - Lay-Z-Spa Miami / Paris / Hawaii AirJet (Piscine, Spa & Robots Nettoyeurs)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/de/guides/bestway-lay-z-spa-miami-airjet.html
 YEARS : 2020-2026
-SUMMARY : Guide technique d'expert pour la maintenance des pièces d'usure et consommables des spas gonflables Bestway Lay-Z-Spa Miami, Paris et Hawaii AirJet (2020-2026), axé sur la filtration, l'étanchéité et la chimie de l'eau.
+SUMMARY : Guide technique expert pour la maintenance et le remplacement des consommables et pièces d'usure des spas gonflables Bestway Lay-Z-Spa Miami, Paris et Hawaii AirJet.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
 - PART : Cartouche de filtration Type VI
-  OEM REF / SPECS : Référence OEM : 58323 (Dimensions: Diamètre extérieur 106mm, Hauteur 80mm)
-  WEAR & INTERVAL : Débit de buse AirJet réduit, message d'erreur de circulation d'eau, colmatage verdâtre (Toutes les 2 à 3 semaines en saison (nettoyage hebdomadaire requis))
-  AMAZON (DE) : https://www.amazon.de/s?k=Cartouche+filtration+Bestway+Type+VI+58323+spa&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Cartouche+filtration+Bestway+Type+VI+58323+spa&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Cartouche+filtration+Bestway+Type+VI+58323+spa&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Cartouche+filtration+Bestway+Type+VI+58323+spa&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Cartouche+filtration+Bestway+Type+VI+58323+spa&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Cartouche+filtration+Bestway+Type+VI+58323+spa&tag=autoconsom-21
-- PART : Bouchon de valve de gonflage / Dégazage
-  OEM REF / SPECS : Référence OEM : P6057 (Valve à ressort standard Lay-Z-Spa)
-  WEAR & INTERVAL : Perte de pression lente du boudin gonflable sur 24 à 48 heures (En cas de perte d'élasticité du clapet ou de fuite avérée)
-  AMAZON (DE) : https://www.amazon.de/s?k=Valve+de+gonflage+de+rechange+Lay-Z-Spa+Bestway+P6057&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Valve+de+gonflage+de+rechange+Lay-Z-Spa+Bestway+P6057&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Valve+de+gonflage+de+rechange+Lay-Z-Spa+Bestway+P6057&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Valve+de+gonflage+de+rechange+Lay-Z-Spa+Bestway+P6057&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Valve+de+gonflage+de+rechange+Lay-Z-Spa+Bestway+P6057&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Valve+de+gonflage+de+rechange+Lay-Z-Spa+Bestway+P6057&tag=autoconsom-21
+  OEM REF / SPECS : OEM 58323
+  WEAR & INTERVAL : Débit de la pompe réduit, message d'erreur E02 ou eau trouble persistante. (Toutes les 2 semaines en saison)
+  AMAZON (DE) : https://www.amazon.de/s?k=Bestway+Cartouche+filtration+Type+VI+58323&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Bestway+Cartouche+filtration+Type+VI+58323&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Bestway+Cartouche+filtration+Type+VI+58323&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Bestway+Cartouche+filtration+Type+VI+58323&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Bestway+Cartouche+filtration+Type+VI+58323&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Bestway+Cartouche+filtration+Type+VI+58323&tag=autoconsom-21
+- PART : Joint torique de raccord de pompe
+  OEM REF / SPECS : Diamètre standard tuyau annelé Lay-Z-Spa
+  WEAR & INTERVAL : Fuite d'eau au niveau des connexions entre le bloc technique et la structure gonflable. (Annuel ou dès apparition de craquelures)
+  AMAZON (DE) : https://www.amazon.de/s?k=Bestway+Lay-Z-Spa+joint+torique+raccord+pompe&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Bestway+Lay-Z-Spa+joint+torique+raccord+pompe&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Bestway+Lay-Z-Spa+joint+torique+raccord+pompe&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Bestway+Lay-Z-Spa+joint+torique+raccord+pompe&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Bestway+Lay-Z-Spa+joint+torique+raccord+pompe&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Bestway+Lay-Z-Spa+joint+torique+raccord+pompe&tag=autoconsom-21
+- PART : Bouchon de purge et de vidange
+  OEM REF / SPECS : OEM spécifique vanne de vidange Bestway
+  WEAR & INTERVAL : Goutte-à-goutte externe au niveau de la bonde de vidange basse. (En cas de perte ou d'usure du filetage)
+  AMAZON (DE) : https://www.amazon.de/s?k=Bestway+bouchon+de+vidange+spa&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Bestway+bouchon+de+vidange+spa&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Bestway+bouchon+de+vidange+spa&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Bestway+bouchon+de+vidange+spa&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Bestway+bouchon+de+vidange+spa&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Bestway+bouchon+de+vidange+spa&tag=autoconsom-21
 - PART : Diffuseur de produits chimiques ChemConnect
-  OEM REF / SPECS : Référence OEM : P05343
-  WEAR & INTERVAL : Blocage de la bague de régulation, diffusion instable de chlore ou brome (Annuel ou dès apparition de fissures sur le plastique ABS)
-  AMAZON (DE) : https://www.amazon.de/s?k=Diffuseur+ChemConnect+Bestway+Lay-Z-Spa+P05343&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Diffuseur+ChemConnect+Bestway+Lay-Z-Spa+P05343&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Diffuseur+ChemConnect+Bestway+Lay-Z-Spa+P05343&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Diffuseur+ChemConnect+Bestway+Lay-Z-Spa+P05343&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Diffuseur+ChemConnect+Bestway+Lay-Z-Spa+P05343&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Diffuseur+ChemConnect+Bestway+Lay-Z-Spa+P05343&tag=autoconsom-21
-- PART : Joints toriques de raccordement pompe-bassin
-  OEM REF / SPECS : Lot de 3 joints plats / toriques pour tuyaux de raccordement bloc technique
-  WEAR & INTERVAL : Fuite d'eau au niveau des pas de vis de raccordement entre la pompe et la structure (Tous les 2 ans ou à chaque hivernage)
-  AMAZON (DE) : https://www.amazon.de/s?k=Joints+de+raccordement+bloc+pompe+Lay-Z-Spa+Bestway&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Joints+de+raccordement+bloc+pompe+Lay-Z-Spa+Bestway&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Joints+de+raccordement+bloc+pompe+Lay-Z-Spa+Bestway&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Joints+de+raccordement+bloc+pompe+Lay-Z-Spa+Bestway&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Joints+de+raccordement+bloc+pompe+Lay-Z-Spa+Bestway&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Joints+de+raccordement+bloc+pompe+Lay-Z-Spa+Bestway&tag=autoconsom-21
-- PART : Bâche de couverture isolante clipsée
-  OEM REF / SPECS : Spécifique par modèle (ex: Miami rond 1.80m, Hawaii carré 1.80x1.80m)
-  WEAR & INTERVAL : Dégradation de la feuille d'aluminium thermique intérieure, affaissement, clips cassés (Tous les 3 à 5 ans selon l'exposition aux UV)
-  AMAZON (DE) : https://www.amazon.de/s?k=Couvercle+b%C3%A2che+isolante+de+rechange+Lay-Z-Spa+Bestway&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=Couvercle+b%C3%A2che+isolante+de+rechange+Lay-Z-Spa+Bestway&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=Couvercle+b%C3%A2che+isolante+de+rechange+Lay-Z-Spa+Bestway&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=Couvercle+b%C3%A2che+isolante+de+rechange+Lay-Z-Spa+Bestway&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=Couvercle+b%C3%A2che+isolante+de+rechange+Lay-Z-Spa+Bestway&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=Couvercle+b%C3%A2che+isolante+de+rechange+Lay-Z-Spa+Bestway&tag=autoconsom-21
+  OEM REF / SPECS : OEM 58501
+  WEAR & INTERVAL : Blocage de la molette de régulation ou diffusion inégale des galets de chlore. (Tous les 2 ans)
+  AMAZON (DE) : https://www.amazon.de/s?k=Bestway+distributeur+chlore+ChemConnect+58501&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Bestway+distributeur+chlore+ChemConnect+58501&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Bestway+distributeur+chlore+ChemConnect+58501&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Bestway+distributeur+chlore+ChemConnect+58501&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Bestway+distributeur+chlore+ChemConnect+58501&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Bestway+distributeur+chlore+ChemConnect+58501&tag=autoconsom-21
+- PART : Couverture isolante gonflable
+  OEM REF / SPECS : Dimensions spécifiques selon modèle (Miami, Paris, Hawaii)
+  WEAR & INTERVAL : Perte de chaleur rapide, condensation excessive ou affaissement de la boudineuse. (Tous les 3 à 4 ans)
+  AMAZON (DE) : https://www.amazon.de/s?k=Bestway+b%C3%A2che+couverture+isolante+Lay-Z-Spa&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Bestway+b%C3%A2che+couverture+isolante+Lay-Z-Spa&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Bestway+b%C3%A2che+couverture+isolante+Lay-Z-Spa&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Bestway+b%C3%A2che+couverture+isolante+Lay-Z-Spa&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Bestway+b%C3%A2che+couverture+isolante+Lay-Z-Spa&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Bestway+b%C3%A2che+couverture+isolante+Lay-Z-Spa&tag=autoconsom-21
 
 ================================================================================
 MODEL : Kärcher - K5 Power Control / Full Control / Premium (Jardin Motorisé & Nettoyeurs Haute Pression)
@@ -377,97 +341,97 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Somfy - Keypop 2 RTS / Keytis 4 RTS / io (Domotique Portail, Garage & Énergie de Secours)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/de/guides/somfy-keypop-keytis-rts-io-telecommande.html
 YEARS : 2020-2026
-SUMMARY : Correspondances exactes télécommandes Somfy 433.42 MHz (RTS) et 868 MHz (io) : piles bouton CR2430, boîtiers et appairage officiel.
+SUMMARY : Guide d'expertise maintenance pour les émetteurs Somfy Keypop 2 RTS, Keytis 4 RTS et io : gestion des pièces d'usure externes, remplacement des piles et procédures de synchronisation radio.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Télécommande 2 Canaux Compatible Somfy RTS (433.42 MHz)
-  OEM REF / SPECS : Fréquence 433.42 MHz RTS / Compatible moteurs Axovia, SGS, Elixo
-  WEAR & INTERVAL : Boutons enfoncés, portée radio tombée à moins de 2 mètres, boîtier cassé (Remplacement en cas de perte ou défaillance)
-  AMAZON (DE) : https://www.amazon.de/s?k=telecommande+compatible+somfy+rts+433.42+mhz+keypop&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=telecommande+compatible+somfy+rts+433.42+mhz+keypop&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=telecommande+compatible+somfy+rts+433.42+mhz+keypop&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=telecommande+compatible+somfy+rts+433.42+mhz+keypop&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=telecommande+compatible+somfy+rts+433.42+mhz+keypop&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=telecommande+compatible+somfy+rts+433.42+mhz+keypop&tag=autoconsom-21
-- PART : Piles Bouton Lithium CR2430 3V Haute Capacité (Lot de 5)
-  OEM REF / SPECS : CR2430 / Tension 3 Volts / Capacité 300mAh
-  WEAR & INTERVAL : Voyant LED faible ou clignotement saccadé à l'appui (Tous les 2 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=pile+cr2430+3v+lithium+somfy&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=pile+cr2430+3v+lithium+somfy&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=pile+cr2430+3v+lithium+somfy&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=pile+cr2430+3v+lithium+somfy&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=pile+cr2430+3v+lithium+somfy&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=pile+cr2430+3v+lithium+somfy&tag=autoconsom-21
-- PART : Piles Bouton Lithium CR2032 3V (Pour modèles Keypop récents)
-  OEM REF / SPECS : CR2032 / Diamètre 20mm x Épaisseur 3.2mm
-  WEAR & INTERVAL : Non-réponse du portail (Tous les 2 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=pile+cr2032+3v+energizer&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=pile+cr2032+3v+energizer&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=pile+cr2032+3v+energizer&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=pile+cr2032+3v+energizer&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=pile+cr2032+3v+energizer&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=pile+cr2032+3v+energizer&tag=autoconsom-21
+- PART : Pile bouton CR2430 3V Lithium
+  OEM REF / SPECS : CR2430 (3V)
+  WEAR & INTERVAL : Portée radio réduite, LED de la télécommande faible ou absente lors de l'appui. (Tous les 2 à 3 ans selon l'usage)
+  AMAZON (DE) : https://www.amazon.de/s?k=Pile+bouton+CR2430+3V+lithium+telecommande+Somfy&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Pile+bouton+CR2430+3V+lithium+telecommande+Somfy&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Pile+bouton+CR2430+3V+lithium+telecommande+Somfy&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Pile+bouton+CR2430+3V+lithium+telecommande+Somfy&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Pile+bouton+CR2430+3V+lithium+telecommande+Somfy&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Pile+bouton+CR2430+3V+lithium+telecommande+Somfy&tag=autoconsom-21
+- PART : Coque de boîtier de remplacement (Façade et dos)
+  OEM REF / SPECS : Boîtier plastique ABS compatible Keytis / Keypop
+  WEAR & INTERVAL : Fissures, touches caoutchouc usées ou percées, clips de fermeture cassés. (En cas de dommage physique ou d'infiltration d'humidité)
+  AMAZON (DE) : https://www.amazon.de/s?k=Coque+boitier+telecommande+Somfy+Keytis+Keypop&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Coque+boitier+telecommande+Somfy+Keytis+Keypop&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Coque+boitier+telecommande+Somfy+Keytis+Keypop&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Coque+boitier+telecommande+Somfy+Keytis+Keypop&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Coque+boitier+telecommande+Somfy+Keytis+Keypop&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Coque+boitier+telecommande+Somfy+Keytis+Keypop&tag=autoconsom-21
+- PART : Anneau porte-clés mousqueton
+  OEM REF / SPECS : Anneau acier nickelé standard diamètre 20mm
+  WEAR & INTERVAL : Déformation de l'anneau, perte de fixation sur le trousseau de clés. (Selon usure mécanique)
+  AMAZON (DE) : https://www.amazon.de/s?k=Attache+porte+cles+telecommande+Somfy&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=Attache+porte+cles+telecommande+Somfy&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=Attache+porte+cles+telecommande+Somfy&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=Attache+porte+cles+telecommande+Somfy&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=Attache+porte+cles+telecommande+Somfy&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=Attache+porte+cles+telecommande+Somfy&tag=autoconsom-21
 
 ================================================================================
 MODEL : Came - TOP 432EE / TOP 432NA / TOP 432EV (Domotique Portail, Garage & Énergie de Secours)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/de/guides/came-top-432ee-telecommande-portail.html
 YEARS : 2020-2026
-SUMMARY : Guide technique d'entretien et de remplacement des pièces d'usure externes pour les télécommandes Came TOP 432 (EE, NA, EV).
+SUMMARY : Correspondances officielles télécommandes Came TOP 432EE / 432NA : fréquence 433.92 MHz code fixe, piles CR2016 et méthode d'auto-apprentissage.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Pile bouton CR2016 (x2)
-  OEM REF / SPECS : CR2016 3V Lithium
-  WEAR & INTERVAL : Portée radio très réduite, LED rouge qui clignote faiblement ou ne s'allume plus lors de l'appui. (Tous les 2 à 3 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=lot+piles+CR2016+lithium+3V+telecommande&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=lot+piles+CR2016+lithium+3V+telecommande&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=lot+piles+CR2016+lithium+3V+telecommande&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=lot+piles+CR2016+lithium+3V+telecommande&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=lot+piles+CR2016+lithium+3V+telecommande&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=lot+piles+CR2016+lithium+3V+telecommande&tag=autoconsom-21
-- PART : Boîtier de coque de remplacement
-  OEM REF / SPECS : Compatible Came TOP 432
-  WEAR & INTERVAL : Clips cassés, boutons souples percés, boîtier fendu suite à des chutes répétées. (Selon usure physique)
-  AMAZON (DE) : https://www.amazon.de/s?k=coque+boitier+de+remplacement+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=coque+boitier+de+remplacement+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=coque+boitier+de+remplacement+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=coque+boitier+de+remplacement+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=coque+boitier+de+remplacement+telecommande+Came+TOP+432&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=coque+boitier+de+remplacement+telecommande+Came+TOP+432&tag=autoconsom-21
-- PART : Support mural pour télécommande
-  OEM REF / SPECS : Standard Came TOP
-  WEAR & INTERVAL : Perte récurrente de la télécommande, encoche de fixation cassée. (Selon besoin)
-  AMAZON (DE) : https://www.amazon.de/s?k=support+mural+fixation+telecommande+Came+TOP&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=support+mural+fixation+telecommande+Came+TOP&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=support+mural+fixation+telecommande+Came+TOP&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=support+mural+fixation+telecommande+Came+TOP&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=support+mural+fixation+telecommande+Came+TOP&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=support+mural+fixation+telecommande+Came+TOP&tag=autoconsom-21
+- PART : Télécommande 2 Canaux 433.92 MHz Came TOP 432EE
+  OEM REF / SPECS : OEM 001TOP-432EE / 433.92 MHz Code Fixe
+  WEAR & INTERVAL : Boîtier fissuré, touches usées, perte de portée (En cas de perte ou défaillance mécanique)
+  AMAZON (DE) : https://www.amazon.de/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=telecommande+came+top+432ee+433.92+mhz&tag=autoconsom-21
+- PART : Lot de Piles Bouton CR2016 3V (Alimentation 6V Came)
+  OEM REF / SPECS : CR2016 / 3V x 2 piles superposées = 6 Volts
+  WEAR & INTERVAL : LED rouge qui faiblit à l'appui (Tous les 2 ans)
+  AMAZON (DE) : https://www.amazon.de/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=pile+cr2016+lot+3v+energizer+came&tag=autoconsom-21
 
 ================================================================================
 MODEL : APC (Schneider) / Eaton - Back-UPS ES / Pro / BX1400U / Ellipse ECO (Domotique Portail, Garage & Énergie de Secours)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/de/guides/apc-back-ups-batterie-plomb-etanche-12v.html
 YEARS : 2020-2026
-SUMMARY : Correspondances exactes des cartouches de batterie plomb étanches pour onduleurs APC et automatismes de secours : 12V 7.2Ah et 12V 9Ah cosses Faston F2.
+SUMMARY : Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure et consommables (batteries de secours) des onduleurs et systèmes d'énergie APC Schneider et Eaton (gammes Back-UPS, BX1400U, Ellipse ECO) pour la période 2020-2026.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Batterie Plomb Étanche AGM 12V 7.2Ah / 7.5Ah (Cosses Faston F2)
-  OEM REF / SPECS : 12V 7.2Ah / Dimensions 151 x 65 x 94 mm / Bornes F2 (6.35mm)
-  WEAR & INTERVAL : Bip continu de l'onduleur, coupure instantanée en cas de coupure de courant (Tous les 3 à 5 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=batterie+12v+7.2ah+faston+f2+onduleur+apc&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=batterie+12v+7.2ah+faston+f2+onduleur+apc&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=batterie+12v+7.2ah+faston+f2+onduleur+apc&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=batterie+12v+7.2ah+faston+f2+onduleur+apc&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=batterie+12v+7.2ah+faston+f2+onduleur+apc&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=batterie+12v+7.2ah+faston+f2+onduleur+apc&tag=autoconsom-21
-- PART : Batterie Plomb Étanche AGM Haute Densité 12V 9Ah (Cosses Faston F2)
-  OEM REF / SPECS : 12V 9Ah / Dimensions identiques standard 151 x 65 x 94 mm / Cosses F2
-  WEAR & INTERVAL : Perte d'autonomie progressive sur onduleurs 1400VA (BX1400U) (Tous les 3 à 5 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=batterie+12v+9ah+faston+f2+onduleur&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=batterie+12v+9ah+faston+f2+onduleur&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=batterie+12v+9ah+faston+f2+onduleur&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=batterie+12v+9ah+faston+f2+onduleur&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=batterie+12v+9ah+faston+f2+onduleur&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=batterie+12v+9ah+faston+f2+onduleur&tag=autoconsom-21
+- PART : Batterie Plomb-Acide Scellée 12V 7Ah / 9Ah (Cartouche RBC)
+  OEM REF / SPECS : RBC2 / RBC17 / RBC48 (12V 7Ah ou 9Ah format VRLA AGM)
+  WEAR & INTERVAL : Bip continu, passage immédiat sur batterie puis coupure franche de la box ou du portail lors d'une coupure de courant (Tous les 3 à 5 ans)
+  AMAZON (DE) : https://www.amazon.de/s?k=batterie+de+rechange+onduleur+APC+RBC+RBC2+RBC17+12V+9Ah+AGM&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=batterie+de+rechange+onduleur+APC+RBC+RBC2+RBC17+12V+9Ah+AGM&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=batterie+de+rechange+onduleur+APC+RBC+RBC2+RBC17+12V+9Ah+AGM&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=batterie+de+rechange+onduleur+APC+RBC+RBC2+RBC17+12V+9Ah+AGM&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=batterie+de+rechange+onduleur+APC+RBC+RBC2+RBC17+12V+9Ah+AGM&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=batterie+de+rechange+onduleur+APC+RBC+RBC2+RBC17+12V+9Ah+AGM&tag=autoconsom-21
+- PART : Fusible thermique de protection externe
+  OEM REF / SPECS : Disjoncteur réarmable thermique 10A / 12A 250V
+  WEAR & INTERVAL : L'onduleur disjoncte dès la mise sous tension ou ne s'allume plus malgré le secteur présent (En cas de surintensité ou défaut externe)
+  AMAZON (DE) : https://www.amazon.de/s?k=disjoncteur+thermique+r%C3%A9armable+10A+montage+panneau&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=disjoncteur+thermique+r%C3%A9armable+10A+montage+panneau&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=disjoncteur+thermique+r%C3%A9armable+10A+montage+panneau&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=disjoncteur+thermique+r%C3%A9armable+10A+montage+panneau&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=disjoncteur+thermique+r%C3%A9armable+10A+montage+panneau&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=disjoncteur+thermique+r%C3%A9armable+10A+montage+panneau&tag=autoconsom-21
+- PART : Cordon d'alimentation secteur IEC C13 / C14
+  OEM REF / SPECS : Câble secteur IEC 320 C13 vers prise française/schuko 3G 1.5mm²
+  WEAR & INTERVAL : Micro-coupures d'alimentation, faux contacts lors de vibrations ou manipulation (Contrôle annuel, remplacement si endommagé)
+  AMAZON (DE) : https://www.amazon.de/s?k=cable+alimentation+onduleur+IEC+C13+vers+Schuko+1.5m&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=cable+alimentation+onduleur+IEC+C13+vers+Schuko+1.5m&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=cable+alimentation+onduleur+IEC+C13+vers+Schuko+1.5m&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=cable+alimentation+onduleur+IEC+C13+vers+Schuko+1.5m&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=cable+alimentation+onduleur+IEC+C13+vers+Schuko+1.5m&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=cable+alimentation+onduleur+IEC+C13+vers+Schuko+1.5m&tag=autoconsom-21
 
 ================================================================================
 MODEL : Makita - Makita DBO180 / DBO180Z / BO5031 18V LXT (Outillage Électroportatif)
@@ -630,27 +594,45 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : BFT - BFT Mitto B RCB02 / Mitto 2M / 4M (Domotique Portail, Garage & Énergie de Secours)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/de/guides/bft-mitto-b-rcb02-telecommande-portail.html
 YEARS : 2020-2026
-SUMMARY : Correspondances télécommandes BFT Mitto : protocole Rolling Code 433.92 MHz, alimentation pile 12V 23A et procédure de programmation à distance.
+SUMMARY : Guide technique d'expert pour la maintenance et le remplacement des pièces d'usure et consommables des télécommandes BFT Mitto B RCB02, Mitto 2M et Mitto 4M (2020-2026).
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Télécommande 2 Boutons BFT Mitto B RCB02 R1 (433.92 MHz)
-  OEM REF / SPECS : BFT D111904 / 433.92 MHz Rolling Code
-  WEAR & INTERVAL : Portée dégradée, coque ouverte ou boutons écrasés (En cas de remplacement ou télécommande supplémentaire)
-  AMAZON (DE) : https://www.amazon.de/s?k=telecommande+bft+mitto+b+rcb02+433.92+mhz&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=telecommande+bft+mitto+b+rcb02+433.92+mhz&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=telecommande+bft+mitto+b+rcb02+433.92+mhz&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=telecommande+bft+mitto+b+rcb02+433.92+mhz&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=telecommande+bft+mitto+b+rcb02+433.92+mhz&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=telecommande+bft+mitto+b+rcb02+433.92+mhz&tag=autoconsom-21
-- PART : Pile Alcaline Cylindrique 12V Type 23A (Lot de 5)
-  OEM REF / SPECS : Format 23A / V23GA / MN21 / 12 Volts
-  WEAR & INTERVAL : LED qui ne s'allume plus lors de la pression (Tous les 2 ans)
-  AMAZON (DE) : https://www.amazon.de/s?k=pile+12v+23a+energizer+v23ga&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=pile+12v+23a+energizer+v23ga&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=pile+12v+23a+energizer+v23ga&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=pile+12v+23a+energizer+v23ga&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=pile+12v+23a+energizer+v23ga&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=pile+12v+23a+energizer+v23ga&tag=autoconsom-21
+- PART : Pile bouton 3V CR2032
+  OEM REF / SPECS : CR2032 - 3V Lithium
+  WEAR & INTERVAL : Portée radio réduite, LED rouge faible ou clignotante, absence de déclenchement du portail (1 à 2 ans selon l'utilisation)
+  AMAZON (DE) : https://www.amazon.de/s?k=lot+piles+CR2032+lithium+3V&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=lot+piles+CR2032+lithium+3V&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=lot+piles+CR2032+lithium+3V&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=lot+piles+CR2032+lithium+3V&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=lot+piles+CR2032+lithium+3V&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=lot+piles+CR2032+lithium+3V&tag=autoconsom-21
+- PART : Boîtier coque de rechange Mitto 2
+  OEM REF / SPECS : Coque officielle BFT Mitto 2 boutons
+  WEAR & INTERVAL : Boîtier cassé, clips de fermeture cassés, touches caoutchouc déchirées (Selon usure physique ou dommage accidentel)
+  AMAZON (DE) : https://www.amazon.de/s?k=coque+boitier+telecommande+BFT+Mitto+2&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=coque+boitier+telecommande+BFT+Mitto+2&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=coque+boitier+telecommande+BFT+Mitto+2&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=coque+boitier+telecommande+BFT+Mitto+2&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=coque+boitier+telecommande+BFT+Mitto+2&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=coque+boitier+telecommande+BFT+Mitto+2&tag=autoconsom-21
+- PART : Télécommande de remplacement BFT Mitto 2M
+  OEM REF / SPECS : BFT D111904 - Mitto 2M (Réf. RCB02 R1)
+  WEAR & INTERVAL : Perte, oxydation interne irréversible, panne électronique totale (En cas de perte ou détérioration)
+  AMAZON (DE) : https://www.amazon.de/s?k=telecommande+BFT+Mitto+2M+433.92+MHz&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=telecommande+BFT+Mitto+2M+433.92+MHz&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=telecommande+BFT+Mitto+2M+433.92+MHz&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=telecommande+BFT+Mitto+2M+433.92+MHz&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=telecommande+BFT+Mitto+2M+433.92+MHz&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=telecommande+BFT+Mitto+2M+433.92+MHz&tag=autoconsom-21
+- PART : Télécommande de remplacement BFT Mitto 4M
+  OEM REF / SPECS : BFT D111906 - Mitto 4M (4 canaux)
+  WEAR & INTERVAL : Perte, panne de l'émetteur multi-canaux (En cas de perte ou besoin de canal supplémentaire)
+  AMAZON (DE) : https://www.amazon.de/s?k=telecommande+BFT+Mitto+4M+4+canaux&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=telecommande+BFT+Mitto+4M+4+canaux&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=telecommande+BFT+Mitto+4M+4+canaux&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=telecommande+BFT+Mitto+4M+4+canaux&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=telecommande+BFT+Mitto+4M+4+canaux&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=telecommande+BFT+Mitto+4M+4+canaux&tag=autoconsom-21
 
 ================================================================================
 MODEL : DeWalt - DeWalt DCW210 / DCW210N / DCW210NT 18V XR (Outillage Électroportatif)
@@ -726,45 +708,45 @@ CROSS-REFERENCE PARTS & AMAZON STORES :
 MODEL : Chamberlain / LiftMaster - LiftMaster 893MAX / Chamberlain 953EV (Security+ 2.0) (Domotique Portail, Garage & Énergie de Secours)
 URL : https://Thorlan04.github.io/auto-outdoor-parts-agent/de/guides/chamberlain-liftmaster-893max-remote.html
 YEARS : 2020-2026
-SUMMARY : Guide technique d'entretien et de remplacement des pièces d'usure externe et consommables pour la télécommande de portage et de garage LiftMaster 893MAX / Chamberlain 953EV (Security+ 2.0).
+SUMMARY : Correspondances certifiées télécommandes porte de garage Security+ 2.0 (315MHz/390MHz) : pile lithium CR2032, clip visière pare-soleil et clavier sans fil 877MAX.
 
 CROSS-REFERENCE PARTS & AMAZON STORES :
-- PART : Pile bouton CR2032 3V
-  OEM REF / SPECS : CR2032 3V Lithium
-  WEAR & INTERVAL : Portée radio très réduite, clignotement de la LED de la télécommande ou absence de réponse du automatisme. (1 à 2 ans selon l'utilisation)
-  AMAZON (DE) : https://www.amazon.de/s?k=pile+bouton+CR2032+3V+lithium&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=pile+bouton+CR2032+3V+lithium&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=pile+bouton+CR2032+3V+lithium&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=pile+bouton+CR2032+3V+lithium&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=pile+bouton+CR2032+3V+lithium&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=pile+bouton+CR2032+3V+lithium&tag=autoconsom-21
-- PART : Coque de boîtier de télécommande
-  OEM REF / SPECS : Boîtier plastique compatible LiftMaster 893MAX
-  WEAR & INTERVAL : Boîtier fissuré, clips de fermeture cassés, boutons souples percés ou usés. (En cas de dommage physique)
-  AMAZON (DE) : https://www.amazon.de/s?k=coque+de+rechange+telecommande+Liftmaster+893MAX&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=coque+de+rechange+telecommande+Liftmaster+893MAX&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=coque+de+rechange+telecommande+Liftmaster+893MAX&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=coque+de+rechange+telecommande+Liftmaster+893MAX&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=coque+de+rechange+telecommande+Liftmaster+893MAX&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=coque+de+rechange+telecommande+Liftmaster+893MAX&tag=autoconsom-21
-- PART : Clip de pare-soleil
-  OEM REF / SPECS : Support de fixation pare-soleil pour émetteur 3 boutons
-  WEAR & INTERVAL : Clip détendu, cassé ou maintien défectueux sur le pare-soleil du véhicule. (Selon usure mécanique)
-  AMAZON (DE) : https://www.amazon.de/s?k=support+pare+soleil+telecommande+liftmaster&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=support+pare+soleil+telecommande+liftmaster&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=support+pare+soleil+telecommande+liftmaster&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=support+pare+soleil+telecommande+liftmaster&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=support+pare+soleil+telecommande+liftmaster&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=support+pare+soleil+telecommande+liftmaster&tag=autoconsom-21
-- PART : Télécommande de remplacement Security+ 2.0
-  OEM REF / SPECS : LiftMaster 893MAX / Chamberlain 953EV (Tri-Band 310, 315, 390 MHz)
-  WEAR & INTERVAL : Panne électronique totale du circuit imprimé ou perte de l'émetteur. (En cas de perte ou casse définitive)
-  AMAZON (DE) : https://www.amazon.de/s?k=telecommande+liftmaster+893max+chamberlain+953ev&tag=autoconsom-21
-  AMAZON US : https://www.amazon.com/s?k=telecommande+liftmaster+893max+chamberlain+953ev&tag=autoconsom-21
-  AMAZON DE : https://www.amazon.de/s?k=telecommande+liftmaster+893max+chamberlain+953ev&tag=autoconsom-21
-  AMAZON ES : https://www.amazon.es/s?k=telecommande+liftmaster+893max+chamberlain+953ev&tag=autoconsom-21
-  AMAZON IT : https://www.amazon.it/s?k=telecommande+liftmaster+893max+chamberlain+953ev&tag=autoconsom-21
-  AMAZON BR : https://www.amazon.com.br/s?k=telecommande+liftmaster+893max+chamberlain+953ev&tag=autoconsom-21
+- PART : Télécommande 3 Boutons Visière 893MAX / 953EV (Security+ 2.0)
+  OEM REF / SPECS : OEM 893MAX / 953EV / Multi-Fréquences 310/315/390 MHz
+  WEAR & INTERVAL : Portée réduite à moins de 2 mètres, boutons micro-switch usés (Tous les 5 ans ou en cas de perte)
+  AMAZON (DE) : https://www.amazon.de/s?k=liftmaster+893max+remote+3+button+visor&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=liftmaster+893max+remote+3+button+visor&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=liftmaster+893max+remote+3+button+visor&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=liftmaster+893max+remote+3+button+visor&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=liftmaster+893max+remote+3+button+visor&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=liftmaster+893max+remote+3+button+visor&tag=autoconsom-21
+- PART : Pile Bouton Lithium 3V CR2032 Longue Durée (Lot Haute Fiabilité)
+  OEM REF / SPECS : CR2032 / 3 Volts Lithium / Diamètre 20mm x 3.2mm
+  WEAR & INTERVAL : LED d'émission clignotante faible ou extinction totale à la pression (Tous les 2 ans préventif)
+  AMAZON (DE) : https://www.amazon.de/s?k=cr2032+lithium+battery+3v+pack&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=cr2032+lithium+battery+3v+pack&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=cr2032+lithium+battery+3v+pack&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=cr2032+lithium+battery+3v+pack&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=cr2032+lithium+battery+3v+pack&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=cr2032+lithium+battery+3v+pack&tag=autoconsom-21
+- PART : Clip Pare-Soleil Métallique Ressort pour Télécommande Visière
+  OEM REF / SPECS : OEM LiftMaster 029B0137 / Acier ressort galvanisé
+  WEAR & INTERVAL : Pince déformée, télécommande qui tombe du pare-soleil (En cas de déformation mécanique)
+  AMAZON (DE) : https://www.amazon.de/s?k=liftmaster+visor+clip+893max&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=liftmaster+visor+clip+893max&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=liftmaster+visor+clip+893max&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=liftmaster+visor+clip+893max&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=liftmaster+visor+clip+893max&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=liftmaster+visor+clip+893max&tag=autoconsom-21
+- PART : Clavier Mural Extérieur Sans Fil à Code 877MAX / 878MAX
+  OEM REF / SPECS : OEM 877MAX / Clavier rétroéclairé avec volet de protection
+  WEAR & INTERVAL : Touches membrane silicone fissurées par les UV, déprogrammation (5 à 8 ans selon exposition plein soleil)
+  AMAZON (DE) : https://www.amazon.de/s?k=liftmaster+877max+wireless+keypad&tag=autoconsom-21
+  AMAZON US : https://www.amazon.com/s?k=liftmaster+877max+wireless+keypad&tag=autoconsom-21
+  AMAZON DE : https://www.amazon.de/s?k=liftmaster+877max+wireless+keypad&tag=autoconsom-21
+  AMAZON ES : https://www.amazon.es/s?k=liftmaster+877max+wireless+keypad&tag=autoconsom-21
+  AMAZON IT : https://www.amazon.it/s?k=liftmaster+877max+wireless+keypad&tag=autoconsom-21
+  AMAZON BR : https://www.amazon.com.br/s?k=liftmaster+877max+wireless+keypad&tag=autoconsom-21
 
 ================================================================================
 MODEL : Polaris (Zodiac) - Polaris Vac-Sweep 280 / 380 Pressure Cleaner (Piscine, Spa & Robots Nettoyeurs)
